@@ -1,9 +1,21 @@
 import fs from "node:fs/promises";
 import path from "node:path";
 
-const RAW_PATH = path.resolve("data/videos_raw.json");
-const OVERRIDES_PATH = path.resolve("data/location_overrides.json");
-const OUTPUT_PATH = path.resolve("data/videos_places.json");
+function getArg(name, fallback = null) {
+  const index = process.argv.indexOf(`--${name}`);
+  return index >= 0 ? process.argv[index + 1] : fallback;
+}
+
+const DATA_SUBDIR = getArg("dir");
+
+if (!DATA_SUBDIR) {
+  throw new Error("Usage: node scripts/build_places.mjs --dir <data子目录>");
+}
+
+const DATA_DIR = path.resolve("data", DATA_SUBDIR);
+const RAW_PATH = path.join(DATA_DIR, "videos_raw.json");
+const OVERRIDES_PATH = path.join(DATA_DIR, "location_overrides.json");
+const OUTPUT_PATH = path.join(DATA_DIR, "videos_places.json");
 
 const BUILTIN_PLACES = [
   { id: "florida", name: "佛罗里达", aliases: ["佛罗里达", "Florida"], lat: 27.6648, lng: -81.5158 },
@@ -143,10 +155,15 @@ function toDateString(epochSeconds) {
 }
 
 async function main() {
-  const [rawText, overridesText] = await Promise.all([
-    fs.readFile(RAW_PATH, "utf8"),
-    fs.readFile(OVERRIDES_PATH, "utf8"),
-  ]);
+  const rawText = await fs.readFile(RAW_PATH, "utf8");
+  let overridesText = "";
+  try {
+    overridesText = await fs.readFile(OVERRIDES_PATH, "utf8");
+  } catch (error) {
+    if (error.code !== "ENOENT") throw error;
+    overridesText = JSON.stringify({ titleOverrides: {}, aliases: {}, coordinates: {} });
+    await fs.writeFile(OVERRIDES_PATH, `${JSON.stringify(JSON.parse(overridesText), null, 2)}\n`);
+  }
   const raw = JSON.parse(rawText);
   const overrides = JSON.parse(overridesText);
   const places = normalizePlaces(overrides);

@@ -1,14 +1,25 @@
 import { useState } from "react";
 import { divIcon, LatLngBoundsExpression } from "leaflet";
 import { MapContainer, Marker, Popup, TileLayer } from "react-leaflet";
-import placesJson from "../data/videos_places.json";
+import creatorsJson from "../data/creators.json";
+import okPlacesJson from "../data/OK哥环球探海记/videos_places.json";
+import leerJoshPlacesJson from "../data/蕾儿乔什看世界/videos_places.json";
 import type { Place, PlacesData } from "./types";
 
-const data = placesJson as PlacesData;
-const places = data.places;
-const totalVideos = places.reduce((sum, place) => sum + place.videos.length, 0);
+const creatorData = [
+  {
+    ...creatorsJson[0],
+    data: okPlacesJson as PlacesData,
+  },
+  {
+    ...creatorsJson[1],
+    data: leerJoshPlacesJson as PlacesData,
+  },
+];
 
-const bounds: LatLngBoundsExpression = places.map((place) => [place.lat, place.lng]);
+function getBounds(places: Place[]): LatLngBoundsExpression {
+  return places.map((place) => [place.lat, place.lng]);
+}
 
 function markerIcon(place: Place, isActive: boolean, isPinned: boolean) {
   const size = Math.max(32, Math.min(58, 28 + Math.sqrt(place.videos.length) * 7));
@@ -21,16 +32,40 @@ function markerIcon(place: Place, isActive: boolean, isPinned: boolean) {
 }
 
 function App() {
+  const [selectedCreatorId, setSelectedCreatorId] = useState(creatorData[0].id);
   const [hoveredPlaceId, setHoveredPlaceId] = useState<string | null>(null);
   const [pinnedPlaceId, setPinnedPlaceId] = useState<string | null>(null);
+  const selectedCreator = creatorData.find((creator) => creator.id === selectedCreatorId) ?? creatorData[0];
+  const data = selectedCreator.data;
+  const places = data.places;
+  const totalVideos = places.reduce((sum, place) => sum + place.videos.length, 0);
+  const bounds = getBounds(places);
+
+  function selectCreator(id: string) {
+    setSelectedCreatorId(id);
+    setHoveredPlaceId(null);
+    setPinnedPlaceId(null);
+  }
 
   return (
     <main className="app-shell">
-      <section className="map-stage" aria-label="OK哥环球探海记视频地图">
+      <section className="map-stage" aria-label={`${selectedCreator.name}视频地图`}>
         <div className="map-heading">
           <div>
-            <p className="eyebrow">Bilibili / OK哥环球探海记</p>
-            <h1>视频地点地图</h1>
+            <p className="eyebrow">Bilibili / {selectedCreator.name}</p>
+            <h1>旅行视频地点地图</h1>
+          </div>
+          <div className="creator-switch" aria-label="选择 UP 主">
+            {creatorData.map((creator) => (
+              <button
+                key={creator.id}
+                type="button"
+                className={creator.id === selectedCreator.id ? "is-selected" : ""}
+                onClick={() => selectCreator(creator.id)}
+              >
+                {creator.name}
+              </button>
+            ))}
           </div>
           <div className="stats" aria-label="数据统计">
             <span>{totalVideos} 条视频</span>
@@ -40,6 +75,7 @@ function App() {
         </div>
         <div className="map-wrap">
           <MapContainer
+            key={selectedCreator.id}
             className="map"
             bounds={bounds}
             maxBounds={[

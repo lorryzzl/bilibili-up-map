@@ -4,8 +4,10 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "fetch:data": "node scripts/fetch_bilibili.mjs && node scripts/build_places.mjs",
-    "build:data": "node scripts/build_places.mjs",
+    "fetch:ok": "node scripts/fetch_bilibili.mjs --mid 1497330079 --name OK哥环球探海记 --dir OK哥环球探海记 && node scripts/build_places.mjs --dir OK哥环球探海记",
+    "fetch:leer-josh": "node scripts/fetch_bilibili.mjs --mid 324086342 --name 蕾儿乔什看世界 --dir 蕾儿乔什看世界 && node scripts/build_places.mjs --dir 蕾儿乔什看世界",
+    "fetch:data": "pnpm run fetch:ok && pnpm run fetch:leer-josh",
+    "build:data": "node scripts/build_places.mjs --dir OK哥环球探海记 && node scripts/build_places.mjs --dir 蕾儿乔什看世界",
     "validate:data": "node scripts/validate_data.mjs",
     "dev": "vite",
     "build": "tsc -b && vite build",
