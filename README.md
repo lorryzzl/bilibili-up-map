@@ -42,3 +42,7 @@ pnpm run build
 - `data/<UP主名>/location_overrides.json`: 标题地点修正、别名和坐标补充。
 
 页面顶部可以选择 UP 主，地图会分开展示对应数据。每个地点只保留一个最具体点位；同一地点的多条视频合并在同一个 marker 里。鼠标悬停会在地点旁边预览该地点的视频，点击 marker 会固定浮层，再点同一个 marker 取消固定，方便打开视频标题链接。地点抽取规则是先看标题，标题没有地点时 fallback 到合集名；如果两者都无法解析，该视频会被跳过，不展示在地图中。
+
+## 新增 UP 主
+
+本仓库包含项目级 Codex skill：`.codex/skills/bilibili-up-map-ingest`。以后只需要提供 UP 主名字和 uid，即可按固定流程抓取合集视频、让 subagent 抽取地点和坐标、生成 `data/<UP主名>/` 数据、接入前端选择器、校验构建并提交。

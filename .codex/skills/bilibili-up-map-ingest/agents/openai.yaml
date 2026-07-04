@@ -1,0 +1,4 @@
+interface:
+  display_name: "Bilibili UP Map Ingest"
+  short_description: "Add a Bilibili travel creator to the map"
+  default_prompt: "Use $bilibili-up-map-ingest to add a Bilibili travel UP by name and uid."

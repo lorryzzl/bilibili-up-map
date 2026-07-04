@@ -4,6 +4,8 @@
 
 管线只为本仓库生成一次性静态快照。前端不会在浏览器里请求 B 站接口，避免跨域和风控问题。当前只抓取 UP 主公开合集中的视频，不再抓取全部投稿列表。每个 UP 主的数据保存在 `data/<UP主名>/` 目录。
 
+新增 UP 主时优先使用项目级 Codex skill：`.codex/skills/bilibili-up-map-ingest`。输入只需要 UP 主名字和 uid；skill 会按本文件约定完成抓取、地点抽取、坐标补充、前端接入、校验和提交。
+
 ## 抓取
 
 `scripts/fetch_bilibili.mjs` 使用 B 站公开接口：
