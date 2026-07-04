@@ -1,0 +1,170 @@
+{
+  "titleOverrides": {},
+  "aliases": {
+    "科摩罗": {
+      "id": "comoros",
+      "name": "科摩罗",
+      "lat": -11.6455,
+      "lng": 43.3333
+    },
+    "沙特阿拉伯": {
+      "id": "saudi-arabia",
+      "name": "沙特阿拉伯",
+      "lat": 23.8859,
+      "lng": 45.0792
+    },
+    "沙特": "saudi-arabia",
+    "马代": "maldives",
+    "马代·居民岛": "maldives",
+    "马富士岛": {
+      "id": "maafushi",
+      "name": "马富士岛",
+      "lat": 3.9423,
+      "lng": 73.4907
+    },
+    "马累": {
+      "id": "male",
+      "name": "马累",
+      "lat": 4.1755,
+      "lng": 73.5093
+    },
+    "瓦努阿图": {
+      "id": "vanuatu",
+      "name": "瓦努阿图",
+      "lat": -15.3767,
+      "lng": 166.9592
+    },
+    "汤加": {
+      "id": "tonga",
+      "name": "汤加",
+      "lat": -21.179,
+      "lng": -175.1982
+    },
+    "斐济": {
+      "id": "fiji",
+      "name": "斐济",
+      "lat": -17.7134,
+      "lng": 178.065
+    },
+    "土耳其": {
+      "id": "turkey",
+      "name": "土耳其",
+      "lat": 38.9637,
+      "lng": 35.2433
+    },
+    "北塞浦路斯": {
+      "id": "northern-cyprus",
+      "name": "北塞浦路斯",
+      "lat": 35.1856,
+      "lng": 33.3823
+    },
+    "巴布亚": {
+      "id": "papua-indonesia",
+      "name": "印尼巴布亚",
+      "lat": -4.2699,
+      "lng": 138.0804
+    },
+    "印尼·巴布亚": "papua-indonesia",
+    "四王岛": {
+      "id": "raja-ampat",
+      "name": "四王岛",
+      "lat": -0.233,
+      "lng": 130.517
+    },
+    "李王岛": "indonesia",
+    "印尼·李王岛": "indonesia",
+    "桑给巴尔岛": {
+      "id": "zanzibar",
+      "name": "桑给巴尔岛",
+      "lat": -6.1357,
+      "lng": 39.3621
+    },
+    "马菲亚岛": {
+      "id": "mafia-island",
+      "name": "马菲亚岛",
+      "lat": -7.85,
+      "lng": 39.75
+    },
+    "红海": {
+      "id": "egypt-red-sea",
+      "name": "埃及红海",
+      "lat": 27.2579,
+      "lng": 33.8116
+    },
+    "埃及红海": "egypt-red-sea",
+    "达哈卜": {
+      "id": "dahab",
+      "name": "达哈卜",
+      "lat": 28.5097,
+      "lng": 34.5134
+    },
+    "沙姆沙伊赫": {
+      "id": "sharm-el-sheikh",
+      "name": "沙姆沙伊赫",
+      "lat": 27.9158,
+      "lng": 34.3299
+    },
+    "西纳半岛": {
+      "id": "sinai-peninsula",
+      "name": "西纳半岛",
+      "lat": 29.5,
+      "lng": 33.8333
+    },
+    "锡瓦": {
+      "id": "siwa-oasis",
+      "name": "锡瓦盐湖",
+      "lat": 29.2041,
+      "lng": 25.5195
+    },
+    "金字塔": {
+      "id": "giza-pyramids",
+      "name": "吉萨金字塔",
+      "lat": 29.9792,
+      "lng": 31.1342
+    },
+    "卡纳克神庙": {
+      "id": "karnak-temple",
+      "name": "卡纳克神庙",
+      "lat": 25.7188,
+      "lng": 32.6573
+    },
+    "开罗和亚历山大": {
+      "id": "cairo-alexandria",
+      "name": "开罗/亚历山大",
+      "lat": 30.571,
+      "lng": 30.583
+    },
+    "撒哈拉沙漠": {
+      "id": "sahara-desert",
+      "name": "撒哈拉沙漠",
+      "lat": 23.4162,
+      "lng": 25.6628
+    },
+    "爱琴海": {
+      "id": "aegean-sea",
+      "name": "爱琴海",
+      "lat": 38.5,
+      "lng": 25
+    },
+    "卡什": {
+      "id": "kas-turkey",
+      "name": "卡什",
+      "lat": 36.2018,
+      "lng": 29.6377
+    },
+    "马西拉岛": {
+      "id": "masirah-island",
+      "name": "马西拉岛",
+      "lat": 20.47,
+      "lng": 58.86
+    },
+    "阿曼首都": {
+      "id": "muscat",
+      "name": "马斯喀特",
+      "lat": 23.588,
+      "lng": 58.3829
+    },
+    "马斯喀特": "muscat"
+  },
+  "coordinates": {}
+}
