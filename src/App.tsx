@@ -4,6 +4,7 @@ import { MapContainer, Marker, Popup, TileLayer } from "react-leaflet";
 import creatorsJson from "../data/creators.json";
 import okPlacesJson from "../data/OK哥环球探海记/videos_places.json";
 import leerJoshPlacesJson from "../data/蕾儿乔什看世界/videos_places.json";
+import unlockJourneyPlacesJson from "../data/解锁之旅/videos_places.json";
 import type { Place, PlacesData } from "./types";
 
 const creatorData = [
@@ -14,6 +15,10 @@ const creatorData = [
   {
     ...creatorsJson[1],
     data: leerJoshPlacesJson as PlacesData,
+  },
+  {
+    ...creatorsJson[2],
+    data: unlockJourneyPlacesJson as PlacesData,
   },
 ];
 
@@ -53,7 +58,7 @@ function App() {
         <div className="map-heading">
           <div>
             <p className="eyebrow">Bilibili / {selectedCreator.name}</p>
-            <h1>旅行视频地点地图</h1>
+            <h1>视频地点地图</h1>
           </div>
           <div className="creator-switch" aria-label="选择 UP 主">
             {creatorData.map((creator) => (

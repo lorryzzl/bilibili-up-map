@@ -16,6 +16,7 @@ const DATA_DIR = path.resolve("data", DATA_SUBDIR);
 const RAW_PATH = path.join(DATA_DIR, "videos_raw.json");
 const OVERRIDES_PATH = path.join(DATA_DIR, "location_overrides.json");
 const OUTPUT_PATH = path.join(DATA_DIR, "videos_places.json");
+const SKIP_PLACE = Symbol("skip-place");
 
 const BUILTIN_PLACES = [
   { id: "florida", name: "佛罗里达", aliases: ["佛罗里达", "Florida"], lat: 27.6648, lng: -81.5158 },
@@ -124,8 +125,12 @@ function normalizePlaces(overrides) {
 }
 
 function findPlace(title, places, titleOverrides) {
-  const override = titleOverrides?.[title];
-  if (override) {
+  const hasOverride = Object.prototype.hasOwnProperty.call(titleOverrides ?? {}, title);
+  if (hasOverride) {
+    const override = titleOverrides[title];
+    if (override === null || override === false || override === "__skip__") {
+      return SKIP_PLACE;
+    }
     const place = places.find((candidate) => candidate.id === override || candidate.name === override);
     if (!place) throw new Error(`Title override for "${title}" points to unknown place: ${override}`);
     return place;
@@ -171,9 +176,11 @@ async function main() {
   const unresolved = [];
 
   for (const video of raw.videos) {
+    const titlePlace = findPlace(video.title, places, overrides.titleOverrides);
     const place =
-      findPlace(video.title, places, overrides.titleOverrides) ??
-      findPlace(video.source_collection?.title ?? "", places, overrides.titleOverrides);
+      titlePlace === SKIP_PLACE
+        ? null
+        : titlePlace ?? findPlace(video.source_collection?.title ?? "", places, overrides.titleOverrides);
     if (!place) {
       unresolved.push({ title: video.title, bvid: video.bvid });
       continue;

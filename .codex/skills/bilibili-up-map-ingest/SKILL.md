@@ -43,7 +43,7 @@ Create a one-time local snapshot. Do not build a browser-time API dependency and
 5. Apply location overrides:
    - Add missing aliases for countries, provinces, states, cities, and landmarks that appear in the titles or collection names.
    - Add coordinates for any new place id introduced by an alias.
-   - Add `titleOverrides` only for ambiguous full titles.
+   - Add `titleOverrides` only for ambiguous full titles. Use `null`, `false`, or `"__skip__"` when a built-in alias would otherwise create a false-positive map point.
    - Remove or avoid broad aliases that match common idioms or non-location phrases.
    - Rerun `scripts/build_places.mjs --dir <dataDir>` until remaining unresolved videos are genuinely location-free or unsafe to infer.
 

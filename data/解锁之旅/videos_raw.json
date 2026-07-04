@@ -1,0 +1,2505 @@
+{
+  "source": {
+    "name": "解锁之旅",
+    "mid": "3537104881584977",
+    "fetchedAt": "2026-07-04T17:56:12.888Z",
+    "seasonsFetched": 5,
+    "seasonVideos": 89,
+    "sourceMode": "seasons_only",
+    "partialSeasons": []
+  },
+  "videos": [
+    {
+      "aid": 116663626241554,
+      "bvid": "BV1wAV56yEru",
+      "ctime": 1780146054,
+      "duration": 1448,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i0.hdslb.com/bfs/archive/56dd46878ca85dfe06fe984c6a0f8e761d85f53e.jpg",
+      "playback_position": 0,
+      "pubdate": 1780279200,
+      "stat": {
+        "view": 26989,
+        "vt": 0,
+        "danmaku": 141
+      },
+      "state": 0,
+      "title": "一年之后还有谁？重返欧塞尔青训",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 7684946,
+        "title": "《解锁之旅》— 第4季",
+        "name": "合集·《解锁之旅》— 第4季"
+      },
+      "fetch_source": "season_list"
+    },
+    {
+      "aid": 116624753433223,
+      "bvid": "BV1ZuG66rEzS",
+      "ctime": 1779553689,
+      "duration": 2144,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i0.hdslb.com/bfs/archive/137d54fb6204fb516e0f498c00c9618160d07c34.jpg",
+      "playback_position": 0,
+      "pubdate": 1779674400,
+      "stat": {
+        "view": 28596,
+        "vt": 0,
+        "danmaku": 302
+      },
+      "state": 0,
+      "title": "目睹一个时代的终结！解锁曼城",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 7684946,
+        "title": "《解锁之旅》— 第4季",
+        "name": "合集·《解锁之旅》— 第4季"
+      },
+      "fetch_source": "season_list"
+    },
+    {
+      "aid": 116521741328070,
+      "bvid": "BV1QPR1BUEta",
+      "ctime": 1777981087,
+      "duration": 1733,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i1.hdslb.com/bfs/archive/60915109954ec632e9236bbd78c0cf098b852b97.jpg",
+      "playback_position": 0,
+      "pubdate": 1778032800,
+      "stat": {
+        "view": 23461,
+        "vt": 0,
+        "danmaku": 271
+      },
+      "state": 0,
+      "title": "解锁那不勒斯！那些可触碰的历史",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 7684946,
+        "title": "《解锁之旅》— 第4季",
+        "name": "合集·《解锁之旅》— 第4季"
+      },
+      "fetch_source": "season_list"
+    },
+    {
+      "aid": 116336000767905,
+      "bvid": "BV1gH9wBsEDr",
+      "ctime": 1775146821,
+      "duration": 2949,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i2.hdslb.com/bfs/archive/0ac1196cd85ba9c09b8fb2abea670841f32a3f37.jpg",
+      "playback_position": 0,
+      "pubdate": 1775181600,
+      "stat": {
+        "view": 82376,
+        "vt": 0,
+        "danmaku": 335
+      },
+      "state": 0,
+      "title": "解锁法甲又一年！职业联赛可以如此开放",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 7684946,
+        "title": "《解锁之旅》— 第4季",
+        "name": "合集·《解锁之旅》— 第4季"
+      },
+      "fetch_source": "season_list"
+    },
+    {
+      "aid": 116273237335860,
+      "bvid": "BV1e4A3zLEny",
+      "ctime": 1774189350,
+      "duration": 1525,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i1.hdslb.com/bfs/archive/13076c6bbe190a2cebcb80624d08670bb3ba1590.jpg",
+      "playback_position": 0,
+      "pubdate": 1774231200,
+      "stat": {
+        "view": 15441,
+        "vt": 0,
+        "danmaku": 172
+      },
+      "state": 0,
+      "title": "解锁女足亚洲杯半决赛！离决赛的一步之遥",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 7684946,
+        "title": "《解锁之旅》— 第4季",
+        "name": "合集·《解锁之旅》— 第4季"
+      },
+      "fetch_source": "season_list"
+    },
+    {
+      "aid": 116239531841523,
+      "bvid": "BV1cMw2zHEs1",
+      "ctime": 1773674930,
+      "duration": 2085,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i2.hdslb.com/bfs/archive/45a58e5ace4c588b35640ba102c8fde2d749976e.jpg",
+      "playback_position": 0,
+      "pubdate": 1773712800,
+      "stat": {
+        "view": 397472,
+        "vt": 0,
+        "danmaku": 333
+      },
+      "state": 0,
+      "title": "解锁中国女足！冲出亚洲的胜利",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 7684946,
+        "title": "《解锁之旅》— 第4季",
+        "name": "合集·《解锁之旅》— 第4季"
+      },
+      "fetch_source": "season_list"
+    },
+    {
+      "aid": 116160091660139,
+      "bvid": "BV194P7zaEc5",
+      "ctime": 1772462744,
+      "duration": 1128,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i1.hdslb.com/bfs/archive/3b2be3a51878e79f7e24074e94ac5b0dd2a29899.jpg",
+      "playback_position": 0,
+      "pubdate": 1772503200,
+      "stat": {
+        "view": 28946,
+        "vt": 0,
+        "danmaku": 252
+      },
+      "state": 0,
+      "title": "解锁古广明！40年前的留洋之旅",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 2820127,
+        "title": "《解锁之旅》-60+系列",
+        "name": "合集·《解锁之旅》-60+系列"
+      },
+      "fetch_source": "season_list"
+    },
+    {
+      "aid": 115764065476035,
+      "bvid": "BV1FnB4BMEm1",
+      "ctime": 1766419669,
+      "duration": 220,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i2.hdslb.com/bfs/archive/f45b5cc17507bf817f0b3ec9a69eab29fba30fc6.jpg",
+      "playback_position": 0,
+      "pubdate": 1766455200,
+      "stat": {
+        "view": 32409,
+        "vt": 0,
+        "danmaku": 57
+      },
+      "state": 0,
+      "title": "解锁特别篇！侯森的故事",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 4494504,
+        "title": "《解锁之旅》 — 第3季",
+        "name": "合集·《解锁之旅》 — 第3季"
+      },
+      "fetch_source": "season_detail"
+    },
+    {
+      "aid": 115695580945988,
+      "bvid": "BV1XemtBSEFA",
+      "ctime": 1765375120,
+      "duration": 2751,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i0.hdslb.com/bfs/archive/22b80b9563cbfdae3b003bcf32e3c9b1fe2a6f35.jpg",
+      "playback_position": 0,
+      "pubdate": 1765418400,
+      "stat": {
+        "view": 120273,
+        "vt": 0,
+        "danmaku": 1628
+      },
+      "state": 0,
+      "title": "解锁足协杯决赛！汇聚众人希望的争冠战",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 4494504,
+        "title": "《解锁之旅》 — 第3季",
+        "name": "合集·《解锁之旅》 — 第3季"
+      },
+      "fetch_source": "season_detail"
+    },
+    {
+      "aid": 115643739281543,
+      "bvid": "BV1ZUSCBGE4M",
+      "ctime": 1764583885,
+      "duration": 1315,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i0.hdslb.com/bfs/archive/e9b89b104e6b41973d97f722f4d0c96fcc8f5e50.jpg",
+      "playback_position": 0,
+      "pubdate": 1764640800,
+      "stat": {
+        "view": 76832,
+        "vt": 0,
+        "danmaku": 721
+      },
+      "state": 0,
+      "title": "解锁U-17亚预赛！支撑大比分胜利的细节",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 4494504,
+        "title": "《解锁之旅》 — 第3季",
+        "name": "合集·《解锁之旅》 — 第3季"
+      },
+      "fetch_source": "season_detail"
+    },
+    {
+      "aid": 115616577033035,
+      "bvid": "BV12UUeBtEuC",
+      "ctime": 1764169352,
+      "duration": 2798,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i1.hdslb.com/bfs/archive/00c0014de80ebd402b2ce2db3aaf35ff97dde89b.jpg",
+      "playback_position": 0,
+      "pubdate": 1764208800,
+      "stat": {
+        "view": 347040,
+        "vt": 0,
+        "danmaku": 1606
+      },
+      "state": 0,
+      "title": "解锁津门虎vs申花！恩怨交织的众生相",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 4494504,
+        "title": "《解锁之旅》 — 第3季",
+        "name": "合集·《解锁之旅》 — 第3季"
+      },
+      "fetch_source": "season_detail"
+    },
+    {
+      "aid": 115525845914744,
+      "bvid": "BV1qCCFBKEPt",
+      "ctime": 1762784718,
+      "duration": 2579,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i2.hdslb.com/bfs/archive/8025ccf21a8d7b51cc08f2f343c8bc97ad5f14d9.jpg",
+      "playback_position": 0,
+      "pubdate": 1762826400,
+      "stat": {
+        "view": 53817,
+        "vt": 0,
+        "danmaku": 836
+      },
+      "state": 0,
+      "title": "解锁重庆铜梁龙！40岁黄希扬和他的坚守",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 4494504,
+        "title": "《解锁之旅》 — 第3季",
+        "name": "合集·《解锁之旅》 — 第3季"
+      },
+      "fetch_source": "season_detail"
+    },
+    {
+      "aid": 115480027271268,
+      "bvid": "BV1wD1FBEEuV",
+      "ctime": 1762085791,
+      "duration": 2239,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i1.hdslb.com/bfs/archive/fdd8e1312cba0b1ffcf4086f62fc1d26d5da31bd.jpg",
+      "playback_position": 0,
+      "pubdate": 1762135200,
+      "stat": {
+        "view": 43092,
+        "vt": 0,
+        "danmaku": 292
+      },
+      "state": 0,
+      "title": "解锁丽江足球！职业边缘和快乐足球",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 4494504,
+        "title": "《解锁之旅》 — 第3季",
+        "name": "合集·《解锁之旅》 — 第3季"
+      },
+      "fetch_source": "season_detail"
+    },
+    {
+      "aid": 115355758567213,
+      "bvid": "BV1eW4AzUEEp",
+      "ctime": 1760189498,
+      "duration": 889,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i1.hdslb.com/bfs/archive/673be289e948078a32971b13e244fda7ef21b78e.jpg",
+      "playback_position": 0,
+      "pubdate": 1760320800,
+      "stat": {
+        "view": 29347,
+        "vt": 0,
+        "danmaku": 209
+      },
+      "state": 0,
+      "title": "解锁卡纳瓦罗！回望中国足球往事",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 4494504,
+        "title": "《解锁之旅》 — 第3季",
+        "name": "合集·《解锁之旅》 — 第3季"
+      },
+      "fetch_source": "season_detail"
+    },
+    {
+      "aid": 115293984726772,
+      "bvid": "BV1CLnmzgEFT",
+      "ctime": 1759247534,
+      "duration": 1728,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i0.hdslb.com/bfs/archive/1d04dd7902001edd01f21db7ff8f63eda3a8cf55.jpg",
+      "playback_position": 0,
+      "pubdate": 1759284000,
+      "stat": {
+        "view": 31141,
+        "vt": 0,
+        "danmaku": 404
+      },
+      "state": 0,
+      "title": "解锁女超冠军！当苦尽甘来遇到小花初开",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 4494504,
+        "title": "《解锁之旅》 — 第3季",
+        "name": "合集·《解锁之旅》 — 第3季"
+      },
+      "fetch_source": "season_detail"
+    },
+    {
+      "aid": 115188875467534,
+      "bvid": "BV1zcHrzJENJ",
+      "ctime": 1757643339,
+      "duration": 2303,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i1.hdslb.com/bfs/archive/f923a12e9a907c37ae21463a81a735f8c5b5f293.jpg",
+      "playback_position": 0,
+      "pubdate": 1757901600,
+      "stat": {
+        "view": 47943,
+        "vt": 0,
+        "danmaku": 535
+      },
+      "state": 0,
+      "title": "解锁吴澄舒和王妍雯！与第戎女足一同艰难生存",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 4494504,
+        "title": "《解锁之旅》 — 第3季",
+        "name": "合集·《解锁之旅》 — 第3季"
+      },
+      "fetch_source": "season_detail"
+    },
+    {
+      "aid": 115111113072031,
+      "bvid": "BV1och9zgESM",
+      "ctime": 1756456951,
+      "duration": 2075,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i0.hdslb.com/bfs/archive/a4aadb802d3c75b257b60685a1d8a03ffcbe6110.jpg",
+      "playback_position": 0,
+      "pubdate": 1757296800,
+      "stat": {
+        "view": 94224,
+        "vt": 0,
+        "danmaku": 923
+      },
+      "state": 0,
+      "title": "解锁刘邵子洋！从拜仁到霍恩的留洋之路",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 4494504,
+        "title": "《解锁之旅》 — 第3季",
+        "name": "合集·《解锁之旅》 — 第3季"
+      },
+      "fetch_source": "season_detail"
+    },
+    {
+      "aid": 115106281233606,
+      "bvid": "BV1C7hmzNEiU",
+      "ctime": 1756382987,
+      "duration": 2109,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i0.hdslb.com/bfs/archive/8e6f26e9858eb609aafce62f37a40c6050e8daf2.jpg",
+      "playback_position": 0,
+      "pubdate": 1756432800,
+      "stat": {
+        "view": 89173,
+        "vt": 0,
+        "danmaku": 751
+      },
+      "state": 0,
+      "title": "解锁杜月徵！和西协甲的保级战",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 4494504,
+        "title": "《解锁之旅》 — 第3季",
+        "name": "合集·《解锁之旅》 — 第3季"
+      },
+      "fetch_source": "season_detail"
+    },
+    {
+      "aid": 115059355294367,
+      "bvid": "BV1QqeuzmEym",
+      "ctime": 1755666792,
+      "duration": 2400,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i1.hdslb.com/bfs/archive/24326840288c9875c7814d4d57084a47d4de653e.jpg",
+      "playback_position": 0,
+      "pubdate": 1755741600,
+      "stat": {
+        "view": 98617,
+        "vt": 0,
+        "danmaku": 538
+      },
+      "state": 0,
+      "title": "解锁观赛德甲！多特蒙德vs狼堡和美因茨vs法兰克福",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 4494504,
+        "title": "《解锁之旅》 — 第3季",
+        "name": "合集·《解锁之旅》 — 第3季"
+      },
+      "fetch_source": "season_detail"
+    },
+    {
+      "aid": 115021858280654,
+      "bvid": "BV14DbYzbEM2",
+      "ctime": 1755095175,
+      "duration": 1797,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i2.hdslb.com/bfs/archive/4b8d13bf4170ae51ef8614731890735707771b61.jpg",
+      "playback_position": 0,
+      "pubdate": 1755136800,
+      "stat": {
+        "view": 50748,
+        "vt": 0,
+        "danmaku": 369
+      },
+      "state": 0,
+      "title": "解锁谢初筠！年轻人和他的“职业大考”",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 4494504,
+        "title": "《解锁之旅》 — 第3季",
+        "name": "合集·《解锁之旅》 — 第3季"
+      },
+      "fetch_source": "season_detail"
+    },
+    {
+      "aid": 114987246820538,
+      "bvid": "BV1VftzzWE73",
+      "ctime": 1754566482,
+      "duration": 2857,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i1.hdslb.com/bfs/archive/780293e33de205d0a17535acab6fe179f9715a77.jpg",
+      "playback_position": 0,
+      "pubdate": 1754618400,
+      "stat": {
+        "view": 81447,
+        "vt": 0,
+        "danmaku": 515
+      },
+      "state": 0,
+      "title": "解锁巴塞罗那德比！保级与争冠的交锋",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 4494504,
+        "title": "《解锁之旅》 — 第3季",
+        "name": "合集·《解锁之旅》 — 第3季"
+      },
+      "fetch_source": "season_detail"
+    },
+    {
+      "aid": 114788084487217,
+      "bvid": "BV1w83TzKEyP",
+      "ctime": 1751528003,
+      "duration": 2232,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i0.hdslb.com/bfs/archive/f17c7cbdf2ffdc0bc012bbc7869ecf672091348e.jpg",
+      "playback_position": 0,
+      "pubdate": 1751594400,
+      "stat": {
+        "view": 111357,
+        "vt": 0,
+        "danmaku": 416
+      },
+      "state": 0,
+      "title": "解锁逐梦德甲！门兴与狼堡的双城过往",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 4494504,
+        "title": "《解锁之旅》 — 第3季",
+        "name": "合集·《解锁之旅》 — 第3季"
+      },
+      "fetch_source": "season_detail"
+    },
+    {
+      "aid": 114761442335742,
+      "bvid": "BV129KmzVE58",
+      "ctime": 1751121606,
+      "duration": 2416,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i2.hdslb.com/bfs/archive/68a813d9a39b03023a6187b17c89fe16c7389b28.jpg",
+      "playback_position": 0,
+      "pubdate": 1751162400,
+      "stat": {
+        "view": 195389,
+        "vt": 0,
+        "danmaku": 660
+      },
+      "state": 0,
+      "title": "解锁逐梦德甲！90分钟幕后的人和事",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 4494504,
+        "title": "《解锁之旅》 — 第3季",
+        "name": "合集·《解锁之旅》 — 第3季"
+      },
+      "fetch_source": "season_detail"
+    },
+    {
+      "aid": 114694232743778,
+      "bvid": "BV1zKNhz7Ed8",
+      "ctime": 1750095569,
+      "duration": 2408,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i1.hdslb.com/bfs/archive/e1ca3a0d92c3ebf5d3e8ba261d4c7435f089303d.jpg",
+      "playback_position": 0,
+      "pubdate": 1750125600,
+      "stat": {
+        "view": 56173,
+        "vt": 0,
+        "danmaku": 1041
+      },
+      "state": 0,
+      "title": "解锁中国巴林世预赛！周期结束与世代交替",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 4494504,
+        "title": "《解锁之旅》 — 第3季",
+        "name": "合集·《解锁之旅》 — 第3季"
+      },
+      "fetch_source": "season_detail"
+    },
+    {
+      "aid": 114642777085354,
+      "bvid": "BV1sHT2zgEdH",
+      "ctime": 1749311180,
+      "duration": 2865,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i1.hdslb.com/bfs/archive/35d691800d4a882cf5618bf3a37ed6c7cad83d40.jpg",
+      "playback_position": 0,
+      "pubdate": 1749348000,
+      "stat": {
+        "view": 102536,
+        "vt": 0,
+        "danmaku": 1818
+      },
+      "state": 0,
+      "title": "解锁印尼中国世预赛！输掉比赛继续等待",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 4494504,
+        "title": "《解锁之旅》 — 第3季",
+        "name": "合集·《解锁之旅》 — 第3季"
+      },
+      "fetch_source": "season_detail"
+    },
+    {
+      "aid": 114454268219598,
+      "bvid": "BV1m8VqzeE6L",
+      "ctime": 1746433920,
+      "duration": 3356,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i1.hdslb.com/bfs/archive/acbf29ee794cc5518fbe59d1525366abb1bd7dd7.jpg",
+      "playback_position": 0,
+      "pubdate": 1746496800,
+      "stat": {
+        "view": 81186,
+        "vt": 0,
+        "danmaku": 905
+      },
+      "state": 0,
+      "title": "解锁奥斯卡的半年前后！和回到中超的云南足球",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 4494504,
+        "title": "《解锁之旅》 — 第3季",
+        "name": "合集·《解锁之旅》 — 第3季"
+      },
+      "fetch_source": "season_detail"
+    },
+    {
+      "aid": 114387897619143,
+      "bvid": "BV1WxLazSEnr",
+      "ctime": 1745421853,
+      "duration": 2869,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i2.hdslb.com/bfs/archive/be075c59f9d608a1837bebdddfaf14c06c115732.jpg",
+      "playback_position": 0,
+      "pubdate": 1745460000,
+      "stat": {
+        "view": 191909,
+        "vt": 0,
+        "danmaku": 739
+      },
+      "state": 0,
+      "title": "解锁西班牙第5级联赛！和在马德里踢球的中国人",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 4494504,
+        "title": "《解锁之旅》 — 第3季",
+        "name": "合集·《解锁之旅》 — 第3季"
+      },
+      "fetch_source": "season_detail"
+    },
+    {
+      "aid": 114345434420564,
+      "bvid": "BV1Q2oPYjEyf",
+      "ctime": 1744773532,
+      "duration": 2336,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i0.hdslb.com/bfs/archive/01a027ca71686d29f26157e16501bbae7ed47020.jpg",
+      "playback_position": 0,
+      "pubdate": 1744855200,
+      "stat": {
+        "view": 28023,
+        "vt": 0,
+        "danmaku": 549
+      },
+      "state": 0,
+      "title": "解锁西甲瓦伦西亚！百年球场里的历史碎片",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 4494504,
+        "title": "《解锁之旅》 — 第3季",
+        "name": "合集·《解锁之旅》 — 第3季"
+      },
+      "fetch_source": "season_detail"
+    },
+    {
+      "aid": 114302300197536,
+      "bvid": "BV1FjdWY1ECo",
+      "ctime": 1744115085,
+      "duration": 3030,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i2.hdslb.com/bfs/archive/45efbc4fa154523644d30158e5a3c94bda582f3b.jpg",
+      "playback_position": 0,
+      "pubdate": 1744164000,
+      "stat": {
+        "view": 54329,
+        "vt": 0,
+        "danmaku": 706
+      },
+      "state": 0,
+      "title": "解锁安德雷斯！和瓦伦西亚的青训底蕴",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 4494504,
+        "title": "《解锁之旅》 — 第3季",
+        "name": "合集·《解锁之旅》 — 第3季"
+      },
+      "fetch_source": "season_detail"
+    },
+    {
+      "aid": 114161136704667,
+      "bvid": "BV1ZeQzYCEbr",
+      "ctime": 1741961195,
+      "duration": 3486,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i1.hdslb.com/bfs/archive/0969c74b1f9b583cd157a4e0d023877dd6164696.jpg",
+      "playback_position": 0,
+      "pubdate": 1743472800,
+      "stat": {
+        "view": 90648,
+        "vt": 0,
+        "danmaku": 671
+      },
+      "state": 0,
+      "title": "解锁欧塞尔！小城中的竞争与淘汰",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 4494504,
+        "title": "《解锁之旅》 — 第3季",
+        "name": "合集·《解锁之旅》 — 第3季"
+      },
+      "fetch_source": "season_detail"
+    },
+    {
+      "aid": 114241214355127,
+      "bvid": "BV1LvooYvEAE",
+      "ctime": 1743183192,
+      "duration": 2589,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i2.hdslb.com/bfs/archive/98c0f98211c9baa41f5b3803662730b0b42ec42c.jpg",
+      "playback_position": 0,
+      "pubdate": 1743213600,
+      "stat": {
+        "view": 1523272,
+        "vt": 0,
+        "danmaku": 831
+      },
+      "state": 0,
+      "title": "解锁中澳世预赛！没有喜悦也没丢掉希望",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 4494504,
+        "title": "《解锁之旅》 — 第3季",
+        "name": "合集·《解锁之旅》 — 第3季"
+      },
+      "fetch_source": "season_detail"
+    },
+    {
+      "aid": 114139225658157,
+      "bvid": "BV1iARjY7E6b",
+      "ctime": 1741627893,
+      "duration": 3018,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i2.hdslb.com/bfs/archive/d7e79776076c55f62061b77a48f25b99af7a0443.jpg",
+      "playback_position": 0,
+      "pubdate": 1741658400,
+      "stat": {
+        "view": 314256,
+        "vt": 0,
+        "danmaku": 903
+      },
+      "state": 0,
+      "title": "解锁法甲巴黎！从顶级俱乐部开始探索欧洲足球",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 4494504,
+        "title": "《解锁之旅》 — 第3季",
+        "name": "合集·《解锁之旅》 — 第3季"
+      },
+      "fetch_source": "season_detail"
+    },
+    {
+      "aid": 114060204971700,
+      "bvid": "BV1CpP4e2Egt",
+      "ctime": 1740421743,
+      "duration": 3312,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i1.hdslb.com/bfs/archive/ddf012815d285eb081710ce34fc9d9c611154c27.jpg",
+      "playback_position": 0,
+      "pubdate": 1740448800,
+      "stat": {
+        "view": 293816,
+        "vt": 0,
+        "danmaku": 1542
+      },
+      "state": 0,
+      "title": "解锁U-20亚洲杯！年轻人的决心与泪水",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 4494504,
+        "title": "《解锁之旅》 — 第3季",
+        "name": "合集·《解锁之旅》 — 第3季"
+      },
+      "fetch_source": "season_list"
+    },
+    {
+      "aid": 113995780527887,
+      "bvid": "BV1gqKHeSE35",
+      "ctime": 1739437998,
+      "duration": 1622,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i0.hdslb.com/bfs/archive/ae88a9d14a1abc6941c3e2d6de8e5dabf2759a80.jpg",
+      "playback_position": 0,
+      "pubdate": 1739498400,
+      "stat": {
+        "view": 36907,
+        "vt": 0,
+        "danmaku": 431
+      },
+      "state": 0,
+      "title": "解锁越南北部德比！“自然发生”的里程碑时刻",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 4494504,
+        "title": "《解锁之旅》 — 第3季",
+        "name": "合集·《解锁之旅》 — 第3季"
+      },
+      "fetch_source": "season_list"
+    },
+    {
+      "aid": 113945885021833,
+      "bvid": "BV14jPBenEGQ",
+      "ctime": 1738676794,
+      "duration": 2767,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i2.hdslb.com/bfs/archive/03a566c9be7be5f59e24f466a98368de31a28b9d.jpg",
+      "playback_position": 0,
+      "pubdate": 1738720800,
+      "stat": {
+        "view": 165473,
+        "vt": 0,
+        "danmaku": 1211
+      },
+      "state": 0,
+      "title": "解锁老挝联赛！绿皮车和大通铺的足球人生",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 4494504,
+        "title": "《解锁之旅》 — 第3季",
+        "name": "合集·《解锁之旅》 — 第3季"
+      },
+      "fetch_source": "season_list"
+    },
+    {
+      "aid": 113893372334648,
+      "bvid": "BV1PDFNe5ELV",
+      "ctime": 1737875264,
+      "duration": 3439,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i2.hdslb.com/bfs/archive/08b3c2667b56aa22cd22c65d07abb1e1645af72e.jpg",
+      "playback_position": 0,
+      "pubdate": 1737943200,
+      "stat": {
+        "view": 68747,
+        "vt": 0,
+        "danmaku": 1078
+      },
+      "state": 0,
+      "title": "解锁怒放竞技场！奔向更大世界的一天",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 4494504,
+        "title": "《解锁之旅》 — 第3季",
+        "name": "合集·《解锁之旅》 — 第3季"
+      },
+      "fetch_source": "season_list"
+    },
+    {
+      "aid": 113855824927585,
+      "bvid": "BV1qswkeCES4",
+      "ctime": 1737304241,
+      "duration": 3274,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i0.hdslb.com/bfs/archive/39fd9b19c6724a9c3b58f62bfdb4bcb3c46f8e3c.jpg",
+      "playback_position": 0,
+      "pubdate": 1737338400,
+      "stat": {
+        "view": 121769,
+        "vt": 0,
+        "danmaku": 845
+      },
+      "state": 0,
+      "title": "解锁湖南湘成女足！山中待放的小花",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 4494504,
+        "title": "《解锁之旅》 — 第3季",
+        "name": "合集·《解锁之旅》 — 第3季"
+      },
+      "fetch_source": "season_list"
+    },
+    {
+      "aid": 113776250591815,
+      "bvid": "BV1QmrTYEE3K",
+      "ctime": 1736089636,
+      "duration": 3341,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i0.hdslb.com/bfs/archive/34c7c43b30ad100f360b505cfcf62c7f9a8df7c1.jpg",
+      "playback_position": 0,
+      "pubdate": 1736128800,
+      "stat": {
+        "view": 77673,
+        "vt": 0,
+        "danmaku": 1028
+      },
+      "state": 0,
+      "title": "解锁奥斯卡的日常！以及他的告别",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 4494504,
+        "title": "《解锁之旅》 — 第3季",
+        "name": "合集·《解锁之旅》 — 第3季"
+      },
+      "fetch_source": "season_list"
+    },
+    {
+      "aid": 113704846758683,
+      "bvid": "BV15dCjYQEiC",
+      "ctime": 1734998726,
+      "duration": 2671,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i2.hdslb.com/bfs/archive/9c32626d0d331f0de012d313c010bedf540292db.jpg",
+      "playback_position": 0,
+      "pubdate": 1735005600,
+      "stat": {
+        "view": 72812,
+        "vt": 0,
+        "danmaku": 984
+      },
+      "state": 0,
+      "title": "解锁一次重聚！并开始新的挑战",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 2111375,
+        "title": "《解锁之旅》 — 第2季",
+        "name": "合集·《解锁之旅》 — 第2季"
+      },
+      "fetch_source": "season_detail"
+    },
+    {
+      "aid": 113580158490980,
+      "bvid": "BV1LZ6FYvE4U",
+      "ctime": 1733095878,
+      "duration": 2535,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i0.hdslb.com/bfs/archive/a9a28af248d9a297a44e7a637b82624da0d6f7ee.jpg",
+      "playback_position": 0,
+      "pubdate": 1733104800,
+      "stat": {
+        "view": 62957,
+        "vt": 0,
+        "danmaku": 1514
+      },
+      "state": 0,
+      "title": "解锁足协杯决赛！国内赛事的年尾收官",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 2111375,
+        "title": "《解锁之旅》 — 第2季",
+        "name": "合集·《解锁之旅》 — 第2季"
+      },
+      "fetch_source": "season_detail"
+    },
+    {
+      "aid": 113529273260755,
+      "bvid": "BV1JTBkYXES9",
+      "ctime": 1732320475,
+      "duration": 3198,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i2.hdslb.com/bfs/archive/eb03d09926cd88daa86de7a21b75be823fef81fb.jpg",
+      "playback_position": 0,
+      "pubdate": 1732327200,
+      "stat": {
+        "view": 550540,
+        "vt": 0,
+        "danmaku": 2806
+      },
+      "state": 0,
+      "title": "解锁中日世预赛！希望生长但前路漫长",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 2111375,
+        "title": "《解锁之旅》 — 第2季",
+        "name": "合集·《解锁之旅》 — 第2季"
+      },
+      "fetch_source": "season_detail"
+    },
+    {
+      "aid": 113427737547235,
+      "bvid": "BV1sgD4YUEQG",
+      "ctime": 1730770382,
+      "duration": 2235,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i1.hdslb.com/bfs/archive/cbd155526b12caf34a9b2ea5c1da84d27735060f.jpg",
+      "playback_position": 0,
+      "pubdate": 1730770382,
+      "stat": {
+        "view": 71787,
+        "vt": 0,
+        "danmaku": 1307
+      },
+      "state": 0,
+      "title": "解锁成都中超！凤凰山的乐与路",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 2111375,
+        "title": "《解锁之旅》 — 第2季",
+        "name": "合集·《解锁之旅》 — 第2季"
+      },
+      "fetch_source": "season_detail"
+    },
+    {
+      "aid": 113397471385580,
+      "bvid": "BV1iRSGYtEYA",
+      "ctime": 1730309990,
+      "duration": 2062,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i1.hdslb.com/bfs/archive/d45e3c2d03e124049f6db4fe0557ef9282bcfd77.jpg",
+      "playback_position": 0,
+      "pubdate": 1730340000,
+      "stat": {
+        "view": 65226,
+        "vt": 0,
+        "danmaku": 1923
+      },
+      "state": 0,
+      "title": "解锁中超申花深圳！当争冠遇到保级",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 2111375,
+        "title": "《解锁之旅》 — 第2季",
+        "name": "合集·《解锁之旅》 — 第2季"
+      },
+      "fetch_source": "season_detail"
+    },
+    {
+      "aid": 113328718421577,
+      "bvid": "BV1GeCmYMEkM",
+      "ctime": 1729259582,
+      "duration": 2778,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i1.hdslb.com/bfs/archive/864f3f27721d7c36f2cc0b1dafde305f6ee5ebb5.jpg",
+      "playback_position": 0,
+      "pubdate": 1729303200,
+      "stat": {
+        "view": 215228,
+        "vt": 0,
+        "danmaku": 3343
+      },
+      "state": 0,
+      "title": "解锁中印世预赛！拼了，赢了",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 2111375,
+        "title": "《解锁之旅》 — 第2季",
+        "name": "合集·《解锁之旅》 — 第2季"
+      },
+      "fetch_source": "season_detail"
+    },
+    {
+      "aid": 113266978197690,
+      "bvid": "BV1Yk2LYpENa",
+      "ctime": 1728318168,
+      "duration": 1739,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i0.hdslb.com/bfs/archive/11eb05884ec16167be91b8312c1ecff3cf5fcc01.jpg",
+      "playback_position": 0,
+      "pubdate": 1728352800,
+      "stat": {
+        "view": 44688,
+        "vt": 0,
+        "danmaku": 349
+      },
+      "state": 0,
+      "title": "解锁开放场大连站！一个主教练的首秀和下课",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 2111375,
+        "title": "《解锁之旅》 — 第2季",
+        "name": "合集·《解锁之旅》 — 第2季"
+      },
+      "fetch_source": "season_detail"
+    },
+    {
+      "aid": 113206546731593,
+      "bvid": "BV1DYxnewEDP",
+      "ctime": 1727396324,
+      "duration": 3566,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i0.hdslb.com/bfs/archive/018dbe1b401666e378d88da882c3cca68e2b8a13.jpg",
+      "playback_position": 0,
+      "pubdate": 1727402400,
+      "stat": {
+        "view": 79064,
+        "vt": 0,
+        "danmaku": 1796
+      },
+      "state": 0,
+      "title": "解锁河南中超！一家足球俱乐部的30岁生日",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 2111375,
+        "title": "《解锁之旅》 — 第2季",
+        "name": "合集·《解锁之旅》 — 第2季"
+      },
+      "fetch_source": "season_detail"
+    },
+    {
+      "aid": 113142759693129,
+      "bvid": "BV1dx4QecE61",
+      "ctime": 1726422819,
+      "duration": 3003,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i2.hdslb.com/bfs/archive/7c85f73921467d25c5ee142df72c6704eea8036f.jpg",
+      "playback_position": 0,
+      "pubdate": 1726452000,
+      "stat": {
+        "view": 62414,
+        "vt": 0,
+        "danmaku": 1745
+      },
+      "state": 0,
+      "title": "解锁中沙世预赛！从梦幻开局到落寞雨夜",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 2111375,
+        "title": "《解锁之旅》 — 第2季",
+        "name": "合集·《解锁之旅》 — 第2季"
+      },
+      "fetch_source": "season_detail"
+    },
+    {
+      "aid": 113063755776372,
+      "bvid": "BV1RoHveTEAN",
+      "ctime": 1725216479,
+      "duration": 3420,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i0.hdslb.com/bfs/archive/8e7e5cd98061e62651f6d8018abc94a1507c5dae.jpg",
+      "playback_position": 0,
+      "pubdate": 1725246000,
+      "stat": {
+        "view": 488701,
+        "vt": 0,
+        "danmaku": 2081
+      },
+      "state": 0,
+      "title": "解锁你的愿望！当国脚打通球迷的电话",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 2111375,
+        "title": "《解锁之旅》 — 第2季",
+        "name": "合集·《解锁之旅》 — 第2季"
+      },
+      "fetch_source": "season_detail"
+    },
+    {
+      "aid": 113006679688398,
+      "bvid": "BV12VWjerEg2",
+      "ctime": 1724345772,
+      "duration": 2401,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i1.hdslb.com/bfs/archive/7aac08921e037f998d29b9fefc411b9682a7148b.jpg",
+      "playback_position": 0,
+      "pubdate": 1724378400,
+      "stat": {
+        "view": 1069137,
+        "vt": 0,
+        "danmaku": 1069
+      },
+      "state": 0,
+      "title": "解锁又一年百队杯！12岁的夏天和告别",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 2111375,
+        "title": "《解锁之旅》 — 第2季",
+        "name": "合集·《解锁之旅》 — 第2季"
+      },
+      "fetch_source": "season_detail"
+    },
+    {
+      "aid": 1106407264,
+      "bvid": "BV1Ww4m1k78B",
+      "ctime": 1723069519,
+      "duration": 3226,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i1.hdslb.com/bfs/archive/dda05c41ca096dab7d9db5a1e42eb37c7d796010.jpg",
+      "playback_position": 0,
+      "pubdate": 1723082400,
+      "stat": {
+        "view": 99776,
+        "vt": 0,
+        "danmaku": 1649
+      },
+      "state": 0,
+      "title": "解锁又一年京沪德比！热点比赛的日常力量",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 2111375,
+        "title": "《解锁之旅》 — 第2季",
+        "name": "合集·《解锁之旅》 — 第2季"
+      },
+      "fetch_source": "season_detail"
+    },
+    {
+      "aid": 1906317432,
+      "bvid": "BV18U411U7D2",
+      "ctime": 1721765722,
+      "duration": 3580,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i0.hdslb.com/bfs/archive/ce3262c4954cb7e7b1669449dda3c03d52899c8e.jpg",
+      "playback_position": 0,
+      "pubdate": 1721786400,
+      "stat": {
+        "view": 151352,
+        "vt": 0,
+        "danmaku": 922
+      },
+      "state": 0,
+      "title": "解锁阿那亚大师赛！解锁FC夺冠之旅",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 2111375,
+        "title": "《解锁之旅》 — 第2季",
+        "name": "合集·《解锁之旅》 — 第2季"
+      },
+      "fetch_source": "season_detail"
+    },
+    {
+      "aid": 1056056426,
+      "bvid": "BV1mH4y1w7uU",
+      "ctime": 1721263752,
+      "duration": 2500,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i0.hdslb.com/bfs/archive/19186f1a3412060c165dc2e42353c962c92dd525.jpg",
+      "playback_position": 0,
+      "pubdate": 1721268000,
+      "stat": {
+        "view": 47890,
+        "vt": 0,
+        "danmaku": 948
+      },
+      "state": 0,
+      "title": "解锁欧洲杯！英格兰的“亚军前传”",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 2111375,
+        "title": "《解锁之旅》 — 第2季",
+        "name": "合集·《解锁之旅》 — 第2季"
+      },
+      "fetch_source": "season_detail"
+    },
+    {
+      "aid": 1205678151,
+      "bvid": "BV1Rf421D7Dd",
+      "ctime": 1718152975,
+      "duration": 3372,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i1.hdslb.com/bfs/archive/b0fd49554fe5e8a6c00bb6ab92998a195e70b5a1.jpg",
+      "playback_position": 0,
+      "pubdate": 1718159100,
+      "stat": {
+        "view": 109718,
+        "vt": 0,
+        "danmaku": 2233
+      },
+      "state": 0,
+      "title": "解锁中泰世预赛！那些迈进18强之前的艰难时刻",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 2111375,
+        "title": "《解锁之旅》 — 第2季",
+        "name": "合集·《解锁之旅》 — 第2季"
+      },
+      "fetch_source": "season_detail"
+    },
+    {
+      "aid": 1954811932,
+      "bvid": "BV1Zy411h7Ky",
+      "ctime": 1716310138,
+      "duration": 2430,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i1.hdslb.com/bfs/archive/43e391b795ad43a098ea6cdcdcff6dd046024104.jpg",
+      "playback_position": 0,
+      "pubdate": 1716343200,
+      "stat": {
+        "view": 99890,
+        "vt": 0,
+        "danmaku": 656
+      },
+      "state": 0,
+      "title": "解锁解锁开放场！传说中的蛇年特别节目",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 2111375,
+        "title": "《解锁之旅》 — 第2季",
+        "name": "合集·《解锁之旅》 — 第2季"
+      },
+      "fetch_source": "season_detail"
+    },
+    {
+      "aid": 1404708107,
+      "bvid": "BV1tr421j7Qj",
+      "ctime": 1715796828,
+      "duration": 2980,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i2.hdslb.com/bfs/archive/042530f3caafb5a8cfd2bcf4db90023880c87791.jpg",
+      "playback_position": 0,
+      "pubdate": 1715824800,
+      "stat": {
+        "view": 59953,
+        "vt": 0,
+        "danmaku": 1363
+      },
+      "state": 0,
+      "title": "解锁武汉中超！数字和人的温度差",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 2111375,
+        "title": "《解锁之旅》 — 第2季",
+        "name": "合集·《解锁之旅》 — 第2季"
+      },
+      "fetch_source": "season_detail"
+    },
+    {
+      "aid": 1554021174,
+      "bvid": "BV1c142167NU",
+      "ctime": 1715095864,
+      "duration": 2050,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i2.hdslb.com/bfs/archive/c9605a809c26d9a34f8cfc6d283a7ecee674747f.jpg",
+      "playback_position": 0,
+      "pubdate": 1715137200,
+      "stat": {
+        "view": 193605,
+        "vt": 0,
+        "danmaku": 442
+      },
+      "state": 0,
+      "title": "解锁解锁周边！我们的球衣上架了！",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 2111375,
+        "title": "《解锁之旅》 — 第2季",
+        "name": "合集·《解锁之旅》 — 第2季"
+      },
+      "fetch_source": "season_detail"
+    },
+    {
+      "aid": 1303962361,
+      "bvid": "BV16M4m1o7gg",
+      "ctime": 1714411611,
+      "duration": 3231,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i1.hdslb.com/bfs/archive/018d1adf70d3ee52aa2834cd5f15c2a9417d4083.jpg",
+      "playback_position": 0,
+      "pubdate": 1714442400,
+      "stat": {
+        "view": 52015,
+        "vt": 0,
+        "danmaku": 1382
+      },
+      "state": 0,
+      "title": "解锁广西足协杯！感受烟火气与生活味",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 2111375,
+        "title": "《解锁之旅》 — 第2季",
+        "name": "合集·《解锁之旅》 — 第2季"
+      },
+      "fetch_source": "season_detail"
+    },
+    {
+      "aid": 1553564038,
+      "bvid": "BV1f142197Ge",
+      "ctime": 1713797499,
+      "duration": 2098,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i0.hdslb.com/bfs/archive/593b15c28f3c1e38215a06e7443315d6ecc46d44.jpg",
+      "playback_position": 0,
+      "pubdate": 1713837600,
+      "stat": {
+        "view": 48973,
+        "vt": 0,
+        "danmaku": 1010
+      },
+      "state": 0,
+      "title": "解锁60+系列启动！左树生",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 2820127,
+        "title": "《解锁之旅》-60+系列",
+        "name": "合集·《解锁之旅》-60+系列"
+      },
+      "fetch_source": "season_list"
+    },
+    {
+      "aid": 1053047954,
+      "bvid": "BV1uH4y1K7YB",
+      "ctime": 1713177356,
+      "duration": 2442,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i2.hdslb.com/bfs/archive/2e767e43a270da113653d53de550068f18b35946.jpg",
+      "playback_position": 0,
+      "pubdate": 1713232800,
+      "stat": {
+        "view": 55297,
+        "vt": 0,
+        "danmaku": 1183
+      },
+      "state": 0,
+      "title": "解锁沧州中超！辽帅对决和故人相见",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 2111375,
+        "title": "《解锁之旅》 — 第2季",
+        "name": "合集·《解锁之旅》 — 第2季"
+      },
+      "fetch_source": "season_detail"
+    },
+    {
+      "aid": 1752751481,
+      "bvid": "BV1tx421U7dE",
+      "ctime": 1712598354,
+      "duration": 3169,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i0.hdslb.com/bfs/archive/1b596c2da739c2fcc80661bfafed429bbfd35d56.jpg",
+      "playback_position": 0,
+      "pubdate": 1712628000,
+      "stat": {
+        "view": 64853,
+        "vt": 0,
+        "danmaku": 1387
+      },
+      "state": 0,
+      "title": "解锁制作国安队刊！贫嘴之旅和不能说的故事",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 2111375,
+        "title": "《解锁之旅》 — 第2季",
+        "name": "合集·《解锁之旅》 — 第2季"
+      },
+      "fetch_source": "season_detail"
+    },
+    {
+      "aid": 1802744037,
+      "bvid": "BV17t421H7q4",
+      "ctime": 1711973571,
+      "duration": 3232,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i0.hdslb.com/bfs/archive/909d0e3b7c8069c552f4379ec31a4b24d25ac60a.jpg",
+      "playback_position": 0,
+      "pubdate": 1712023200,
+      "stat": {
+        "view": 99334,
+        "vt": 0,
+        "danmaku": 2172
+      },
+      "state": 0,
+      "title": "解锁中新世预赛！天津水滴的美好夜",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 2111375,
+        "title": "《解锁之旅》 — 第2季",
+        "name": "合集·《解锁之旅》 — 第2季"
+      },
+      "fetch_source": "season_detail"
+    },
+    {
+      "aid": 1652368270,
+      "bvid": "BV18j421973A",
+      "ctime": 1711523465,
+      "duration": 2968,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i2.hdslb.com/bfs/archive/51b5a4cafb830abb5c0ad0f1dd77e592a2976307.jpg",
+      "playback_position": 0,
+      "pubdate": 1711591200,
+      "stat": {
+        "view": 39703,
+        "vt": 0,
+        "danmaku": 1347
+      },
+      "state": 0,
+      "title": "解锁足协杯！甘南九二联vs长乐金刚腿",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 2111375,
+        "title": "《解锁之旅》 — 第2季",
+        "name": "合集·《解锁之旅》 — 第2季"
+      },
+      "fetch_source": "season_detail"
+    },
+    {
+      "aid": 1802112436,
+      "bvid": "BV1zt421G7HB",
+      "ctime": 1711290693,
+      "duration": 3058,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i0.hdslb.com/bfs/archive/a3be995142fa3eb4e39114a7976e0aeabb57d62b.jpg",
+      "playback_position": 0,
+      "pubdate": 1711332000,
+      "stat": {
+        "view": 58703,
+        "vt": 0,
+        "danmaku": 1285
+      },
+      "state": 0,
+      "title": "解锁甘南足球！触碰职业赛场的草根球队",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 2111375,
+        "title": "《解锁之旅》 — 第2季",
+        "name": "合集·《解锁之旅》 — 第2季"
+      },
+      "fetch_source": "season_list"
+    },
+    {
+      "aid": 1051687599,
+      "bvid": "BV1uH4y1L7uh",
+      "ctime": 1710363058,
+      "duration": 2701,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i2.hdslb.com/bfs/archive/f70af6322a91611c0822d381d005c7f2a192ffc5.jpg",
+      "playback_position": 0,
+      "pubdate": 1710381600,
+      "stat": {
+        "view": 151879,
+        "vt": 0,
+        "danmaku": 953
+      },
+      "state": 0,
+      "title": "解锁山东泰山亚冠！止步八强的“前因”",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 2111375,
+        "title": "《解锁之旅》 — 第2季",
+        "name": "合集·《解锁之旅》 — 第2季"
+      },
+      "fetch_source": "season_list"
+    },
+    {
+      "aid": 1801511949,
+      "bvid": "BV1Ut42157Tq",
+      "ctime": 1710166352,
+      "duration": 1931,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i1.hdslb.com/bfs/archive/0942857ad6725f51734f9c1afb681cb1a00cbd33.jpg",
+      "playback_position": 0,
+      "pubdate": 1710208800,
+      "stat": {
+        "view": 43269,
+        "vt": 0,
+        "danmaku": 1077
+      },
+      "state": 0,
+      "title": "解锁中国金球奖！刺探颁奖幕后",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 2111375,
+        "title": "《解锁之旅》 — 第2季",
+        "name": "合集·《解锁之旅》 — 第2季"
+      },
+      "fetch_source": "season_list"
+    },
+    {
+      "aid": 1101376628,
+      "bvid": "BV1Nw4m1Z7v6",
+      "ctime": 1709582257,
+      "duration": 3054,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i1.hdslb.com/bfs/archive/ded45419a8e37dc18e056dc8c386dc073605360b.jpg",
+      "playback_position": 0,
+      "pubdate": 1709604000,
+      "stat": {
+        "view": 195557,
+        "vt": 0,
+        "danmaku": 1355
+      },
+      "state": 0,
+      "title": "解锁超级杯上海德比！新赛季开始",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 2111375,
+        "title": "《解锁之旅》 — 第2季",
+        "name": "合集·《解锁之旅》 — 第2季"
+      },
+      "fetch_source": "season_list"
+    },
+    {
+      "aid": 326875196,
+      "bvid": "BV17w41177x7",
+      "ctime": 1706494683,
+      "duration": 934,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i0.hdslb.com/bfs/archive/928bce3cd968d035e94e0da529b816d6857fa153.jpg",
+      "playback_position": 0,
+      "pubdate": 1706494683,
+      "stat": {
+        "view": 46962,
+        "vt": 0,
+        "danmaku": 463
+      },
+      "state": 0,
+      "title": "解锁失败！一场未能完成的比赛",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 2111375,
+        "title": "《解锁之旅》 — 第2季",
+        "name": "合集·《解锁之旅》 — 第2季"
+      },
+      "fetch_source": "season_list"
+    },
+    {
+      "aid": 666635001,
+      "bvid": "BV14a4y1k7v5",
+      "ctime": 1705944749,
+      "duration": 3031,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i0.hdslb.com/bfs/archive/7f4e1bca5edf0f422573fd52158f6ec1a5ca5ec7.jpg",
+      "playback_position": 0,
+      "pubdate": 1705975200,
+      "stat": {
+        "view": 257297,
+        "vt": 0,
+        "danmaku": 1273
+      },
+      "state": 0,
+      "title": "解锁亚洲杯！从卡塔尔开始第二季",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 2111375,
+        "title": "《解锁之旅》 — 第2季",
+        "name": "合集·《解锁之旅》 — 第2季"
+      },
+      "fetch_source": "season_list"
+    },
+    {
+      "aid": 237788081,
+      "bvid": "BV1he411z75K",
+      "ctime": 1703527784,
+      "duration": 2129,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i0.hdslb.com/bfs/archive/4856fbb76cd373059ac8120029cdb7144f83ec52.jpg",
+      "playback_position": 0,
+      "pubdate": 1703556000,
+      "stat": {
+        "view": 52898,
+        "vt": 0,
+        "danmaku": 607
+      },
+      "state": 0,
+      "title": "解锁过人王！职业草根之间的独立江湖",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 1650383,
+        "title": "《解锁之旅》 — 第1季",
+        "name": "合集·《解锁之旅》 — 第1季"
+      },
+      "fetch_source": "season_detail"
+    },
+    {
+      "aid": 919949516,
+      "bvid": "BV1Qu4y1J7NN",
+      "ctime": 1702910023,
+      "duration": 3504,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i2.hdslb.com/bfs/archive/2b422ea07ff950b3a359b817a0404cc940e5e486.jpg",
+      "playback_position": 0,
+      "pubdate": 1702951200,
+      "stat": {
+        "view": 50272,
+        "vt": 0,
+        "danmaku": 1550
+      },
+      "state": 0,
+      "title": "解锁西南边境！离缅北一山之隔的足球",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 1650383,
+        "title": "《解锁之旅》 — 第1季",
+        "name": "合集·《解锁之旅》 — 第1季"
+      },
+      "fetch_source": "season_detail"
+    },
+    {
+      "aid": 919578972,
+      "bvid": "BV1Cu4y1G7Uk",
+      "ctime": 1702301535,
+      "duration": 3081,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i0.hdslb.com/bfs/archive/9a4cb5aa665d7b6bf9687c6c238eb4d756519563.jpg",
+      "playback_position": 0,
+      "pubdate": 1702346400,
+      "stat": {
+        "view": 119394,
+        "vt": 0,
+        "danmaku": 2269
+      },
+      "state": 0,
+      "title": "解锁中韩世预赛！输了，可是…",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 1650383,
+        "title": "《解锁之旅》 — 第1季",
+        "name": "合集·《解锁之旅》 — 第1季"
+      },
+      "fetch_source": "season_detail"
+    },
+    {
+      "aid": 366781403,
+      "bvid": "BV1y94y1j7Zq",
+      "ctime": 1701726611,
+      "duration": 3238,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i1.hdslb.com/bfs/archive/953f63cf670c02e40c74fc5b1753e2b83fbd9c7a.jpg",
+      "playback_position": 0,
+      "pubdate": 1701741600,
+      "stat": {
+        "view": 142194,
+        "vt": 0,
+        "danmaku": 1634
+      },
+      "state": 0,
+      "title": "解锁浙江亚冠！被打架抢了风头的高质量比赛",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 1650383,
+        "title": "《解锁之旅》 — 第1季",
+        "name": "合集·《解锁之旅》 — 第1季"
+      },
+      "fetch_source": "season_detail"
+    },
+    {
+      "aid": 791184061,
+      "bvid": "BV18C4y117mK",
+      "ctime": 1700602109,
+      "duration": 3574,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i2.hdslb.com/bfs/archive/0451bf153b3dfa598aa651fb29a7b706ec73cd99.jpg",
+      "playback_position": 0,
+      "pubdate": 1700618400,
+      "stat": {
+        "view": 65869,
+        "vt": 0,
+        "danmaku": 1563
+      },
+      "state": 0,
+      "title": "解锁实验策划！今天一起沉浸式怀旧",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 1650383,
+        "title": "《解锁之旅》 — 第1季",
+        "name": "合集·《解锁之旅》 — 第1季"
+      },
+      "fetch_source": "season_detail"
+    },
+    {
+      "aid": 535936089,
+      "bvid": "BV15u411F71w",
+      "ctime": 1699982234,
+      "duration": 3596,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i0.hdslb.com/bfs/archive/390b9637e6a177e2b45135b437a5e79f4909a4b1.jpg",
+      "playback_position": 0,
+      "pubdate": 1700013600,
+      "stat": {
+        "view": 148388,
+        "vt": 0,
+        "danmaku": 3266
+      },
+      "state": 0,
+      "title": "解锁“老甲A”！活在过去的梦幻一天",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 1650383,
+        "title": "《解锁之旅》 — 第1季",
+        "name": "合集·《解锁之旅》 — 第1季"
+      },
+      "fetch_source": "season_detail"
+    },
+    {
+      "aid": 790731534,
+      "bvid": "BV1aC4y1U7DT",
+      "ctime": 1699423368,
+      "duration": 2506,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i2.hdslb.com/bfs/archive/8d8124ec68357e45ad2f4ca4f5089ddc56868635.jpg",
+      "playback_position": 0,
+      "pubdate": 1699423367,
+      "stat": {
+        "view": 61582,
+        "vt": 0,
+        "danmaku": 1167
+      },
+      "state": 0,
+      "title": "解锁深圳中超降级！挣扎太久后的解脱",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 1650383,
+        "title": "《解锁之旅》 — 第1季",
+        "name": "合集·《解锁之旅》 — 第1季"
+      },
+      "fetch_source": "season_detail"
+    },
+    {
+      "aid": 450395762,
+      "bvid": "BV1zj411a7mV",
+      "ctime": 1698854800,
+      "duration": 2647,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i2.hdslb.com/bfs/archive/295c459bd556b70419a43bd4ad24f9a14d239f31.jpg",
+      "playback_position": 0,
+      "pubdate": 1698890400,
+      "stat": {
+        "view": 96116,
+        "vt": 0,
+        "danmaku": 1774
+      },
+      "state": 0,
+      "title": "解锁女足奥预赛！输给朝鲜我们看到什么？",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 1650383,
+        "title": "《解锁之旅》 — 第1季",
+        "name": "合集·《解锁之旅》 — 第1季"
+      },
+      "fetch_source": "season_detail"
+    },
+    {
+      "aid": 920002556,
+      "bvid": "BV1Lu4y1n71A",
+      "ctime": 1698068678,
+      "duration": 2466,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i1.hdslb.com/bfs/archive/4555a3989dd8759f61f5b2461a9b5f0b1f75fd8b.jpg",
+      "playback_position": 0,
+      "pubdate": 1698112800,
+      "stat": {
+        "view": 61965,
+        "vt": 0,
+        "danmaku": 1233
+      },
+      "state": 0,
+      "title": "解锁四川九牛冲超！一场通往不同未来的比赛",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 1650383,
+        "title": "《解锁之旅》 — 第1季",
+        "name": "合集·《解锁之旅》 — 第1季"
+      },
+      "fetch_source": "season_detail"
+    },
+    {
+      "aid": 492354567,
+      "bvid": "BV1FN411x7zM",
+      "ctime": 1697474462,
+      "duration": 2705,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i0.hdslb.com/bfs/archive/dc5d914895d01b3906c78f0d66973651eabe9352.jpg",
+      "playback_position": 0,
+      "pubdate": 1697508000,
+      "stat": {
+        "view": 488616,
+        "vt": 0,
+        "danmaku": 1416
+      },
+      "state": 0,
+      "title": "解锁中国男足！比分背后的人和事儿",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 1650383,
+        "title": "《解锁之旅》 — 第1季",
+        "name": "合集·《解锁之旅》 — 第1季"
+      },
+      "fetch_source": "season_detail"
+    },
+    {
+      "aid": 746898961,
+      "bvid": "BV1hC4y1V7nw",
+      "ctime": 1696880321,
+      "duration": 1924,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i1.hdslb.com/bfs/archive/b854740b4be5415fd950f43abebf19fad5b68c13.jpg",
+      "playback_position": 0,
+      "pubdate": 1696903200,
+      "stat": {
+        "view": 52180,
+        "vt": 0,
+        "danmaku": 1012
+      },
+      "state": 0,
+      "title": "解锁延边中甲！我小时候是这样追星的吗？",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 1650383,
+        "title": "《解锁之旅》 — 第1季",
+        "name": "合集·《解锁之旅》 — 第1季"
+      },
+      "fetch_source": "season_detail"
+    },
+    {
+      "aid": 319242927,
+      "bvid": "BV1Gw41127nn",
+      "ctime": 1696277244,
+      "duration": 1738,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i0.hdslb.com/bfs/archive/086f33f4806883e18cdb6636363acbe5e7fe2795.jpg",
+      "playback_position": 0,
+      "pubdate": 1696298400,
+      "stat": {
+        "view": 46992,
+        "vt": 0,
+        "danmaku": 603
+      },
+      "state": 0,
+      "title": "解锁长春中冠！烟花浪漫和职业悲欢",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 1650383,
+        "title": "《解锁之旅》 — 第1季",
+        "name": "合集·《解锁之旅》 — 第1季"
+      },
+      "fetch_source": "season_detail"
+    },
+    {
+      "aid": 958961207,
+      "bvid": "BV1rp4y1F7mY",
+      "ctime": 1695706593,
+      "duration": 2391,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i1.hdslb.com/bfs/archive/9247379c2b1b37cf097b3a75b9877eefc2258ae0.jpg",
+      "playback_position": 0,
+      "pubdate": 1695708000,
+      "stat": {
+        "view": 69304,
+        "vt": 0,
+        "danmaku": 1083
+      },
+      "state": 0,
+      "title": "解锁黑龙江中甲！一切都随缘，一切靠自愈。",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 1650383,
+        "title": "《解锁之旅》 — 第1季",
+        "name": "合集·《解锁之旅》 — 第1季"
+      },
+      "fetch_source": "season_detail"
+    },
+    {
+      "aid": 233710543,
+      "bvid": "BV1S8411v7D4",
+      "ctime": 1695183883,
+      "duration": 2160,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i1.hdslb.com/bfs/archive/defccc0968e41eb0b4d9e1d0fa7ed57c32dd18a4.jpg",
+      "playback_position": 0,
+      "pubdate": 1695183883,
+      "stat": {
+        "view": 115904,
+        "vt": 0,
+        "danmaku": 912
+      },
+      "state": 0,
+      "title": "解锁亚泰基地！杨昊试训亚泰U-13梯队",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 1650383,
+        "title": "《解锁之旅》 — 第1季",
+        "name": "合集·《解锁之旅》 — 第1季"
+      },
+      "fetch_source": "season_detail"
+    },
+    {
+      "aid": 960899270,
+      "bvid": "BV1UH4y1D7Vo",
+      "ctime": 1694494277,
+      "duration": 1837,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i0.hdslb.com/bfs/archive/623bbf193bcaaf96310d282e7238fc2e7dea8681.jpg",
+      "playback_position": 0,
+      "pubdate": 1694494800,
+      "stat": {
+        "view": 55921,
+        "vt": 0,
+        "danmaku": 668
+      },
+      "state": 0,
+      "title": "解锁廊坊中冠！青年军vs学生军：6比0之后的更衣室",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 1650383,
+        "title": "《解锁之旅》 — 第1季",
+        "name": "合集·《解锁之旅》 — 第1季"
+      },
+      "fetch_source": "season_detail"
+    },
+    {
+      "aid": 660592227,
+      "bvid": "BV1Sh4y1m7ss",
+      "ctime": 1693898488,
+      "duration": 1380,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i2.hdslb.com/bfs/archive/df0ed656b4f39f602c820404d40de31c686951b4.jpg",
+      "playback_position": 0,
+      "pubdate": 1693902600,
+      "stat": {
+        "view": 47152,
+        "vt": 0,
+        "danmaku": 482
+      },
+      "state": 0,
+      "title": "解锁网络媒体精英赛！互联网人的世界杯什么样？",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 1650383,
+        "title": "《解锁之旅》 — 第1季",
+        "name": "合集·《解锁之旅》 — 第1季"
+      },
+      "fetch_source": "season_list"
+    },
+    {
+      "aid": 702784522,
+      "bvid": "BV1km4y1u7bV",
+      "ctime": 1693281546,
+      "duration": 1291,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i2.hdslb.com/bfs/archive/c7dd8823d99f245cfa9e4b1a7c2f458e07b645ce.jpg",
+      "playback_position": 0,
+      "pubdate": 1693281546,
+      "stat": {
+        "view": 111604,
+        "vt": 0,
+        "danmaku": 986
+      },
+      "state": 0,
+      "title": "解锁中国球星摇篮！潜入鲁能泰山足校，韩鹏能发现么？",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 1650383,
+        "title": "《解锁之旅》 — 第1季",
+        "name": "合集·《解锁之旅》 — 第1季"
+      },
+      "fetch_source": "season_list"
+    },
+    {
+      "aid": 232600179,
+      "bvid": "BV1B8411Q7zZ",
+      "ctime": 1692690022,
+      "duration": 3236,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i2.hdslb.com/bfs/archive/fe49ef859d0c94a070d9d86610589a1eba536bf6.jpg",
+      "playback_position": 0,
+      "pubdate": 1692690022,
+      "stat": {
+        "view": 786882,
+        "vt": 0,
+        "danmaku": 3236
+      },
+      "state": 0,
+      "title": "解锁新工体首场京沪大战！当杨昊现场听到国安队歌…",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 1650383,
+        "title": "《解锁之旅》 — 第1季",
+        "name": "合集·《解锁之旅》 — 第1季"
+      },
+      "fetch_source": "season_list"
+    },
+    {
+      "aid": 232371307,
+      "bvid": "BV1M841197XE",
+      "ctime": 1692087383,
+      "duration": 1239,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i1.hdslb.com/bfs/archive/a4f1de94f5e71610ebb600f99dcece5f6065824c.jpg",
+      "playback_position": 0,
+      "pubdate": 1692087383,
+      "stat": {
+        "view": 68133,
+        "vt": 0,
+        "danmaku": 452
+      },
+      "state": 0,
+      "title": "北京孩子做梦都想踢的足球赛事，这一踢就跨越了40年…",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 1650383,
+        "title": "《解锁之旅》 — 第1季",
+        "name": "合集·《解锁之旅》 — 第1季"
+      },
+      "fetch_source": "season_list"
+    },
+    {
+      "aid": 914551323,
+      "bvid": "BV1Qu4y1B7fp",
+      "ctime": 1691735464,
+      "duration": 1079,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i0.hdslb.com/bfs/archive/d2f67f6832c0dcf504f996a5cab0c83ee1fee9c6.jpg",
+      "playback_position": 0,
+      "pubdate": 1691740800,
+      "stat": {
+        "view": 78122,
+        "vt": 0,
+        "danmaku": 604
+      },
+      "state": 0,
+      "title": "他到底是不是郭麒麟？岳云鹏都含糊了…解锁一场能在球场看见海的比赛！",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 1650383,
+        "title": "《解锁之旅》 — 第1季",
+        "name": "合集·《解锁之旅》 — 第1季"
+      },
+      "fetch_source": "season_list"
+    },
+    {
+      "aid": 488788789,
+      "bvid": "BV1tN411e7jg",
+      "ctime": 1690201259,
+      "duration": 1834,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i1.hdslb.com/bfs/archive/0d5d6ede7782ca4e35f23d11e28824c1c8f54155.jpg",
+      "playback_position": 0,
+      "pubdate": 1690201259,
+      "stat": {
+        "view": 163014,
+        "vt": 0,
+        "danmaku": 1148
+      },
+      "state": 0,
+      "title": "什么？我在泰达足球场看球被“爆头”了！是谁干的，快出来！",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 1650383,
+        "title": "《解锁之旅》 — 第1季",
+        "name": "合集·《解锁之旅》 — 第1季"
+      },
+      "fetch_source": "season_list"
+    }
+  ]
+}

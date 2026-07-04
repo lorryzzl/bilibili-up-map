@@ -27,7 +27,7 @@
 
 `data/<UP主名>/location_overrides.json` 用于修正歧义：
 
-- `titleOverrides`: 以完整标题指定地点 id 或地点名。
+- `titleOverrides`: 以完整标题指定地点 id 或地点名；值为 `null`、`false` 或 `"__skip__"` 时表示该标题应保留为未解析，不使用内置别名 fallback。
 - `aliases`: 增加地点别名，必要时可同时提供新地点坐标。
 - `coordinates`: 覆盖或补充地点坐标。
 
@@ -53,4 +53,5 @@ pnpm run build
 ```bash
 pnpm run fetch:ok
 pnpm run fetch:leer-josh
+pnpm run fetch:up-3537104881584977
 ```
