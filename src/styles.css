@@ -159,110 +159,83 @@ h1 {
   content: "";
 }
 
-.place-panel {
-  position: absolute;
-  right: 22px;
-  top: 22px;
-  z-index: 700;
-  display: grid;
-  grid-template-rows: auto auto minmax(0, 1fr);
-  width: min(430px, calc(100vw - 44px));
-  max-height: calc(100% - 44px);
+.video-popup .leaflet-popup-content-wrapper {
   overflow: hidden;
-  border: 1px solid rgba(62, 83, 91, 0.16);
   border-radius: 8px;
-  background: rgba(255, 255, 255, 0.94);
-  box-shadow: 0 24px 70px rgba(31, 47, 56, 0.24);
+  border: 1px solid rgba(37, 61, 72, 0.14);
+  background: rgba(255, 255, 255, 0.96);
+  box-shadow: 0 22px 56px rgba(31, 47, 56, 0.26);
   backdrop-filter: blur(18px);
 }
 
-.panel-status {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  min-height: 38px;
-  padding: 8px 12px;
-  border-bottom: 1px solid rgba(72, 96, 104, 0.12);
-  background: #17323a;
-  color: #e9f4f1;
-}
-
-.panel-status span {
-  font-size: 12px;
-  font-weight: 800;
-  letter-spacing: 0;
-}
-
-.panel-status button {
-  display: grid;
-  place-items: center;
-  width: 24px;
-  height: 24px;
-  border: 1px solid rgba(255, 255, 255, 0.24);
-  border-radius: 50%;
-  background: rgba(255, 255, 255, 0.08);
-  color: #ffffff;
-  cursor: pointer;
-  font-size: 19px;
-  line-height: 1;
-}
-
-.panel-status button:hover {
-  background: rgba(255, 255, 255, 0.18);
-}
-
-.place-panel header {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 18px;
-  padding: 18px 18px 15px;
-  border-bottom: 1px solid rgba(72, 96, 104, 0.12);
-}
-
-.panel-kicker {
-  margin: 0 0 5px;
-  color: #65767d;
-  font-size: 12px;
-  font-weight: 800;
-}
-
-.place-panel h2 {
+.video-popup .leaflet-popup-content {
+  width: min(390px, 78vw) !important;
+  max-height: min(430px, 58vh);
   margin: 0;
-  color: #13242d;
-  font-size: 27px;
-  line-height: 1.08;
-  letter-spacing: 0;
-}
-
-.place-panel strong {
-  display: grid;
-  place-items: center;
-  flex: 0 0 auto;
-  width: 54px;
-  height: 54px;
-  border-radius: 50%;
-  background: #e8f4f1;
-  color: #0f766e;
-  font-size: 20px;
-  box-shadow: inset 0 0 0 1px rgba(15, 118, 110, 0.14);
-}
-
-.place-panel ol {
-  display: grid;
-  align-content: start;
-  gap: 12px;
-  margin: 0;
-  padding: 16px 18px 18px 34px;
   overflow: auto;
 }
 
-.place-panel li {
+.video-popup article {
+  background: #ffffff;
+}
+
+.video-popup header {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  padding: 15px 16px 13px;
+  border-bottom: 1px solid rgba(72, 96, 104, 0.12);
+  background:
+    linear-gradient(135deg, rgba(241, 250, 247, 0.96), rgba(255, 255, 255, 0.98)),
+    #ffffff;
+}
+
+.video-popup p {
+  margin: 0 0 5px;
+  color: #60787a;
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.video-popup h2 {
+  margin: 0;
+  color: #13242d;
+  font-size: 23px;
+  line-height: 1.1;
+  letter-spacing: 0;
+}
+
+.video-popup strong {
+  display: grid;
+  place-items: center;
+  flex: 0 0 auto;
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: #e8f4f1;
+  color: #0f766e;
+  font-size: 18px;
+  box-shadow: inset 0 0 0 1px rgba(15, 118, 110, 0.14);
+}
+
+.video-popup ol {
+  display: grid;
+  gap: 11px;
+  margin: 0;
+  padding: 14px 16px 16px 34px;
+  background: #ffffff;
+}
+
+.video-popup li {
   padding-left: 2px;
   color: #263640;
 }
 
-.place-panel a {
+.video-popup a {
   display: block;
   color: #155e75;
   font-size: 14px;
@@ -271,12 +244,12 @@ h1 {
   text-decoration: none;
 }
 
-.place-panel a:hover {
+.video-popup a:hover {
   color: #0f766e;
   text-decoration: underline;
 }
 
-.place-panel time {
+.video-popup time {
   display: block;
   margin-top: 4px;
   color: #6b7d83;
@@ -309,27 +282,12 @@ h1 {
     flex: 1 1 95px;
   }
 
-  .place-panel {
-    inset: auto 12px 12px;
-    width: auto;
-    max-height: min(48vh, 430px);
+  .video-popup .leaflet-popup-content {
+    width: min(330px, 82vw) !important;
+    max-height: 46vh;
   }
 
-  .place-panel header {
-    padding: 14px 14px 12px;
-  }
-
-  .place-panel h2 {
-    font-size: 23px;
-  }
-
-  .place-panel strong {
-    width: 46px;
-    height: 46px;
-    font-size: 18px;
-  }
-
-  .place-panel ol {
-    padding: 13px 14px 14px 30px;
+  .video-popup h2 {
+    font-size: 21px;
   }
 }
