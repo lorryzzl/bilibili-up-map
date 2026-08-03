@@ -1,0 +1,5362 @@
+{
+  "source": {
+    "name": "野原新之助天下第一",
+    "mid": "267083972",
+    "fetchedAt": "2026-08-03T15:41:28.806Z",
+    "seasonsFetched": 28,
+    "seasonVideos": 190,
+    "sourceMode": "seasons_only",
+    "partialSeasons": [
+      {
+        "season_id": 4107210,
+        "title": "中亚五国",
+        "total": 10,
+        "embedded": 6,
+        "error": "Bilibili API error -352: -352 for https://api.bilibili.com/x/polymer/web-space/seasons_archives_list?mid=267083972&season_id=4107210&sort_reverse=false&page_num=1&page_size=10"
+      },
+      {
+        "season_id": 3598046,
+        "title": "日本",
+        "total": 7,
+        "embedded": 6,
+        "error": "Bilibili API error -352: -352 for https://api.bilibili.com/x/polymer/web-space/seasons_archives_list?mid=267083972&season_id=3598046&sort_reverse=false&page_num=1&page_size=10"
+      },
+      {
+        "season_id": 1868189,
+        "title": "约旦",
+        "total": 8,
+        "embedded": 6,
+        "error": "Bilibili API error -352: -352 for https://api.bilibili.com/x/polymer/web-space/seasons_archives_list?mid=267083972&season_id=1868189&sort_reverse=false&page_num=1&page_size=10"
+      },
+      {
+        "season_id": 1460535,
+        "title": "孟加拉国",
+        "total": 7,
+        "embedded": 6,
+        "error": "Bilibili API error -352: -352 for https://api.bilibili.com/x/polymer/web-space/seasons_archives_list?mid=267083972&season_id=1460535&sort_reverse=false&page_num=1&page_size=10"
+      }
+    ]
+  },
+  "videos": [
+    {
+      "aid": 116963552531583,
+      "bvid": "BV1chgk6EERm",
+      "ctime": 1784722858,
+      "duration": 723,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i1.hdslb.com/bfs/archive/b7fb72e30179fd5d82cae5d915027469bbc826b9.jpg",
+      "playback_position": 0,
+      "pubdate": 1785380400,
+      "stat": {
+        "view": 598966,
+        "vt": 0,
+        "danmaku": 935
+      },
+      "state": 0,
+      "title": "花50万就能当一天国王？我去了那个可以出租的国家【探照灯计划】",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 8359034,
+        "title": "欧洲",
+        "name": "合集·欧洲"
+      },
+      "fetch_source": "season_detail"
+    },
+    {
+      "aid": 116963535755101,
+      "bvid": "BV1cagk6mEsQ",
+      "ctime": 1784722680,
+      "duration": 649,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i2.hdslb.com/bfs/archive/fe8d0b1748dd63de6bba61c6647573999d0cc807.jpg",
+      "playback_position": 0,
+      "pubdate": 1784775600,
+      "stat": {
+        "view": 846906,
+        "vt": 0,
+        "danmaku": 1966
+      },
+      "state": 0,
+      "title": "瑞士真的是人间天堂吗？车内交易 针管 赌博 真实的瑞士刷新认知【探照灯计划】",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 8359034,
+        "title": "欧洲",
+        "name": "合集·欧洲"
+      },
+      "fetch_source": "season_list"
+    },
+    {
+      "aid": 116930669187472,
+      "bvid": "BV1YtKj6SEsy",
+      "ctime": 1784221683,
+      "duration": 1454,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i2.hdslb.com/bfs/archive/21df0dc4476d9bb67c81b366c954b4254ee7ada0.jpg",
+      "playback_position": 0,
+      "pubdate": 1784258833,
+      "stat": {
+        "view": 611266,
+        "vt": 0,
+        "danmaku": 4875
+      },
+      "state": 0,
+      "title": "在世界上最贵的国家瑞士 2000人民币能花几天？再次刷新认知",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 8359034,
+        "title": "欧洲",
+        "name": "合集·欧洲"
+      },
+      "fetch_source": "season_list"
+    },
+    {
+      "aid": 116895135046419,
+      "bvid": "BV1QTNn6dEXE",
+      "ctime": 1783678344,
+      "duration": 1676,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i2.hdslb.com/bfs/archive/09677c36904fac4c472881979ae1482bcde3b306.jpg",
+      "playback_position": 0,
+      "pubdate": 1783678344,
+      "stat": {
+        "view": 560934,
+        "vt": 0,
+        "danmaku": 5104
+      },
+      "state": 0,
+      "title": "世界上消费最贵的国家什么样？帅小伙带你深入探索 结果太真实了。。",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 8359034,
+        "title": "欧洲",
+        "name": "合集·欧洲"
+      },
+      "fetch_source": "season_list"
+    },
+    {
+      "aid": 116863543548572,
+      "bvid": "BV1scMK6LEte",
+      "ctime": 1783196391,
+      "duration": 1019,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i2.hdslb.com/bfs/archive/1322b004429582a73e9abe31c2f52f5058ebb164.jpg",
+      "playback_position": 0,
+      "pubdate": 1783247400,
+      "stat": {
+        "view": 360238,
+        "vt": 0,
+        "danmaku": 2102
+      },
+      "state": 0,
+      "title": "法国人天天吃这个？我吃完狂窜3天 直接崩溃了！",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 8359034,
+        "title": "欧洲",
+        "name": "合集·欧洲"
+      },
+      "fetch_source": "season_list"
+    },
+    {
+      "aid": 116795277057560,
+      "bvid": "BV1Ue7u6QE4A",
+      "ctime": 1782154796,
+      "duration": 1958,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i0.hdslb.com/bfs/archive/e44ed22e2e4769b683aa16a9abc8a8b5705be445.jpg",
+      "playback_position": 0,
+      "pubdate": 1782813600,
+      "stat": {
+        "view": 340097,
+        "vt": 0,
+        "danmaku": 1807
+      },
+      "state": 0,
+      "title": "豪宅吸毒流浪汉 巴黎贫富差距到底有多大？一念天堂 一念地狱",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 8359034,
+        "title": "欧洲",
+        "name": "合集·欧洲"
+      },
+      "fetch_source": "season_list"
+    },
+    {
+      "aid": 116760229518086,
+      "bvid": "BV1WsjV6HEuU",
+      "ctime": 1781619840,
+      "duration": 2972,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i0.hdslb.com/bfs/archive/6b412baf1ae5b77419563739f32a82e753492a6b.jpg",
+      "playback_position": 0,
+      "pubdate": 1781690400,
+      "stat": {
+        "view": 681641,
+        "vt": 0,
+        "danmaku": 5546
+      },
+      "state": 0,
+      "title": "浪漫之都还是流浪汉天堂？真实的巴黎让我大吃一惊",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 8359034,
+        "title": "欧洲",
+        "name": "合集·欧洲"
+      },
+      "fetch_source": "season_list"
+    },
+    {
+      "aid": 116691040212589,
+      "bvid": "BV13sEw6zEeF",
+      "ctime": 1780564241,
+      "duration": 687,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i1.hdslb.com/bfs/archive/ba0f4bb1da2aaaa8177a345b8f617cda63438949.jpg",
+      "playback_position": 0,
+      "pubdate": 1780567200,
+      "stat": {
+        "view": 297976,
+        "vt": 0,
+        "danmaku": 1072
+      },
+      "state": 0,
+      "title": "物价赶超北京？冒死探索缅北战争城市 工资仅50美元 物价却高的离谱",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 2703006,
+        "title": "缅甸",
+        "name": "合集·缅甸"
+      },
+      "fetch_source": "season_detail"
+    },
+    {
+      "aid": 116639366452361,
+      "bvid": "BV17DVc6NEjp",
+      "ctime": 1779775796,
+      "duration": 2114,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i2.hdslb.com/bfs/archive/b33aff5bd318ce1794dac0fb789fad49c5fd5164.jpg",
+      "playback_position": 0,
+      "pubdate": 1779786000,
+      "stat": {
+        "view": 899294,
+        "vt": 0,
+        "danmaku": 1940
+      },
+      "state": 0,
+      "title": "探索缅北一座正在打仗的城市 我拍下了当地人的真实生活！",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 2703006,
+        "title": "缅甸",
+        "name": "合集·缅甸"
+      },
+      "fetch_source": "season_detail"
+    },
+    {
+      "aid": 116601567319386,
+      "bvid": "BV1wsLz6WEfo",
+      "ctime": 1779199029,
+      "duration": 3351,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i0.hdslb.com/bfs/archive/8e7f6e67da02670aff7e1ebea10095147710d87d.jpg",
+      "playback_position": 0,
+      "pubdate": 1779271200,
+      "stat": {
+        "view": 413937,
+        "vt": 0,
+        "danmaku": 4789
+      },
+      "state": 0,
+      "title": "我 从 缅 北，活 着 回 来 了",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 2703006,
+        "title": "缅甸",
+        "name": "合集·缅甸"
+      },
+      "fetch_source": "season_detail"
+    },
+    {
+      "aid": 116556184952830,
+      "bvid": "BV1KM5b6hEmD",
+      "ctime": 1778507109,
+      "duration": 1482,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i2.hdslb.com/bfs/archive/69c6e05e1c69d70fe5d776f1d25cf6ba8d54ef26.jpg",
+      "playback_position": 0,
+      "pubdate": 1778752800,
+      "stat": {
+        "view": 339143,
+        "vt": 0,
+        "danmaku": 2059
+      },
+      "state": 0,
+      "title": "没有陆地？没有马路？出门全靠船？探索缅甸掸邦“水上村庄”",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 2703006,
+        "title": "缅甸",
+        "name": "合集·缅甸"
+      },
+      "fetch_source": "season_detail"
+    },
+    {
+      "aid": 116515097550381,
+      "bvid": "BV1jfRvBwEGh",
+      "ctime": 1777879557,
+      "duration": 1323,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i2.hdslb.com/bfs/archive/6e0e3e19bfc4d3eb6926166a24b9f066a5f85a8b.jpg",
+      "playback_position": 0,
+      "pubdate": 1778148000,
+      "stat": {
+        "view": 854697,
+        "vt": 0,
+        "danmaku": 4207
+      },
+      "state": 0,
+      "title": "深入\"缅甸第一大邦\"掸邦，一个99%中国人没去过的地方",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 2703006,
+        "title": "缅甸",
+        "name": "合集·缅甸"
+      },
+      "fetch_source": "season_detail"
+    },
+    {
+      "aid": 116446411624937,
+      "bvid": "BV1aCoWB8ESm",
+      "ctime": 1776831750,
+      "duration": 1397,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i2.hdslb.com/bfs/archive/109d41dff6c9003950ef0c187e3437c1a0ace84a.jpg",
+      "playback_position": 0,
+      "pubdate": 1777629600,
+      "stat": {
+        "view": 449579,
+        "vt": 0,
+        "danmaku": 2052
+      },
+      "state": 0,
+      "title": "黄赌毒园区电诈一条龙 深入老挝金三角特区 比电影恐怖100倍",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 1354334,
+        "title": "老挝",
+        "name": "合集·老挝"
+      },
+      "fetch_source": "season_list"
+    },
+    {
+      "aid": 116431815448798,
+      "bvid": "BV13BdfBoE6t",
+      "ctime": 1776608872,
+      "duration": 1404,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i2.hdslb.com/bfs/archive/9abac371c8941865dd3bc9e05b2df3374d3a519a.jpg",
+      "playback_position": 0,
+      "pubdate": 1777024200,
+      "stat": {
+        "view": 685971,
+        "vt": 0,
+        "danmaku": 3436
+      },
+      "state": 0,
+      "title": "耗资40亿美元建造 20车道公路空到能起降飞机 内比都为何却成为“全球最大鬼城”？",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 2703006,
+        "title": "缅甸",
+        "name": "合集·缅甸"
+      },
+      "fetch_source": "season_detail"
+    },
+    {
+      "aid": 116402270838265,
+      "bvid": "BV1ByQgB9EM5",
+      "ctime": 1776158022,
+      "duration": 1264,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i2.hdslb.com/bfs/archive/e0ce307e99196065e18432746a58f93259a90917.jpg",
+      "playback_position": 0,
+      "pubdate": 1776420000,
+      "stat": {
+        "view": 554218,
+        "vt": 0,
+        "danmaku": 2957
+      },
+      "state": 0,
+      "title": "帅小伙深入犯罪天堂金三角 黄赌毒盘踞的地带 现状究竟如何？",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 1243548,
+        "title": "泰国",
+        "name": "合集·泰国"
+      },
+      "fetch_source": "season_detail"
+    },
+    {
+      "aid": 116375544664399,
+      "bvid": "BV1Z3DbBNEpF",
+      "ctime": 1775750053,
+      "duration": 889,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i1.hdslb.com/bfs/archive/6af122d9709fd0a47f5c1e9ab68c28e09ae4e98f.jpg",
+      "playback_position": 0,
+      "pubdate": 1775815200,
+      "stat": {
+        "view": 860766,
+        "vt": 0,
+        "danmaku": 1160
+      },
+      "state": 0,
+      "title": "人肉炸弹恐怖袭击？深入泰国最危险的城市 这里的一切都刷新我的认知",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 1243548,
+        "title": "泰国",
+        "name": "合集·泰国"
+      },
+      "fetch_source": "season_detail"
+    },
+    {
+      "aid": 116328266536973,
+      "bvid": "BV1PC97BxE3Y",
+      "ctime": 1775028748,
+      "duration": 3426,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i1.hdslb.com/bfs/archive/55a24d336dc27fc6d50f04abf90cbe220d0f334b.jpg",
+      "playback_position": 0,
+      "pubdate": 1775037600,
+      "stat": {
+        "view": 5017309,
+        "vt": 0,
+        "danmaku": 8840
+      },
+      "state": 0,
+      "title": "在缅甸一天消费当地人半年工资！真实缅甸再次打破我的认知",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 2703006,
+        "title": "缅甸",
+        "name": "合集·缅甸"
+      },
+      "fetch_source": "season_detail"
+    },
+    {
+      "aid": 116273807627952,
+      "bvid": "BV1JdQDBBEHR",
+      "ctime": 1774197767,
+      "duration": 1544,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i2.hdslb.com/bfs/archive/d1ca57ee70ca13f6cf7c407ce3862093968d2960.jpg",
+      "playback_position": 0,
+      "pubdate": 1774260000,
+      "stat": {
+        "view": 480265,
+        "vt": 0,
+        "danmaku": 1527
+      },
+      "state": 0,
+      "title": "探索缅甸最大贫民窟 20W人生活在此 喝水洗澡全靠雨水 日薪仅有9块钱",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 2703006,
+        "title": "缅甸",
+        "name": "合集·缅甸"
+      },
+      "fetch_source": "season_list"
+    },
+    {
+      "aid": 116197890727237,
+      "bvid": "BV1ykPSzrE8S",
+      "ctime": 1773039347,
+      "duration": 1651,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i2.hdslb.com/bfs/archive/a39b98ab20fe0acf12417a0d6fec882a00539c19.jpg",
+      "playback_position": 0,
+      "pubdate": 1773396000,
+      "stat": {
+        "view": 809283,
+        "vt": 0,
+        "danmaku": 3793
+      },
+      "state": 0,
+      "title": "挑战缅甸街头黑暗小吃 油炸白蛆麻辣西红柿 这也太硬核了.....",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 2703006,
+        "title": "缅甸",
+        "name": "合集·缅甸"
+      },
+      "fetch_source": "season_list"
+    },
+    {
+      "aid": 116186448666506,
+      "bvid": "BV1WRPYzbEbV",
+      "ctime": 1772864947,
+      "duration": 1067,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i1.hdslb.com/bfs/archive/d7816f906c778a64d8d114a3032b107c80ecfa46.jpg",
+      "playback_position": 0,
+      "pubdate": 1772878200,
+      "stat": {
+        "view": 619755,
+        "vt": 0,
+        "danmaku": 1954
+      },
+      "state": 0,
+      "title": "挑战在缅甸街头随机给路人100块 看看他们都会买些啥？物价真的太离谱",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 2703006,
+        "title": "缅甸",
+        "name": "合集·缅甸"
+      },
+      "fetch_source": "season_list"
+    },
+    {
+      "aid": 116159756114753,
+      "bvid": "BV14HPEzRE4d",
+      "ctime": 1772457395,
+      "duration": 621,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i2.hdslb.com/bfs/archive/94b064c86b76f7c7c8f61d27d85f9880e7a71084.jpg",
+      "playback_position": 0,
+      "pubdate": 1772532000,
+      "stat": {
+        "view": 886840,
+        "vt": 0,
+        "danmaku": 4756
+      },
+      "state": 0,
+      "title": "网恋奔现清纯妹妹 见面后她竟一直主动贴近... 是爱情要来了吗？",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 1243548,
+        "title": "泰国",
+        "name": "合集·泰国"
+      },
+      "fetch_source": "season_detail"
+    },
+    {
+      "aid": 116129876023243,
+      "bvid": "BV1ekf4B1E4s",
+      "ctime": 1772001761,
+      "duration": 1051,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i0.hdslb.com/bfs/archive/5b234838a9da35f6482020cbac8d4ab0b6cc3712.jpg",
+      "playback_position": 0,
+      "pubdate": 1772186400,
+      "stat": {
+        "view": 674560,
+        "vt": 0,
+        "danmaku": 1449
+      },
+      "state": 0,
+      "title": "绑架园区电诈？勇闯东南亚最危险国家 缅甸现状究竟如何？",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 2703006,
+        "title": "缅甸",
+        "name": "合集·缅甸"
+      },
+      "fetch_source": "season_list"
+    },
+    {
+      "aid": 116074511081363,
+      "bvid": "BV1ZrZsBCEGY",
+      "ctime": 1771156904,
+      "duration": 1254,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i0.hdslb.com/bfs/archive/21851a3abca1deea76eba6a484a2f5a66937240e.jpg",
+      "playback_position": 0,
+      "pubdate": 1771642800,
+      "stat": {
+        "view": 424118,
+        "vt": 0,
+        "danmaku": 1627
+      },
+      "state": 0,
+      "title": "我在印度旅行了一个月 这里前所未有的魔幻 富人和穷人天堂和地狱",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 6715615,
+        "title": "印度",
+        "name": "合集·印度"
+      },
+      "fetch_source": "season_detail"
+    },
+    {
+      "aid": 116045402740286,
+      "bvid": "BV1FJFSz9ELU",
+      "ctime": 1770713210,
+      "duration": 2122,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i1.hdslb.com/bfs/archive/79ed01ba1e0e235d1e85a9a9df783e86f0ccfc9f.jpg",
+      "playback_position": 0,
+      "pubdate": 1771038000,
+      "stat": {
+        "view": 680475,
+        "vt": 0,
+        "danmaku": 2281
+      },
+      "state": 0,
+      "title": "日入20元 死亡线挣扎求生 探索印度最大贫民窟 我崩溃了！",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 6715615,
+        "title": "印度",
+        "name": "合集·印度"
+      },
+      "fetch_source": "season_detail"
+    },
+    {
+      "aid": 115966298103541,
+      "bvid": "BV1B96gBtEFw",
+      "ctime": 1769505793,
+      "duration": 3046,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i0.hdslb.com/bfs/archive/4297f472c171dce6ef9a523ff3cd82c204b2fb77.jpg",
+      "playback_position": 0,
+      "pubdate": 1770001200,
+      "stat": {
+        "view": 1629393,
+        "vt": 0,
+        "danmaku": 12452
+      },
+      "state": 0,
+      "title": "在印度一天消费3000元是种什么体验？天差地别 原来印度高种姓真的活在另一个世界",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 6715615,
+        "title": "印度",
+        "name": "合集·印度"
+      },
+      "fetch_source": "season_detail"
+    },
+    {
+      "aid": 115965878607690,
+      "bvid": "BV1se6MBYEZD",
+      "ctime": 1769499166,
+      "duration": 1027,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i1.hdslb.com/bfs/archive/5e951919626507e7e8253f732a4c21fc5c5c1ec7.jpg",
+      "playback_position": 0,
+      "pubdate": 1769569200,
+      "stat": {
+        "view": 1338073,
+        "vt": 0,
+        "danmaku": 3853
+      },
+      "state": 0,
+      "title": "在泰国一天消费4000元 牛排龙虾吃到爽 深度按摩直接起飞 人 妖小姐姐对我投怀送抱！",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 1243548,
+        "title": "泰国",
+        "name": "合集·泰国"
+      },
+      "fetch_source": "season_detail"
+    },
+    {
+      "aid": 115937273452443,
+      "bvid": "BV1C6zsBzE6v",
+      "ctime": 1769062853,
+      "duration": 362,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i1.hdslb.com/bfs/archive/74e71eb27293f85ad18894b0ecd7b40b58bb356e.jpg",
+      "playback_position": 0,
+      "pubdate": 1769421600,
+      "stat": {
+        "view": 200739,
+        "vt": 0,
+        "danmaku": 573
+      },
+      "state": 0,
+      "title": "印度“太毒了” 旅行一个月高烧不退窜稀 只好来医院看病拿药",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 6715615,
+        "title": "印度",
+        "name": "合集·印度"
+      },
+      "fetch_source": "season_detail"
+    },
+    {
+      "aid": 115926636697730,
+      "bvid": "BV1Rbk7ByEVt",
+      "ctime": 1768900542,
+      "duration": 842,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i1.hdslb.com/bfs/archive/03d93d58b0f259601682de2e56993676ad18000b.jpg",
+      "playback_position": 0,
+      "pubdate": 1769137200,
+      "stat": {
+        "view": 151021,
+        "vt": 0,
+        "danmaku": 896
+      },
+      "state": 0,
+      "title": "我来到了东北 中国物价最低的地方？真的假的？",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 3015871,
+        "title": "中国",
+        "name": "合集·中国"
+      },
+      "fetch_source": "season_detail"
+    },
+    {
+      "aid": 115897041688338,
+      "bvid": "BV12MroBBEtU",
+      "ctime": 1768448818,
+      "duration": 2393,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i0.hdslb.com/bfs/archive/3038cc5d333ab0bbe5e4b59fca3c06e2132aea1a.jpg",
+      "playback_position": 0,
+      "pubdate": 1768532400,
+      "stat": {
+        "view": 336510,
+        "vt": 0,
+        "danmaku": 6176
+      },
+      "state": 0,
+      "title": "挑战男扮女装印度旅行 竟被印度男人疯狂性骚扰 我要崩溃了。。。",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 6715615,
+        "title": "印度",
+        "name": "合集·印度"
+      },
+      "fetch_source": "season_detail"
+    },
+    {
+      "aid": 115857665562751,
+      "bvid": "BV1t8iSBkEYY",
+      "ctime": 1767847946,
+      "duration": 2432,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i2.hdslb.com/bfs/archive/7ff3a82c19bbd581042bd00a4253dee56a872e2e.jpg",
+      "playback_position": 0,
+      "pubdate": 1768186800,
+      "stat": {
+        "view": 444895,
+        "vt": 0,
+        "danmaku": 3705
+      },
+      "state": 0,
+      "title": "探索印度第一大城市孟买 竟然比恒河还脏 这里真配和上海比?",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 6715615,
+        "title": "印度",
+        "name": "合集·印度"
+      },
+      "fetch_source": "season_detail"
+    },
+    {
+      "aid": 115801663348058,
+      "bvid": "BV1PFvpBxEqe",
+      "ctime": 1766993342,
+      "duration": 1014,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i0.hdslb.com/bfs/archive/758dd2b6a55343726cb267370f68a73a176d558c.jpg",
+      "playback_position": 0,
+      "pubdate": 1767002400,
+      "stat": {
+        "view": 1487709,
+        "vt": 0,
+        "danmaku": 3818
+      },
+      "state": 0,
+      "title": "帅小伙在印度刚出院 恒河边再次被骗子套路 真是防不胜防 妈妈我要回家。。",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 6715615,
+        "title": "印度",
+        "name": "合集·印度"
+      },
+      "fetch_source": "season_detail"
+    },
+    {
+      "aid": 115761884437091,
+      "bvid": "BV1hVBWBLEDh",
+      "ctime": 1766386424,
+      "duration": 462,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i0.hdslb.com/bfs/archive/d7e19fb8ae4a16be492df9eca7fa09955e841db0.jpg",
+      "playback_position": 0,
+      "pubdate": 1766397600,
+      "stat": {
+        "view": 1185318,
+        "vt": 0,
+        "danmaku": 4641
+      },
+      "state": 0,
+      "title": "恒河水“威力”太大了 喝完高烧进印度医院 现在我只想回家",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 6715615,
+        "title": "印度",
+        "name": "合集·印度"
+      },
+      "fetch_source": "season_detail"
+    },
+    {
+      "aid": 115741466563632,
+      "bvid": "BV1qPqQBwEbX",
+      "ctime": 1766074792,
+      "duration": 468,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i0.hdslb.com/bfs/archive/b512fd00efbda6f9a2141f61476fbaa7b37bb76e.jpg",
+      "playback_position": 0,
+      "pubdate": 1766138400,
+      "stat": {
+        "view": 426582,
+        "vt": 0,
+        "danmaku": 638
+      },
+      "state": 0,
+      "title": "印度旅行一个月 我包里都带了啥？蒙脱石散抗生素？根本扛不住！",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 6715615,
+        "title": "印度",
+        "name": "合集·印度"
+      },
+      "fetch_source": "season_detail"
+    },
+    {
+      "aid": 115687813027612,
+      "bvid": "BV1vJ2SB1EqT",
+      "ctime": 1765256089,
+      "duration": 3318,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i0.hdslb.com/bfs/archive/527a7eb8ecba466e922725f0a69ba9e4590b35d1.jpg",
+      "playback_position": 0,
+      "pubdate": 1765508400,
+      "stat": {
+        "view": 1391936,
+        "vt": 0,
+        "danmaku": 21915
+      },
+      "state": 0,
+      "title": "恒河水是什么味道？帅小伙在印度尝试恒河水 当晚就不行了 直奔ICU",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 6715615,
+        "title": "印度",
+        "name": "合集·印度"
+      },
+      "fetch_source": "season_list"
+    },
+    {
+      "aid": 115648218798285,
+      "bvid": "BV11vSpBhEhg",
+      "ctime": 1764652489,
+      "duration": 2404,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i1.hdslb.com/bfs/archive/454e900b6afbf2d8e55a22def6823dc339e78b28.jpg",
+      "playback_position": 0,
+      "pubdate": 1764906106,
+      "stat": {
+        "view": 1146047,
+        "vt": 0,
+        "danmaku": 11501
+      },
+      "state": 0,
+      "title": "垃圾粪便遍地 骗子成群结队 第一次来印度旅行 我彻底破防了",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 6715615,
+        "title": "印度",
+        "name": "合集·印度"
+      },
+      "fetch_source": "season_list"
+    },
+    {
+      "aid": 115624881691935,
+      "bvid": "BV138SLBQEjs",
+      "ctime": 1764295778,
+      "duration": 2966,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i2.hdslb.com/bfs/archive/6263086f1127345a69d88c09c65a20ef22d01f1c.jpg",
+      "playback_position": 0,
+      "pubdate": 1764298800,
+      "stat": {
+        "view": 5307730,
+        "vt": 0,
+        "danmaku": 19816
+      },
+      "state": 0,
+      "title": "挑战100元印度街头小吃 干净又卫生？上吐下泻差点进医院",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 6715615,
+        "title": "印度",
+        "name": "合集·印度"
+      },
+      "fetch_source": "season_list"
+    },
+    {
+      "aid": 115580690503760,
+      "bvid": "BV1cHyFB5EjT",
+      "ctime": 1763623005,
+      "duration": 2052,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i2.hdslb.com/bfs/archive/a0687ded237afd7af9600a78e200b60c1b853382.jpg",
+      "playback_position": 0,
+      "pubdate": 1763780400,
+      "stat": {
+        "view": 7075136,
+        "vt": 0,
+        "danmaku": 30410
+      },
+      "state": 0,
+      "title": "我来到了印度最富有的城市 就这？真能和北京比？",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 6715615,
+        "title": "印度",
+        "name": "合集·印度"
+      },
+      "fetch_source": "season_list"
+    },
+    {
+      "aid": 115549736542018,
+      "bvid": "BV1mWCVBxE8W",
+      "ctime": 1763150254,
+      "duration": 2172,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i0.hdslb.com/bfs/archive/f08f2c6ea4183a95ceba667ad61aab0692d65a15.jpg",
+      "playback_position": 0,
+      "pubdate": 1763262000,
+      "stat": {
+        "view": 4040137,
+        "vt": 0,
+        "danmaku": 41447
+      },
+      "state": 0,
+      "title": "女性地狱？挑战男扮女装在印度旅行 我都遭遇了什么？印度真有那么恐怖吗？",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 6715615,
+        "title": "印度",
+        "name": "合集·印度"
+      },
+      "fetch_source": "season_list"
+    },
+    {
+      "aid": 115525225027386,
+      "bvid": "BV1bzCcBoE26",
+      "ctime": 1762776399,
+      "duration": 3046,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i1.hdslb.com/bfs/archive/be882b2448a2293f8d5e9433e6cc8b3c0d0f8bf5.jpg",
+      "playback_position": 0,
+      "pubdate": 1762830000,
+      "stat": {
+        "view": 7190460,
+        "vt": 0,
+        "danmaku": 33828
+      },
+      "state": 0,
+      "title": "到达印度第一天就疯狂窜稀 这里真的适合人类居住吗？我好想回家。。。。",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 6715615,
+        "title": "印度",
+        "name": "合集·印度"
+      },
+      "fetch_source": "season_list"
+    },
+    {
+      "aid": 115486855534511,
+      "bvid": "BV1mC1iBZE5j",
+      "ctime": 1762189775,
+      "duration": 1049,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i2.hdslb.com/bfs/archive/05f4c29e10c6ceec0e56441ee5e180aa15a36f1b.jpg",
+      "playback_position": 0,
+      "pubdate": 1762596000,
+      "stat": {
+        "view": 372380,
+        "vt": 0,
+        "danmaku": 1190
+      },
+      "state": 0,
+      "title": "菲律宾真的危险吗？在这里旅行的一个月 我的想法被改变了",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 6451991,
+        "title": "菲律宾",
+        "name": "合集·菲律宾"
+      },
+      "fetch_source": "season_detail"
+    },
+    {
+      "aid": 115484640943625,
+      "bvid": "BV1TZ1YBQEMd",
+      "ctime": 1762155856,
+      "duration": 2305,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i0.hdslb.com/bfs/archive/8367ffb13a5bb93d26e7195cc4d8e4fe50c8d188.jpg",
+      "playback_position": 0,
+      "pubdate": 1762336800,
+      "stat": {
+        "view": 476291,
+        "vt": 0,
+        "danmaku": 1744
+      },
+      "state": 0,
+      "title": "在菲律宾第二大城市消费100元 物价实在太低 差点没花完？",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 6451991,
+        "title": "菲律宾",
+        "name": "合集·菲律宾"
+      },
+      "fetch_source": "season_detail"
+    },
+    {
+      "aid": 115461941370876,
+      "bvid": "BV1hLyhBUEXx",
+      "ctime": 1761809949,
+      "duration": 1637,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i2.hdslb.com/bfs/archive/fbc1e408b16de521fa90698ac821bcd19f25a164.jpg",
+      "playback_position": 0,
+      "pubdate": 1761818400,
+      "stat": {
+        "view": 659574,
+        "vt": 0,
+        "danmaku": 2869
+      },
+      "state": 0,
+      "title": "抢劫偷盗泛滥成灾 这就是菲律宾中国城？怪不得华人全搬走了",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 6451991,
+        "title": "菲律宾",
+        "name": "合集·菲律宾"
+      },
+      "fetch_source": "season_detail"
+    },
+    {
+      "aid": 115449995990946,
+      "bvid": "BV1jAy6BUE42",
+      "ctime": 1761627585,
+      "duration": 1101,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i1.hdslb.com/bfs/archive/967ab73046a052621c7628d6383a870042dbc968.jpg",
+      "playback_position": 0,
+      "pubdate": 1761645600,
+      "stat": {
+        "view": 348454,
+        "vt": 0,
+        "danmaku": 1150
+      },
+      "state": 0,
+      "title": "探索菲律宾最大街头市场 2块钱菠萝汁 3块钱炸鸡 你敢信？这也太便宜了",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 6451991,
+        "title": "菲律宾",
+        "name": "合集·菲律宾"
+      },
+      "fetch_source": "season_list"
+    },
+    {
+      "aid": 115433722155557,
+      "bvid": "BV1kSsozkEJq",
+      "ctime": 1761378876,
+      "duration": 722,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i1.hdslb.com/bfs/archive/400c9df5331efb470dd0e818f9c0de46ee724d8b.jpg",
+      "playback_position": 0,
+      "pubdate": 1761386100,
+      "stat": {
+        "view": 303833,
+        "vt": 0,
+        "danmaku": 845
+      },
+      "state": 0,
+      "title": "帅小伙抵达菲律宾第二大城市宿务 入住最便宜酒店 4平米挂壁房",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 6451991,
+        "title": "菲律宾",
+        "name": "合集·菲律宾"
+      },
+      "fetch_source": "season_list"
+    },
+    {
+      "aid": 115417163044258,
+      "bvid": "BV1SksbzCERW",
+      "ctime": 1761126335,
+      "duration": 600,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i0.hdslb.com/bfs/archive/8b6b5ac2e4598f6be59545a83d31e7db07dd4c9d.jpg",
+      "playback_position": 0,
+      "pubdate": 1761126335,
+      "stat": {
+        "view": 391221,
+        "vt": 0,
+        "danmaku": 847
+      },
+      "state": 0,
+      "title": "超越北上广 碾压新加坡？菲律宾富人区真能比？看到结尾我沉默了",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 6451991,
+        "title": "菲律宾",
+        "name": "合集·菲律宾"
+      },
+      "fetch_source": "season_list"
+    },
+    {
+      "aid": 115365908583112,
+      "bvid": "BV1g44yzoEVe",
+      "ctime": 1760344650,
+      "duration": 2541,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i2.hdslb.com/bfs/archive/8c60c034714297f2fdecbec7857b1cdfe48a928e.jpg",
+      "playback_position": 0,
+      "pubdate": 1760522400,
+      "stat": {
+        "view": 588527,
+        "vt": 0,
+        "danmaku": 4531
+      },
+      "state": 0,
+      "title": "你试过靠吃垃圾为生吗？50岁被儿女弃养 街头拉客的辍学女孩 深入菲律宾最大贫民窟 我看到了真正的底层 活下来都是奢望",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 6451991,
+        "title": "菲律宾",
+        "name": "合集·菲律宾"
+      },
+      "fetch_source": "season_list"
+    },
+    {
+      "aid": 115342705696659,
+      "bvid": "BV13hxkzpEeE",
+      "ctime": 1759991510,
+      "duration": 3509,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i2.hdslb.com/bfs/archive/0cb858fa782f84823fefd35d797c131da2ac029e.jpg",
+      "playback_position": 0,
+      "pubdate": 1760006100,
+      "stat": {
+        "view": 443883,
+        "vt": 0,
+        "danmaku": 2311
+      },
+      "state": 0,
+      "title": "吃垃圾 住在垃圾堆里 每天都在死亡边缘徘徊 当生存都是奢望 他们还能做些什么？在菲律宾最大贫民窟的一天 我的认知崩坏了",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 6451991,
+        "title": "菲律宾",
+        "name": "合集·菲律宾"
+      },
+      "fetch_source": "season_list"
+    },
+    {
+      "aid": 115293464632253,
+      "bvid": "BV17unUzPELG",
+      "ctime": 1759240482,
+      "duration": 2222,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i2.hdslb.com/bfs/archive/9fca53e7fb24728d80ef38a07b9beba47db3cee8.jpg",
+      "playback_position": 0,
+      "pubdate": 1759574158,
+      "stat": {
+        "view": 5200900,
+        "vt": 0,
+        "danmaku": 6718
+      },
+      "state": 0,
+      "title": "枪击绑架黄赌毒 菲律宾到底有多危险？一念天堂 一念地狱",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 6451991,
+        "title": "菲律宾",
+        "name": "合集·菲律宾"
+      },
+      "fetch_source": "season_list"
+    },
+    {
+      "aid": 115206911038641,
+      "bvid": "BV1XfpKz2EdC",
+      "ctime": 1757918162,
+      "duration": 421,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i1.hdslb.com/bfs/archive/29bb8ff17e43bc63379a222f0c3068efe2db55da.jpg",
+      "playback_position": 0,
+      "pubdate": 1759201200,
+      "stat": {
+        "view": 188020,
+        "vt": 0,
+        "danmaku": 289
+      },
+      "state": 0,
+      "title": "探秘亚庇周末夜市 绿色豆腐脑 红色鸡屁股 各种美食大开眼界",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 1204703,
+        "title": "马来西亚",
+        "name": "合集·马来西亚"
+      },
+      "fetch_source": "season_detail"
+    },
+    {
+      "aid": 115258903565822,
+      "bvid": "BV18KJRziEqD",
+      "ctime": 1758711853,
+      "duration": 1208,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i0.hdslb.com/bfs/archive/10649d20975d5a7a9d8446be765a6db4245f2f6f.jpg",
+      "playback_position": 0,
+      "pubdate": 1758764712,
+      "stat": {
+        "view": 342106,
+        "vt": 0,
+        "danmaku": 641
+      },
+      "state": 0,
+      "title": "度假胜地？落日浆板？我好像被骗了 探索被中国人包围的亚庇",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 1204703,
+        "title": "马来西亚",
+        "name": "合集·马来西亚"
+      },
+      "fetch_source": "season_detail"
+    },
+    {
+      "aid": 115206793533871,
+      "bvid": "BV1EtpTzoEvj",
+      "ctime": 1757916890,
+      "duration": 1173,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i0.hdslb.com/bfs/archive/a9f175dbe091923089925f1c2731ca8a4f033e93.jpg",
+      "playback_position": 0,
+      "pubdate": 1758078000,
+      "stat": {
+        "view": 801453,
+        "vt": 0,
+        "danmaku": 1848
+      },
+      "state": 0,
+      "title": "探索北京最大城中村 268一天日结 15元住宿 12元自选餐 物价极低 满街躺平老哥 三和大神的理想老家",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 3015871,
+        "title": "中国",
+        "name": "合集·中国"
+      },
+      "fetch_source": "season_detail"
+    },
+    {
+      "aid": 115208420923490,
+      "bvid": "BV1zkpBzmE9f",
+      "ctime": 1757941256,
+      "duration": 485,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i2.hdslb.com/bfs/archive/5a32f0b902b702c1c59244972622171abe07699a.jpg",
+      "playback_position": 0,
+      "pubdate": 1757945443,
+      "stat": {
+        "view": 216486,
+        "vt": 0,
+        "danmaku": 359
+      },
+      "state": 0,
+      "title": "医疗教育全免费！在东南亚土豪国文莱 100人民币都能买啥？",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 6306947,
+        "title": "文莱",
+        "name": "合集·文莱"
+      },
+      "fetch_source": "season_list"
+    },
+    {
+      "aid": 115192851600662,
+      "bvid": "BV1qHpGzKELW",
+      "ctime": 1757704249,
+      "duration": 557,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i2.hdslb.com/bfs/archive/0a09d1d589dc2027ef0723d85ac30c223c6ca056.jpg",
+      "playback_position": 0,
+      "pubdate": 1757732400,
+      "stat": {
+        "view": 136887,
+        "vt": 0,
+        "danmaku": 252
+      },
+      "state": 0,
+      "title": "小伙挑战38元韩式炸鸡自助 能吃回本吗？学生党韩餐脑狂喜！",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 3015871,
+        "title": "中国",
+        "name": "合集·中国"
+      },
+      "fetch_source": "season_detail"
+    },
+    {
+      "aid": 115134584330659,
+      "bvid": "BV1YtaPzaERm",
+      "ctime": 1756815144,
+      "duration": 2143,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i0.hdslb.com/bfs/archive/70f01201acc99526c5a6cd72641f979dc07d6632.jpg",
+      "playback_position": 0,
+      "pubdate": 1757300400,
+      "stat": {
+        "view": 654064,
+        "vt": 0,
+        "danmaku": 1574
+      },
+      "state": 0,
+      "title": "东南亚土豪国？真实情况却让我大跌眼镜 揭秘滤镜之外的文莱",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 1204703,
+        "title": "马来西亚",
+        "name": "合集·马来西亚"
+      },
+      "fetch_source": "season_detail"
+    },
+    {
+      "aid": 115106180570366,
+      "bvid": "BV1f6hyzQEQ2",
+      "ctime": 1756381238,
+      "duration": 818,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i2.hdslb.com/bfs/archive/0d904f4a25a0ec56b75a70410a15a1ad9c05f1cc.jpg",
+      "playback_position": 0,
+      "pubdate": 1756890000,
+      "stat": {
+        "view": 173873,
+        "vt": 0,
+        "danmaku": 378
+      },
+      "state": 0,
+      "title": "神似中国小县城？小伙探索仙本那 100元挑战竟差点没花完",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 1204703,
+        "title": "马来西亚",
+        "name": "合集·马来西亚"
+      },
+      "fetch_source": "season_detail"
+    },
+    {
+      "aid": 115083027947398,
+      "bvid": "BV1KteJzvEcy",
+      "ctime": 1756027871,
+      "duration": 1759,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i1.hdslb.com/bfs/archive/2c87c1732203eeced4381a6ac25997e4ed7f9f70.jpg",
+      "playback_position": 0,
+      "pubdate": 1756459680,
+      "stat": {
+        "view": 145703,
+        "vt": 0,
+        "danmaku": 437
+      },
+      "state": 0,
+      "title": "世外桃源？仿佛生活在90年代 马来西亚岛民生活刷新了我的认知 被他们的淳朴深深打动了！",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 1204703,
+        "title": "马来西亚",
+        "name": "合集·马来西亚"
+      },
+      "fetch_source": "season_detail"
+    },
+    {
+      "aid": 115048483655809,
+      "bvid": "BV1vXYszfEwK",
+      "ctime": 1755500754,
+      "duration": 923,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i2.hdslb.com/bfs/archive/214d231a492089a3a7c20806c11f3e16eb98614f.jpg",
+      "playback_position": 0,
+      "pubdate": 1756004400,
+      "stat": {
+        "view": 1023079,
+        "vt": 0,
+        "danmaku": 2651
+      },
+      "state": 0,
+      "title": "挑战马来西亚水上市场 10块钱吃到撑 物价竟然这么低？",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 1204703,
+        "title": "马来西亚",
+        "name": "合集·马来西亚"
+      },
+      "fetch_source": "season_detail"
+    },
+    {
+      "aid": 115027008886274,
+      "bvid": "BV1hobrz4Er7",
+      "ctime": 1755173558,
+      "duration": 1132,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i0.hdslb.com/bfs/archive/eb3e7e6ee9398c914b9a7da75bbb45aac2ebfe9a.jpg",
+      "playback_position": 0,
+      "pubdate": 1755658800,
+      "stat": {
+        "view": 249719,
+        "vt": 0,
+        "danmaku": 1014
+      },
+      "state": 0,
+      "title": "我潜到了只存在动画中的海底世界 美的不真实 潜水天堂仙本那",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 1204703,
+        "title": "马来西亚",
+        "name": "合集·马来西亚"
+      },
+      "fetch_source": "season_list"
+    },
+    {
+      "aid": 115032025273809,
+      "bvid": "BV1ECbnz1EBY",
+      "ctime": 1755250878,
+      "duration": 1755,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i1.hdslb.com/bfs/archive/f76db89e158cdce9cbacf9479375ed441a97c453.jpg",
+      "playback_position": 0,
+      "pubdate": 1755251676,
+      "stat": {
+        "view": 206535,
+        "vt": 0,
+        "danmaku": 662
+      },
+      "state": 0,
+      "title": "探索神秘的海上吉普赛人 没有国籍不能上岸？却能在水下“呼吸”",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 1204703,
+        "title": "马来西亚",
+        "name": "合集·马来西亚"
+      },
+      "fetch_source": "season_list"
+    },
+    {
+      "aid": 114897639773112,
+      "bvid": "BV1LWgpzaEv3",
+      "ctime": 1753200431,
+      "duration": 2299,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i1.hdslb.com/bfs/archive/ffae2e14c03e976fc70620c9edcdf3f5f27db860.jpg",
+      "playback_position": 0,
+      "pubdate": 1754794800,
+      "stat": {
+        "view": 693370,
+        "vt": 0,
+        "danmaku": 2081
+      },
+      "state": 0,
+      "title": "度假胜地？我却只看到了垃圾海 探索滤镜之外的仙本那",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 1204703,
+        "title": "马来西亚",
+        "name": "合集·马来西亚"
+      },
+      "fetch_source": "season_list"
+    },
+    {
+      "aid": 114834372828769,
+      "bvid": "BV1FwugzNEJP",
+      "ctime": 1752233721,
+      "duration": 2200,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i1.hdslb.com/bfs/archive/0206c953afb9039d42e4f37785c8aa49cd705eb6.jpg",
+      "playback_position": 0,
+      "pubdate": 1753758000,
+      "stat": {
+        "view": 217843,
+        "vt": 0,
+        "danmaku": 917
+      },
+      "state": 0,
+      "title": "本地人vs外国人 巴厘岛到底有多割裂？仿佛回到了90年代",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 1204706,
+        "title": "印度尼西亚",
+        "name": "合集·印度尼西亚"
+      },
+      "fetch_source": "season_detail"
+    },
+    {
+      "aid": 114838550351999,
+      "bvid": "BV1Yuu7zkEkw",
+      "ctime": 1752298853,
+      "duration": 2899,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i1.hdslb.com/bfs/archive/e5ac57e3054d47363c4f2203620b3f4d0e07beb7.jpg",
+      "playback_position": 0,
+      "pubdate": 1753239600,
+      "stat": {
+        "view": 534966,
+        "vt": 0,
+        "danmaku": 650
+      },
+      "state": 0,
+      "title": "我来到了佩妮达岛 苹果壁纸 网红精灵坠崖 遍地帅哥美女 比想象中的还美",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 1204706,
+        "title": "印度尼西亚",
+        "name": "合集·印度尼西亚"
+      },
+      "fetch_source": "season_detail"
+    },
+    {
+      "aid": 114787832828706,
+      "bvid": "BV1KH3TzrEQ8",
+      "ctime": 1751524101,
+      "duration": 2955,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i2.hdslb.com/bfs/archive/f19c6cf00dd877357108e4263efcfe604a0d193c.jpg",
+      "playback_position": 0,
+      "pubdate": 1752894000,
+      "stat": {
+        "view": 1346315,
+        "vt": 0,
+        "danmaku": 1112
+      },
+      "state": 0,
+      "title": "深入探索巴厘岛最热门区域 非法按摩竟当街拉客 黑白共存 游客的乐园",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 1204706,
+        "title": "印度尼西亚",
+        "name": "合集·印度尼西亚"
+      },
+      "fetch_source": "season_detail"
+    },
+    {
+      "aid": 114755134102870,
+      "bvid": "BV1VyK6zTERL",
+      "ctime": 1751024722,
+      "duration": 2334,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i2.hdslb.com/bfs/archive/272ab608f2f57f5fc7be27e41e61ed705999bd91.jpg",
+      "playback_position": 0,
+      "pubdate": 1752289200,
+      "stat": {
+        "view": 159820,
+        "vt": 0,
+        "danmaku": 712
+      },
+      "state": 0,
+      "title": "印尼底层人的生活如何？华人还被区别对待吗？深度采访印尼华人妹子",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 1204706,
+        "title": "印度尼西亚",
+        "name": "合集·印度尼西亚"
+      },
+      "fetch_source": "season_detail"
+    },
+    {
+      "aid": 114692890564711,
+      "bvid": "BV1LXNbzMEbs",
+      "ctime": 1750075666,
+      "duration": 1151,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i0.hdslb.com/bfs/archive/cf4334128c02636ef424c1d5b5fe71f479f59de6.jpg",
+      "playback_position": 0,
+      "pubdate": 1750302000,
+      "stat": {
+        "view": 254387,
+        "vt": 0,
+        "danmaku": 1030
+      },
+      "state": 0,
+      "title": "探索广州棠下村 地处市中心 24小时不见阳光 打工人的噩梦",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 3015871,
+        "title": "中国",
+        "name": "合集·中国"
+      },
+      "fetch_source": "season_detail"
+    },
+    {
+      "aid": 114692018150446,
+      "bvid": "BV1xuMqznE2L",
+      "ctime": 1750062473,
+      "duration": 1112,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i1.hdslb.com/bfs/archive/ccd59c31481473f24181cb2f269c02d6ac1be381.jpg",
+      "playback_position": 0,
+      "pubdate": 1750064468,
+      "stat": {
+        "view": 193317,
+        "vt": 0,
+        "danmaku": 639
+      },
+      "state": 0,
+      "title": "探索广州车陂村 物价极低 紧挨CBD 打工人圣地 不见阳光 压抑至极",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 3015871,
+        "title": "中国",
+        "name": "合集·中国"
+      },
+      "fetch_source": "season_detail"
+    },
+    {
+      "aid": 114527450568037,
+      "bvid": "BV1CAJGzBEeq",
+      "ctime": 1747550443,
+      "duration": 2114,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i1.hdslb.com/bfs/archive/f9e6503ffaa682b937b11f98d114b4087dd9985d.jpg",
+      "playback_position": 0,
+      "pubdate": 1748314800,
+      "stat": {
+        "view": 246701,
+        "vt": 0,
+        "danmaku": 911
+      },
+      "state": 0,
+      "title": "在全世界“最不发达”的老挝消费100块 工资低物价高 当地人该如何生存？",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 1354334,
+        "title": "老挝",
+        "name": "合集·老挝"
+      },
+      "fetch_source": "season_list"
+    },
+    {
+      "aid": 114505019297802,
+      "bvid": "BV1yqEizBE5D",
+      "ctime": 1747208016,
+      "duration": 1810,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i2.hdslb.com/bfs/archive/ecd6587f270500387051dff3422ab1a0a94d3dae.jpg",
+      "playback_position": 0,
+      "pubdate": 1748055600,
+      "stat": {
+        "view": 823019,
+        "vt": 0,
+        "danmaku": 4597
+      },
+      "state": 0,
+      "title": "探索老挝户外圣地万荣 体验全身按摩竟叫我脱光？脸都红了",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 1354334,
+        "title": "老挝",
+        "name": "合集·老挝"
+      },
+      "fetch_source": "season_list"
+    },
+    {
+      "aid": 114539043558308,
+      "bvid": "BV1AGJtzmEBe",
+      "ctime": 1747729463,
+      "duration": 1810,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i0.hdslb.com/bfs/archive/3980de5f54aaafb2e6db5a521c85f528b3954f56.jpg",
+      "playback_position": 0,
+      "pubdate": 1747796400,
+      "stat": {
+        "view": 159832,
+        "vt": 0,
+        "danmaku": 10
+      },
+      "state": 0,
+      "title": "独自探索老挝中国城 遍地会所按摩 毫不遮掩 惊呆帅小伙",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 1354334,
+        "title": "老挝",
+        "name": "合集·老挝"
+      },
+      "fetch_source": "season_list"
+    },
+    {
+      "aid": 114449151169492,
+      "bvid": "BV1NdVPzBEQa",
+      "ctime": 1746355785,
+      "duration": 1719,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i2.hdslb.com/bfs/archive/c98d3918f7f0dc4b0a3d5d17bbea26b5ca708cb4.jpg",
+      "playback_position": 0,
+      "pubdate": 1747018800,
+      "stat": {
+        "view": 936246,
+        "vt": 0,
+        "danmaku": 6154
+      },
+      "state": 0,
+      "title": "帅小伙独闯老挝 物价暴涨 男人天堂 夜生活竟如此精彩？",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 1354334,
+        "title": "老挝",
+        "name": "合集·老挝"
+      },
+      "fetch_source": "season_list"
+    },
+    {
+      "aid": 114425897950838,
+      "bvid": "BV1QPGRzHEM2",
+      "ctime": 1746002094,
+      "duration": 2711,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i0.hdslb.com/bfs/archive/d3d5121e9f0a5ea791ea4aa4a90587ccbd31bf2f.jpg",
+      "playback_position": 0,
+      "pubdate": 1746759600,
+      "stat": {
+        "view": 419845,
+        "vt": 0,
+        "danmaku": 1146
+      },
+      "state": 0,
+      "title": "亚洲唯一合法红灯区是什么样的？新加坡芽笼揭秘·牛车水·米其林海南鸡饭",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 1204684,
+        "title": "新加坡",
+        "name": "合集·新加坡"
+      },
+      "fetch_source": "season_list"
+    },
+    {
+      "aid": 114410848786599,
+      "bvid": "BV13sL6zpEAQ",
+      "ctime": 1745772343,
+      "duration": 2839,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i1.hdslb.com/bfs/archive/c78a76a2078ddf5b7d72358fc7de9d59a48a52e2.jpg",
+      "playback_position": 0,
+      "pubdate": 1746327600,
+      "stat": {
+        "view": 266026,
+        "vt": 0,
+        "danmaku": 2107
+      },
+      "state": 0,
+      "title": "豪宅vs贫民窟？探索东南亚第一大城市雅加达 贫富差距巨大 真相令人心痛",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 1204706,
+        "title": "印度尼西亚",
+        "name": "合集·印度尼西亚"
+      },
+      "fetch_source": "season_detail"
+    },
+    {
+      "aid": 114396470711865,
+      "bvid": "BV1xjLEzEEbd",
+      "ctime": 1745553754,
+      "duration": 1154,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i1.hdslb.com/bfs/archive/2da9d5b53b8b60bfaa3fa7ef1e2b3d1b6c6cf904.jpg",
+      "playback_position": 0,
+      "pubdate": 1745571600,
+      "stat": {
+        "view": 79584,
+        "vt": 0,
+        "danmaku": 271
+      },
+      "state": 0,
+      "title": "探索地震后的曼谷 高楼倒塌 建筑裂缝 数十人死亡 还适合去旅游吗？",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 1243548,
+        "title": "泰国",
+        "name": "合集·泰国"
+      },
+      "fetch_source": "season_detail"
+    },
+    {
+      "aid": 114347447689141,
+      "bvid": "BV1pDoTY3EKE",
+      "ctime": 1744803966,
+      "duration": 2763,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i0.hdslb.com/bfs/archive/c2951528d83cb4bcd2b8ef8513ed91d7172ae24c.jpg",
+      "playback_position": 0,
+      "pubdate": 1745290800,
+      "stat": {
+        "view": 132416,
+        "vt": 0,
+        "danmaku": 801
+      },
+      "state": 0,
+      "title": "探索印尼最发达城市雅加达 搭讪三个17岁妹子 交通建设刷新认知",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 1204706,
+        "title": "印度尼西亚",
+        "name": "合集·印度尼西亚"
+      },
+      "fetch_source": "season_detail"
+    },
+    {
+      "aid": 114283996321421,
+      "bvid": "BV12YRRY3EM4",
+      "ctime": 1743835619,
+      "duration": 2356,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i1.hdslb.com/bfs/archive/e7e8f4e4350c9333a9cd66fd3d1d75d3ce555ba2.jpg",
+      "playback_position": 0,
+      "pubdate": 1744686000,
+      "stat": {
+        "view": 74797,
+        "vt": 0,
+        "danmaku": 498
+      },
+      "state": 0,
+      "title": "探索印尼东部最大城 华人面孔众多 为何听不到中文？刷新认知",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 1204706,
+        "title": "印度尼西亚",
+        "name": "合集·印度尼西亚"
+      },
+      "fetch_source": "season_detail"
+    },
+    {
+      "aid": 114244452356945,
+      "bvid": "BV1oHZwYUEMp",
+      "ctime": 1743232677,
+      "duration": 3654,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i2.hdslb.com/bfs/archive/68e621beccd037a4651569453b19dcdbcfdcf7a6.jpg",
+      "playback_position": 0,
+      "pubdate": 1744167600,
+      "stat": {
+        "view": 164001,
+        "vt": 0,
+        "danmaku": 1548
+      },
+      "state": 0,
+      "title": "探索印尼第二大城市泗水 搭讪高中妹妹 城市建设不输上海 物价极低 刷新认知",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 1204706,
+        "title": "印度尼西亚",
+        "name": "合集·印度尼西亚"
+      },
+      "fetch_source": "season_detail"
+    },
+    {
+      "aid": 114244167144291,
+      "bvid": "BV1r9ZwYoEPs",
+      "ctime": 1743229014,
+      "duration": 1495,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i2.hdslb.com/bfs/archive/f00e7208523a124f606765efa60fc7f149458381.jpg",
+      "playback_position": 0,
+      "pubdate": 1743735600,
+      "stat": {
+        "view": 100821,
+        "vt": 0,
+        "danmaku": 494
+      },
+      "state": 0,
+      "title": "探索世界上最\"落后\"的首都帝力 被便利店姐妹花搭讪 城市建设不如非洲 刷新认知",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 4923377,
+        "title": "东帝汶",
+        "name": "合集·东帝汶"
+      },
+      "fetch_source": "season_list"
+    },
+    {
+      "aid": 114176487921223,
+      "bvid": "BV1WWQzYHE2d",
+      "ctime": 1742195187,
+      "duration": 3253,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i1.hdslb.com/bfs/archive/784434c2bd864ede747d340205ead2807b2a8779.jpg",
+      "playback_position": 0,
+      "pubdate": 1743303600,
+      "stat": {
+        "view": 332420,
+        "vt": 0,
+        "danmaku": 1520
+      },
+      "state": 0,
+      "title": "在世界最不发达的东帝汶一天消费当地人一周工资？物价差距极大 底层人无法生存 刷新认知",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 4923377,
+        "title": "东帝汶",
+        "name": "合集·东帝汶"
+      },
+      "fetch_source": "season_list"
+    },
+    {
+      "aid": 114154073497151,
+      "bvid": "BV1FxQAY5EGG",
+      "ctime": 1741853813,
+      "duration": 2370,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i1.hdslb.com/bfs/archive/6ffd76e2b2aa1d706242e2c6dbd1e94fad3e1d8e.jpg",
+      "playback_position": 0,
+      "pubdate": 1742871600,
+      "stat": {
+        "view": 96112,
+        "vt": 0,
+        "danmaku": 840
+      },
+      "state": 0,
+      "title": "探索亚洲最年轻国家东帝汶 日收入仅30块 物价却超越北京 基建落后 刷新认知",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 4923377,
+        "title": "东帝汶",
+        "name": "合集·东帝汶"
+      },
+      "fetch_source": "season_list"
+    },
+    {
+      "aid": 114153939277998,
+      "bvid": "BV1kwQPYUENW",
+      "ctime": 1741851464,
+      "duration": 2302,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i0.hdslb.com/bfs/archive/cbbea2260a0c670f6a8b2d9874fd3aa8ca9a917f.jpg",
+      "playback_position": 0,
+      "pubdate": 1742439600,
+      "stat": {
+        "view": 145267,
+        "vt": 0,
+        "danmaku": 1000
+      },
+      "state": 0,
+      "title": "亚洲国家 非洲基建 整个首都没有一栋高楼 世界最不发达国家之一东帝汶 彻底刷新我的认知",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 4923377,
+        "title": "东帝汶",
+        "name": "合集·东帝汶"
+      },
+      "fetch_source": "season_list"
+    },
+    {
+      "aid": 114153821904156,
+      "bvid": "BV1NRQAYsEo2",
+      "ctime": 1741850076,
+      "duration": 2631,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i2.hdslb.com/bfs/archive/5d16a364607abd238485e47e2e17b4bff58cc131.jpg",
+      "playback_position": 0,
+      "pubdate": 1742007600,
+      "stat": {
+        "view": 164148,
+        "vt": 0,
+        "danmaku": 584
+      },
+      "state": 0,
+      "title": "在巴厘岛一天消费当地人一周工资是什么感受？泳池酒店 豪华大餐 人间天堂！",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 1204706,
+        "title": "印度尼西亚",
+        "name": "合集·印度尼西亚"
+      },
+      "fetch_source": "season_list"
+    },
+    {
+      "aid": 114030945505909,
+      "bvid": "BV1dqArezEwQ",
+      "ctime": 1739975321,
+      "duration": 2654,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i0.hdslb.com/bfs/archive/00e3a3d716f446cae8ac551e1a6f87568c837b8b.jpg",
+      "playback_position": 0,
+      "pubdate": 1741575600,
+      "stat": {
+        "view": 135997,
+        "vt": 0,
+        "danmaku": 890
+      },
+      "state": 0,
+      "title": "欧洲物价的巴厘岛 月收入100美元的当地人该如何生存？物价差距极大 彻底刷新认知",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 1204706,
+        "title": "印度尼西亚",
+        "name": "合集·印度尼西亚"
+      },
+      "fetch_source": "season_list"
+    },
+    {
+      "aid": 114023882299970,
+      "bvid": "BV1LzAae7Ehu",
+      "ctime": 1739866524,
+      "duration": 2419,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i2.hdslb.com/bfs/archive/2d9df9622cecfed3b42aebb3be35f265b03437f2.jpg",
+      "playback_position": 0,
+      "pubdate": 1741143600,
+      "stat": {
+        "view": 312092,
+        "vt": 0,
+        "danmaku": 1051
+      },
+      "state": 0,
+      "title": "30块男女混住青旅 物价超低像白给 带你深入最真实的巴厘岛 白人妹子挂壁天堂",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 1204706,
+        "title": "印度尼西亚",
+        "name": "合集·印度尼西亚"
+      },
+      "fetch_source": "season_list"
+    },
+    {
+      "aid": 114007188969972,
+      "bvid": "BV1A5ANeSE7k",
+      "ctime": 1739613498,
+      "duration": 1730,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i1.hdslb.com/bfs/archive/2749b11893a264ef7db3f43a7744fb11e19a4c56.jpg",
+      "playback_position": 0,
+      "pubdate": 1740798000,
+      "stat": {
+        "view": 293547,
+        "vt": 0,
+        "danmaku": 1447
+      },
+      "state": 0,
+      "title": "5块钱蛋炒饭 20一小时按摩 30块含早青旅 物价极低 巴厘岛真正的挂壁天堂",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 1204706,
+        "title": "印度尼西亚",
+        "name": "合集·印度尼西亚"
+      },
+      "fetch_source": "season_list"
+    },
+    {
+      "aid": 114000377421425,
+      "bvid": "BV1UTKNeNEZK",
+      "ctime": 1739509262,
+      "duration": 3654,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i0.hdslb.com/bfs/archive/dbeed95da6b8336f9d93740b1faddef10f4e5fed.jpg",
+      "playback_position": 0,
+      "pubdate": 1740366000,
+      "stat": {
+        "view": 187252,
+        "vt": 0,
+        "danmaku": 2232
+      },
+      "state": 0,
+      "title": "挂壁小伙抵达巴厘岛第一天 物价超低 遍地白人美女 挂壁天堂 刷新认知！",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 1204706,
+        "title": "印度尼西亚",
+        "name": "合集·印度尼西亚"
+      },
+      "fetch_source": "season_list"
+    },
+    {
+      "aid": 113989455450283,
+      "bvid": "BV1hdK3edEoE",
+      "ctime": 1739342502,
+      "duration": 2630,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i0.hdslb.com/bfs/archive/ce926b6bc50238a8ef8bff31214414ef9fe9e291.jpg",
+      "playback_position": 0,
+      "pubdate": 1739934000,
+      "stat": {
+        "view": 85686,
+        "vt": 0,
+        "danmaku": 578
+      },
+      "state": 0,
+      "title": "帅小伙穷游土耳其海城安塔利亚 美女遍地 风景超美 度假天堂",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 1868136,
+        "title": "土耳其",
+        "name": "合集·土耳其"
+      },
+      "fetch_source": "season_list"
+    },
+    {
+      "aid": 113966923649854,
+      "bvid": "BV1UbNuekEyA",
+      "ctime": 1738997443,
+      "duration": 1755,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i1.hdslb.com/bfs/archive/623536df7f5b604befddbd74ea24b8334db09d90.jpg",
+      "playback_position": 0,
+      "pubdate": 1739502000,
+      "stat": {
+        "view": 153928,
+        "vt": 0,
+        "danmaku": 796
+      },
+      "state": 0,
+      "title": "深入货币疯狂贬值的土耳其 巴掌大披萨50块 小伙竟连饭都吃不起！",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 1868136,
+        "title": "土耳其",
+        "name": "合集·土耳其"
+      },
+      "fetch_source": "season_list"
+    },
+    {
+      "aid": 113945599811359,
+      "bvid": "BV1pWPBe1ETz",
+      "ctime": 1738672055,
+      "duration": 1200,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i2.hdslb.com/bfs/archive/9f77470f1168f0eef71a619d6a048653ce1d82c5.jpg",
+      "playback_position": 0,
+      "pubdate": 1739156400,
+      "stat": {
+        "view": 67947,
+        "vt": 0,
+        "danmaku": 243
+      },
+      "state": 0,
+      "title": "帅小伙深入战争中的伊朗 探索中东最大巴扎 商品竟全是中国制造？",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 1899099,
+        "title": "伊朗",
+        "name": "合集·伊朗"
+      },
+      "fetch_source": "season_detail"
+    },
+    {
+      "aid": 113928503828277,
+      "bvid": "BV1WcFveFEZQ",
+      "ctime": 1738411162,
+      "duration": 1935,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i2.hdslb.com/bfs/archive/6b2f700f8cae5438b32da0621997d91e56f4b4c0.jpg",
+      "playback_position": 0,
+      "pubdate": 1738724400,
+      "stat": {
+        "view": 52653,
+        "vt": 0,
+        "danmaku": 272
+      },
+      "state": 0,
+      "title": "帅小伙探索伊朗坎多万 千年来住在岩石屋里的人们 彻底刷新认知",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 1899099,
+        "title": "伊朗",
+        "name": "合集·伊朗"
+      },
+      "fetch_source": "season_detail"
+    },
+    {
+      "aid": 113842352888335,
+      "bvid": "BV1xUwJefETw",
+      "ctime": 1737097456,
+      "duration": 1104,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i1.hdslb.com/bfs/archive/f84085fe46ac12fe62e021fa6bb03363cadda8be.jpg",
+      "playback_position": 0,
+      "pubdate": 1738141200,
+      "stat": {
+        "view": 104067,
+        "vt": 0,
+        "danmaku": 361
+      },
+      "state": 0,
+      "title": "帅小伙体验伊朗山寨肯德基 吊打国内正版 好吃不贵 伊朗物价太爽了",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 1899099,
+        "title": "伊朗",
+        "name": "合集·伊朗"
+      },
+      "fetch_source": "season_detail"
+    },
+    {
+      "aid": 113859213924318,
+      "bvid": "BV1MvwmeGEFB",
+      "ctime": 1737356060,
+      "duration": 1613,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i2.hdslb.com/bfs/archive/705b2388de6f0a8e7e36d94974a892a8c65adde7.jpg",
+      "playback_position": 0,
+      "pubdate": 1737428400,
+      "stat": {
+        "view": 265397,
+        "vt": 0,
+        "danmaku": 1067
+      },
+      "state": 0,
+      "title": "首次约会伊朗高颜值美女 热情粘人 还说下次要带我回家",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 1899099,
+        "title": "伊朗",
+        "name": "合集·伊朗"
+      },
+      "fetch_source": "season_detail"
+    },
+    {
+      "aid": 113829937680731,
+      "bvid": "BV1AecvehEJK",
+      "ctime": 1736907654,
+      "duration": 815,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i0.hdslb.com/bfs/archive/af570a2a525dd3c499ad82e5a3fa43793efbbd36.jpg",
+      "playback_position": 0,
+      "pubdate": 1736931599,
+      "stat": {
+        "view": 144309,
+        "vt": 0,
+        "danmaku": 387
+      },
+      "state": 0,
+      "title": "被美国制裁44年 日收入仅30元的伊朗 一天工资都能买啥？",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 1899099,
+        "title": "伊朗",
+        "name": "合集·伊朗"
+      },
+      "fetch_source": "season_detail"
+    },
+    {
+      "aid": 113785796827013,
+      "bvid": "BV1TYrSYfEwK",
+      "ctime": 1736235396,
+      "duration": 1741,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i2.hdslb.com/bfs/archive/1f62b015bb934a8469e89b045f91bb7586eb866c.jpg",
+      "playback_position": 0,
+      "pubdate": 1736391600,
+      "stat": {
+        "view": 280462,
+        "vt": 0,
+        "danmaku": 1304
+      },
+      "state": 0,
+      "title": "被美国制裁44年的伊朗 普通人的生活究竟如何？揭秘德黑兰真实街头",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 1899099,
+        "title": "伊朗",
+        "name": "合集·伊朗"
+      },
+      "fetch_source": "season_list"
+    },
+    {
+      "aid": 113768214369598,
+      "bvid": "BV1VMrnYWEwN",
+      "ctime": 1735965499,
+      "duration": 2502,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i0.hdslb.com/bfs/archive/62923c2d339a1063cd62e99c5e4e84d1f246f459.jpg",
+      "playback_position": 0,
+      "pubdate": 1736046000,
+      "stat": {
+        "view": 3536856,
+        "vt": 0,
+        "danmaku": 6913
+      },
+      "state": 0,
+      "title": "1块钱一瓶可乐 10块钱吃到撑 被制裁的伊朗 真正的挂壁天堂",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 1899099,
+        "title": "伊朗",
+        "name": "合集·伊朗"
+      },
+      "fetch_source": "season_list"
+    },
+    {
+      "aid": 113728821400485,
+      "bvid": "BV1TvC8YCENj",
+      "ctime": 1735364753,
+      "duration": 2967,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i2.hdslb.com/bfs/archive/39d87edac1a3d5e6dbd4177a5825cad128fd9bd9.jpg",
+      "playback_position": 0,
+      "pubdate": 1735700400,
+      "stat": {
+        "view": 343282,
+        "vt": 0,
+        "danmaku": 1865
+      },
+      "state": 0,
+      "title": "到达阿塞拜疆第一天 被可爱妹妹搭讪 景色建设刷新认知 高加索小巴黎",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 1868162,
+        "title": "高加索三国",
+        "name": "合集·高加索三国"
+      },
+      "fetch_source": "season_detail"
+    },
+    {
+      "aid": 113701541646848,
+      "bvid": "BV11yC3Y9EJ2",
+      "ctime": 1734948454,
+      "duration": 798,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i0.hdslb.com/bfs/archive/2e97b2d4bbfcde4748dad69d4fb9bd887aba47f9.jpg",
+      "playback_position": 0,
+      "pubdate": 1735268400,
+      "stat": {
+        "view": 185446,
+        "vt": 0,
+        "danmaku": 988
+      },
+      "state": 0,
+      "title": "深夜约会阿塞拜疆女大学生 她说最想要个中国男友 她在暗示什么？",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 1868162,
+        "title": "高加索三国",
+        "name": "合集·高加索三国"
+      },
+      "fetch_source": "season_list"
+    },
+    {
+      "aid": 113694964977918,
+      "bvid": "BV19pkvYAEKe",
+      "ctime": 1734848566,
+      "duration": 1977,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i2.hdslb.com/bfs/archive/8f23352dccc4b0ab1d7efb7eb326cafcedacf5ae.jpg",
+      "playback_position": 0,
+      "pubdate": 1735009200,
+      "stat": {
+        "view": 87579,
+        "vt": 0,
+        "danmaku": 437
+      },
+      "state": 0,
+      "title": "高加索小迪拜？遍地美女风景超美 消费100人民币在阿塞拜疆",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 1868162,
+        "title": "高加索三国",
+        "name": "合集·高加索三国"
+      },
+      "fetch_source": "season_list"
+    },
+    {
+      "aid": 113525615958853,
+      "bvid": "BV1ikBeYoE31",
+      "ctime": 1732263626,
+      "duration": 2006,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i0.hdslb.com/bfs/archive/84977a20079348f9f3fdf9adb135327a8d84715d.jpg",
+      "playback_position": 0,
+      "pubdate": 1732330800,
+      "stat": {
+        "view": 319904,
+        "vt": 0,
+        "danmaku": 1632
+      },
+      "state": 0,
+      "title": "帅小伙深入中亚最大城市塔什干 美女遍地 物价极低 刷新认知的一天",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 4107210,
+        "title": "中亚五国",
+        "name": "合集·中亚五国"
+      },
+      "fetch_source": "season_list"
+    },
+    {
+      "aid": 113497799202436,
+      "bvid": "BV1ofUkYVEoR",
+      "ctime": 1731839216,
+      "duration": 1772,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i2.hdslb.com/bfs/archive/0decbda0210882202d9f82eaa77f13edf467c6b8.jpg",
+      "playback_position": 0,
+      "pubdate": 1731900864,
+      "stat": {
+        "view": 215628,
+        "vt": 0,
+        "danmaku": 1360
+      },
+      "state": 0,
+      "title": "人均月收入1000块的吉尔吉斯斯坦 100人民币都可以买什么？",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 4107210,
+        "title": "中亚五国",
+        "name": "合集·中亚五国"
+      },
+      "fetch_source": "season_list"
+    },
+    {
+      "aid": 113480585711694,
+      "bvid": "BV1VZULYFE1k",
+      "ctime": 1731576518,
+      "duration": 846,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i2.hdslb.com/bfs/archive/b73d72e22eb797438108549b162387a14287c11b.jpg",
+      "playback_position": 0,
+      "pubdate": 1731576517,
+      "stat": {
+        "view": 43151,
+        "vt": 0,
+        "danmaku": 469
+      },
+      "state": 0,
+      "title": "在这个人迹罕至的小镇 我体验到了前所未有的舒适感【吉尔吉斯斯坦】",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 4107210,
+        "title": "中亚五国",
+        "name": "合集·中亚五国"
+      },
+      "fetch_source": "season_list"
+    },
+    {
+      "aid": 113454228771260,
+      "bvid": "BV12oDkYaEy2",
+      "ctime": 1731174813,
+      "duration": 1211,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i1.hdslb.com/bfs/archive/e25a5d38d996f506f97aca3d42204c4edbdd1914.jpg",
+      "playback_position": 0,
+      "pubdate": 1731207600,
+      "stat": {
+        "view": 108422,
+        "vt": 0,
+        "danmaku": 610
+      },
+      "state": 0,
+      "title": "环球旅行两年的我 是如何省钱的？人在吉尔吉斯斯坦 吃住个位数",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 4107210,
+        "title": "中亚五国",
+        "name": "合集·中亚五国"
+      },
+      "fetch_source": "season_list"
+    },
+    {
+      "aid": 113429868256952,
+      "bvid": "BV11eD8YfEhL",
+      "ctime": 1730803479,
+      "duration": 483,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i1.hdslb.com/bfs/archive/211ba323ba8b53d69d42171575c1e5d0d4a2b9fe.jpg",
+      "playback_position": 0,
+      "pubdate": 1730811724,
+      "stat": {
+        "view": 286092,
+        "vt": 0,
+        "danmaku": 646
+      },
+      "state": 0,
+      "title": "首尔市中心3000韩元的自助火锅泡饭是什么样的？ 合人民币才15块 也太便宜了吧!",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 3867345,
+        "title": "韩国",
+        "name": "合集·韩国"
+      },
+      "fetch_source": "season_list"
+    },
+    {
+      "aid": 113419885813259,
+      "bvid": "BV1pPSUYuEXv",
+      "ctime": 1730650289,
+      "duration": 670,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i2.hdslb.com/bfs/archive/cd674f35c623d51ead8e2238d26c7cd56ec944dd.jpg",
+      "playback_position": 0,
+      "pubdate": 1730689200,
+      "stat": {
+        "view": 149497,
+        "vt": 0,
+        "danmaku": 377
+      },
+      "state": 0,
+      "title": "世界上最短的地铁是什么样的？",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 4107210,
+        "title": "中亚五国",
+        "name": "合集·中亚五国"
+      },
+      "fetch_source": "season_list"
+    },
+    {
+      "aid": 113405994213349,
+      "bvid": "BV1CQSXYQEsp",
+      "ctime": 1730439015,
+      "duration": 1972,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i2.hdslb.com/bfs/archive/b0d9af0fe13f52a877b67f36671d7c0d7d349f7d.jpg",
+      "playback_position": 0,
+      "pubdate": 1730451600,
+      "stat": {
+        "view": 371160,
+        "vt": 0,
+        "danmaku": 1175
+      },
+      "state": 0,
+      "title": "入境哈萨克斯坦的第一天 满街俄罗斯黑丝美女 狠狠心动了",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 4107210,
+        "title": "中亚五国",
+        "name": "合集·中亚五国"
+      },
+      "fetch_source": "season_list"
+    },
+    {
+      "aid": 113379989591337,
+      "bvid": "BV1f81uYVEbh",
+      "ctime": 1730041512,
+      "duration": 1035,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i0.hdslb.com/bfs/archive/f57092a610cba54cf08e50856fc3c42e1c9a0743.jpg",
+      "playback_position": 0,
+      "pubdate": 1730084400,
+      "stat": {
+        "view": 46811,
+        "vt": 0,
+        "danmaku": 182
+      },
+      "state": 0,
+      "title": "北京帅小伙挑战边卖士力架边爬华山 能回本吗 结局泪目",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 3015871,
+        "title": "中国",
+        "name": "合集·中国"
+      },
+      "fetch_source": "season_detail"
+    },
+    {
+      "aid": 113305330916626,
+      "bvid": "BV1srmVYuExo",
+      "ctime": 1728903152,
+      "duration": 2029,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i0.hdslb.com/bfs/archive/d0a7d44fed6fba289a16ca9574448ad7196add18.jpg",
+      "playback_position": 0,
+      "pubdate": 1728982800,
+      "stat": {
+        "view": 1546334,
+        "vt": 0,
+        "danmaku": 4058
+      },
+      "state": 0,
+      "title": "富人的别墅法拉利 穷人的垃圾棚户村 体验韩国巨大贫富差距 极其震撼",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 3867345,
+        "title": "韩国",
+        "name": "合集·韩国"
+      },
+      "fetch_source": "season_list"
+    },
+    {
+      "aid": 113230940803867,
+      "bvid": "BV1wYxYeDEpn",
+      "ctime": 1727768551,
+      "duration": 959,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i1.hdslb.com/bfs/archive/5c66309eb18d2311982a5deababa7f1449bc0d7e.jpg",
+      "playback_position": 0,
+      "pubdate": 1727776800,
+      "stat": {
+        "view": 192013,
+        "vt": 0,
+        "danmaku": 855
+      },
+      "state": 0,
+      "title": "冠军是怎样诞生的？配置环境又如何？揭秘韩国SKT网吧",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 3867345,
+        "title": "韩国",
+        "name": "合集·韩国"
+      },
+      "fetch_source": "season_list"
+    },
+    {
+      "aid": 113112711827094,
+      "bvid": "BV1K14heZEEe",
+      "ctime": 1725965084,
+      "duration": 2843,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i1.hdslb.com/bfs/archive/d7f446902ed9844293456d94553b51bf2ce9b9b0.jpg",
+      "playback_position": 0,
+      "pubdate": 1726887600,
+      "stat": {
+        "view": 680054,
+        "vt": 0,
+        "danmaku": 16419
+      },
+      "state": 0,
+      "title": "街头垃圾遍地 景点老破旧小 这竟然是韩国？颠覆认知的一天",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 3867345,
+        "title": "韩国",
+        "name": "合集·韩国"
+      },
+      "fetch_source": "season_list"
+    },
+    {
+      "aid": 113107359764353,
+      "bvid": "BV1eXpEefEkn",
+      "ctime": 1725882467,
+      "duration": 2272,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i0.hdslb.com/bfs/archive/ca9958eb0aea7be1ffa4c79e9d80f49b278b04ea.jpg",
+      "playback_position": 0,
+      "pubdate": 1726196400,
+      "stat": {
+        "view": 518494,
+        "vt": 0,
+        "danmaku": 4777
+      },
+      "state": 0,
+      "title": "日本人真的吃不起西瓜？消费100在东京 物价刷新认知的一天",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 3598046,
+        "title": "日本",
+        "name": "合集·日本"
+      },
+      "fetch_source": "season_list"
+    },
+    {
+      "aid": 113033707848745,
+      "bvid": "BV1oisseQEvw",
+      "ctime": 1724759609,
+      "duration": 1053,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i1.hdslb.com/bfs/archive/39169af0530d6c91e5970daee6b4ef7e53a84aa1.jpg",
+      "playback_position": 0,
+      "pubdate": 1725107400,
+      "stat": {
+        "view": 616532,
+        "vt": 0,
+        "danmaku": 1788
+      },
+      "state": 0,
+      "title": "探访二次元圣地秋叶原 不止女仆和咖啡 神秘房间让我脸红心跳",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 3598046,
+        "title": "日本",
+        "name": "合集·日本"
+      },
+      "fetch_source": "season_list"
+    },
+    {
+      "aid": 113032030062722,
+      "bvid": "BV1o9sWenEQu",
+      "ctime": 1724732364,
+      "duration": 2520,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i1.hdslb.com/bfs/archive/d3afad95859214e9da61147307bfff1facd950c9.jpg",
+      "playback_position": 0,
+      "pubdate": 1724732364,
+      "stat": {
+        "view": 153326,
+        "vt": 0,
+        "danmaku": 1451
+      },
+      "state": 0,
+      "title": "中国小伙挑战乞丐装登顶富士山 闪电暴雨 危险重重 他能成功吗?",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 3598046,
+        "title": "日本",
+        "name": "合集·日本"
+      },
+      "fetch_source": "season_list"
+    },
+    {
+      "aid": 1956333592,
+      "bvid": "BV1Xy411i7BV",
+      "ctime": 1723815671,
+      "duration": 805,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i0.hdslb.com/bfs/archive/38ed5a85d6af13ba42b4899ff1b8850f059e1630.jpg",
+      "playback_position": 0,
+      "pubdate": 1724382000,
+      "stat": {
+        "view": 747324,
+        "vt": 0,
+        "danmaku": 2343
+      },
+      "state": 0,
+      "title": "日本穷人每天都吃啥？比国内还便宜 味道价格超乎想象",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 3598046,
+        "title": "日本",
+        "name": "合集·日本"
+      },
+      "fetch_source": "season_list"
+    },
+    {
+      "aid": 1856360345,
+      "bvid": "BV1jW42197xr",
+      "ctime": 1723965055,
+      "duration": 1319,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i0.hdslb.com/bfs/archive/feea82afe9e678a369fd24adf4bc1b9c279fea9d.jpg",
+      "playback_position": 0,
+      "pubdate": 1724036400,
+      "stat": {
+        "view": 563278,
+        "vt": 0,
+        "danmaku": 4292
+      },
+      "state": 0,
+      "title": "日本网吧单间过夜是种什么体验？免费吃喝玩 堪比五星级酒店",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 3598046,
+        "title": "日本",
+        "name": "合集·日本"
+      },
+      "fetch_source": "season_list"
+    },
+    {
+      "aid": 1106306501,
+      "bvid": "BV19w4m1r7rh",
+      "ctime": 1723274868,
+      "duration": 2342,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i2.hdslb.com/bfs/archive/d3371ee2890e952d25c3ad89efa7b9bf2db3d79b.jpg",
+      "playback_position": 0,
+      "pubdate": 1723345200,
+      "stat": {
+        "view": 262833,
+        "vt": 0,
+        "danmaku": 1700
+      },
+      "state": 0,
+      "title": "探访货币暴跌的日本 老龄化及其严重 彻底刷新你对日本的认知",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 3598046,
+        "title": "日本",
+        "name": "合集·日本"
+      },
+      "fetch_source": "season_list"
+    },
+    {
+      "aid": 1106481399,
+      "bvid": "BV1fw4m1k7cz",
+      "ctime": 1722666041,
+      "duration": 907,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i2.hdslb.com/bfs/archive/704ff3bc143c0e97a9b086fd05074798283c05b6.jpg",
+      "playback_position": 0,
+      "pubdate": 1722999600,
+      "stat": {
+        "view": 615592,
+        "vt": 0,
+        "danmaku": 1154
+      },
+      "state": 0,
+      "title": "10块钱挂壁青旅 5块钱挂壁炸鸡饭 真正的挂壁天堂",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 1243548,
+        "title": "泰国",
+        "name": "合集·泰国"
+      },
+      "fetch_source": "season_detail"
+    },
+    {
+      "aid": 1556331371,
+      "bvid": "BV1h142187CG",
+      "ctime": 1722662698,
+      "duration": 653,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i1.hdslb.com/bfs/archive/98806b4b5d815c8009516d0253336f37bafef96b.jpg",
+      "playback_position": 0,
+      "pubdate": 1722826800,
+      "stat": {
+        "view": 155638,
+        "vt": 0,
+        "danmaku": 449
+      },
+      "state": 0,
+      "title": "泰国最便宜自助餐 冰淇淋饮料无限续 人均只要20块？",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 1243548,
+        "title": "泰国",
+        "name": "合集·泰国"
+      },
+      "fetch_source": "season_detail"
+    },
+    {
+      "aid": 1656446906,
+      "bvid": "BV1XE421w7aa",
+      "ctime": 1722415515,
+      "duration": 1248,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i2.hdslb.com/bfs/archive/2e1808527bee8eb3c5731249f60f54dc82be8a8b.jpg",
+      "playback_position": 0,
+      "pubdate": 1722654000,
+      "stat": {
+        "view": 66813,
+        "vt": 0,
+        "danmaku": 320
+      },
+      "state": 0,
+      "title": "便宜到超乎想象！日本二手商店捡漏 看看都能捡到啥？",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 1243548,
+        "title": "泰国",
+        "name": "合集·泰国"
+      },
+      "fetch_source": "season_detail"
+    },
+    {
+      "aid": 1756345730,
+      "bvid": "BV1W4421S7Kc",
+      "ctime": 1722413734,
+      "duration": 947,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i0.hdslb.com/bfs/archive/fd58653cf472c82591b288d20828ecf7212981ec.jpg",
+      "playback_position": 0,
+      "pubdate": 1722481200,
+      "stat": {
+        "view": 85287,
+        "vt": 0,
+        "danmaku": 250
+      },
+      "state": 0,
+      "title": "三和挂壁小伙勇闯泰国 体验20块高级酒店自助餐 吃哭了！",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 1243548,
+        "title": "泰国",
+        "name": "合集·泰国"
+      },
+      "fetch_source": "season_detail"
+    },
+    {
+      "aid": 1906107898,
+      "bvid": "BV1kS411c7qV",
+      "ctime": 1720024521,
+      "duration": 1735,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i1.hdslb.com/bfs/archive/b8d7adbf973aa992b4f2bc7e1033443ede105acd.jpg",
+      "playback_position": 0,
+      "pubdate": 1720666800,
+      "stat": {
+        "view": 143889,
+        "vt": 0,
+        "danmaku": 1477
+      },
+      "state": 0,
+      "title": "超市试吃 垃圾桶捡漏 10块钱带你深圳生存18小时",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 3015871,
+        "title": "中国",
+        "name": "合集·中国"
+      },
+      "fetch_source": "season_detail"
+    },
+    {
+      "aid": 1706079424,
+      "bvid": "BV1oT421r7pJ",
+      "ctime": 1720010502,
+      "duration": 972,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i0.hdslb.com/bfs/archive/e244b70433da56b52218a6e3b09af2fb46157553.jpg",
+      "playback_position": 0,
+      "pubdate": 1720407600,
+      "stat": {
+        "view": 105965,
+        "vt": 0,
+        "danmaku": 508
+      },
+      "state": 0,
+      "title": "北京小伙不远万里来到深圳龙华 挑战三和大神挂壁日结 他能成功吗？",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 3015871,
+        "title": "中国",
+        "name": "合集·中国"
+      },
+      "fetch_source": "season_detail"
+    },
+    {
+      "aid": 1906200129,
+      "bvid": "BV1uS411w7RP",
+      "ctime": 1719993777,
+      "duration": 1416,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i0.hdslb.com/bfs/archive/3cdfa98181a3da7296e706ac18d1e5ed0fbc5a71.jpg",
+      "playback_position": 0,
+      "pubdate": 1720234800,
+      "stat": {
+        "view": 277640,
+        "vt": 0,
+        "danmaku": 2503
+      },
+      "state": 0,
+      "title": "臭虫满床爬 退房直奔ICU 我入住了深圳评分最差的宾馆",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 3015871,
+        "title": "中国",
+        "name": "合集·中国"
+      },
+      "fetch_source": "season_detail"
+    },
+    {
+      "aid": 1356222897,
+      "bvid": "BV1fz421q7jz",
+      "ctime": 1719991218,
+      "duration": 516,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i2.hdslb.com/bfs/archive/8f10974ad92020976b38e3eeaf7106be8c49a319.jpg",
+      "playback_position": 0,
+      "pubdate": 1720062000,
+      "stat": {
+        "view": 71503,
+        "vt": 0,
+        "danmaku": 265
+      },
+      "state": 0,
+      "title": "北京小伙勇闯东莞 30一晚挂壁房 6块钱挂壁面 小日子美滋滋",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 3015871,
+        "title": "中国",
+        "name": "合集·中国"
+      },
+      "fetch_source": "season_detail"
+    },
+    {
+      "aid": 1255899811,
+      "bvid": "BV1XJ4m1u7BE",
+      "ctime": 1719841504,
+      "duration": 904,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i2.hdslb.com/bfs/archive/159df77b14a648ed0822f38adace08bf6eb74b59.jpg",
+      "playback_position": 0,
+      "pubdate": 1719889200,
+      "stat": {
+        "view": 408495,
+        "vt": 0,
+        "danmaku": 1439
+      },
+      "state": 0,
+      "title": "探索广州最大城中村 月租仅450 地处市中心CBD 潮湿阴暗 没有阳光",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 3015871,
+        "title": "中国",
+        "name": "合集·中国"
+      },
+      "fetch_source": "season_detail"
+    },
+    {
+      "aid": 1905792954,
+      "bvid": "BV1oS411w7q2",
+      "ctime": 1719682140,
+      "duration": 361,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i1.hdslb.com/bfs/archive/ed9bcbfb5133b6d0e7441b707c9ac643f61ecb42.jpg",
+      "playback_position": 0,
+      "pubdate": 1719802800,
+      "stat": {
+        "view": 75720,
+        "vt": 0,
+        "danmaku": 185
+      },
+      "state": 0,
+      "title": "广州有个地方黑人竟然比国人还多？揭秘广州黑人区小北",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 3015871,
+        "title": "中国",
+        "name": "合集·中国"
+      },
+      "fetch_source": "season_list"
+    },
+    {
+      "aid": 1155760384,
+      "bvid": "BV1qZ421g7pa",
+      "ctime": 1719677413,
+      "duration": 321,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i0.hdslb.com/bfs/archive/2f8a83c3891a2ec0b2e4166ce3a755c35a1a69cc.jpg",
+      "playback_position": 0,
+      "pubdate": 1719716400,
+      "stat": {
+        "view": 156696,
+        "vt": 0,
+        "danmaku": 322
+      },
+      "state": 0,
+      "title": "北京小伙初次尝试大神挂壁快餐 性价比太高了 吃哭了",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 3015871,
+        "title": "中国",
+        "name": "合集·中国"
+      },
+      "fetch_source": "season_list"
+    },
+    {
+      "aid": 1905800166,
+      "bvid": "BV1FS411A7HA",
+      "ctime": 1719506662,
+      "duration": 912,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i0.hdslb.com/bfs/archive/04edeb6096c1fa7e12eca13199022b8f84ed1547.jpg",
+      "playback_position": 0,
+      "pubdate": 1719543600,
+      "stat": {
+        "view": 227967,
+        "vt": 0,
+        "danmaku": 1321
+      },
+      "state": 0,
+      "title": "北京小伙不远万里来到广州挑战挂壁日结 结局泪目了",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 3015871,
+        "title": "中国",
+        "name": "合集·中国"
+      },
+      "fetch_source": "season_list"
+    },
+    {
+      "aid": 1805764008,
+      "bvid": "BV1vb421H762",
+      "ctime": 1719318065,
+      "duration": 2567,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i2.hdslb.com/bfs/archive/0d024a29fa0e366399b88111fd391c479a64b17e.jpg",
+      "playback_position": 0,
+      "pubdate": 1719370800,
+      "stat": {
+        "view": 39721,
+        "vt": 0,
+        "danmaku": 368
+      },
+      "state": 0,
+      "title": "时隔7年再次来到大理 我环球旅行的第一站",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 3015871,
+        "title": "中国",
+        "name": "合集·中国"
+      },
+      "fetch_source": "season_list"
+    },
+    {
+      "aid": 1655925743,
+      "bvid": "BV1vE421N79b",
+      "ctime": 1718791844,
+      "duration": 1408,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i0.hdslb.com/bfs/archive/9dd837d0569dd7e71435764cc90f666d54c39c2d.jpg",
+      "playback_position": 0,
+      "pubdate": 1719025200,
+      "stat": {
+        "view": 57109,
+        "vt": 0,
+        "danmaku": 339
+      },
+      "state": 0,
+      "title": "挑战只用抖音团购在成都生活一天 请叫我薅羊毛之王！",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 3015871,
+        "title": "中国",
+        "name": "合集·中国"
+      },
+      "fetch_source": "season_list"
+    },
+    {
+      "aid": 1505904340,
+      "bvid": "BV1DS421d7Ft",
+      "ctime": 1718789674,
+      "duration": 2508,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i2.hdslb.com/bfs/archive/e39bc45ad79e676de5c5e46202fe5c9422ce887b.jpg",
+      "playback_position": 0,
+      "pubdate": 1718852400,
+      "stat": {
+        "view": 76879,
+        "vt": 0,
+        "danmaku": 1134
+      },
+      "state": 0,
+      "title": "小伙挑战12kg重装夜爬峨眉山 太猛了 路人都惊呆了",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 3015871,
+        "title": "中国",
+        "name": "合集·中国"
+      },
+      "fetch_source": "season_list"
+    },
+    {
+      "aid": 1304568252,
+      "bvid": "BV1UM4m1C7oN",
+      "ctime": 1715738662,
+      "duration": 474,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i1.hdslb.com/bfs/archive/5d00663aabe40805a0095f1fc55848529553ecc5.jpg",
+      "playback_position": 0,
+      "pubdate": 1715914800,
+      "stat": {
+        "view": 376229,
+        "vt": 0,
+        "danmaku": 814
+      },
+      "state": 0,
+      "title": "缅甸的网吧是什么样的？我仿佛穿越到了30年前",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 2703006,
+        "title": "缅甸",
+        "name": "合集·缅甸"
+      },
+      "fetch_source": "season_list"
+    },
+    {
+      "aid": 1803147852,
+      "bvid": "BV1Ut42177Pt",
+      "ctime": 1713007129,
+      "duration": 1973,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i0.hdslb.com/bfs/archive/e19dfff45300c772e7b9a7e3633c6e8c86817156.jpg",
+      "playback_position": 0,
+      "pubdate": 1713063600,
+      "stat": {
+        "view": 120227,
+        "vt": 0,
+        "danmaku": 669
+      },
+      "state": 0,
+      "title": "入境“内战”中的缅甸 遍地持枪警察 物价建设刷新认知",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 2703006,
+        "title": "缅甸",
+        "name": "合集·缅甸"
+      },
+      "fetch_source": "season_list"
+    },
+    {
+      "aid": 1252592344,
+      "bvid": "BV1sJ4m157FA",
+      "ctime": 1711961426,
+      "duration": 1870,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i0.hdslb.com/bfs/archive/678ee4bbe41010b91ddaa7cc69893d64308f1b16.jpg",
+      "playback_position": 0,
+      "pubdate": 1712458800,
+      "stat": {
+        "view": 157951,
+        "vt": 0,
+        "danmaku": 600
+      },
+      "state": 0,
+      "title": "一路惊险独自前往内战中的泰缅边境 冒死实拍kk园区",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 1243548,
+        "title": "泰国",
+        "name": "合集·泰国"
+      },
+      "fetch_source": "season_list"
+    },
+    {
+      "aid": 1101006816,
+      "bvid": "BV19w4m1Z7zU",
+      "ctime": 1708864782,
+      "duration": 639,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i0.hdslb.com/bfs/archive/d265fb24a17a228e704f75d8d9f047d0911f1282.jpg",
+      "playback_position": 0,
+      "pubdate": 1709438400,
+      "stat": {
+        "view": 171581,
+        "vt": 0,
+        "danmaku": 174
+      },
+      "state": 0,
+      "title": "埃及旅行晚上出门安全吗？带你体验开罗夜生活",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 2188701,
+        "title": "埃及",
+        "name": "合集·埃及"
+      },
+      "fetch_source": "season_list"
+    },
+    {
+      "aid": 1000645542,
+      "bvid": "BV1wx4y1y7bR",
+      "ctime": 1707774140,
+      "duration": 900,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i1.hdslb.com/bfs/archive/2093f99eee2cf07ad3244adbe8e2cbbe80b9cb62.jpg",
+      "playback_position": 0,
+      "pubdate": 1708401600,
+      "stat": {
+        "view": 175253,
+        "vt": 0,
+        "danmaku": 340
+      },
+      "state": 0,
+      "title": "和外国女友探索埃及金字塔 被骗子坑的裤衩都没了",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 2188701,
+        "title": "埃及",
+        "name": "合集·埃及"
+      },
+      "fetch_source": "season_list"
+    },
+    {
+      "aid": 1300732873,
+      "bvid": "BV14u4m1N7Hj",
+      "ctime": 1707773362,
+      "duration": 864,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i2.hdslb.com/bfs/archive/52daf48cc7ebef67843a0f0baa18e49d4e209dcd.jpg",
+      "playback_position": 0,
+      "pubdate": 1708228800,
+      "stat": {
+        "view": 94013,
+        "vt": 0,
+        "danmaku": 405
+      },
+      "state": 0,
+      "title": "颠覆我对首都的认知！？揭秘埃及首都开罗",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 2188701,
+        "title": "埃及",
+        "name": "合集·埃及"
+      },
+      "fetch_source": "season_list"
+    },
+    {
+      "aid": 1800332910,
+      "bvid": "BV13t421p7QH",
+      "ctime": 1707225662,
+      "duration": 814,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i0.hdslb.com/bfs/archive/9372a36a85cb0da7a193199da6d41582c2100fb6.jpg",
+      "playback_position": 0,
+      "pubdate": 1708056000,
+      "stat": {
+        "view": 204645,
+        "vt": 0,
+        "danmaku": 393
+      },
+      "state": 0,
+      "title": "到达埃及第一天 竟刷新了我对非洲国家的认知",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 2188701,
+        "title": "埃及",
+        "name": "合集·埃及"
+      },
+      "fetch_source": "season_list"
+    },
+    {
+      "aid": 1650179017,
+      "bvid": "BV1x7421T7UY",
+      "ctime": 1706538900,
+      "duration": 647,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i0.hdslb.com/bfs/archive/645eb2ee119ef6735e3b43c559ad95e6bedf9026.jpg",
+      "playback_position": 0,
+      "pubdate": 1707278400,
+      "stat": {
+        "view": 384315,
+        "vt": 0,
+        "danmaku": 756
+      },
+      "state": 0,
+      "title": "伊朗人去平时都玩什么游戏？揭秘伊朗网吧",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 1899099,
+        "title": "伊朗",
+        "name": "合集·伊朗"
+      },
+      "fetch_source": "season_list"
+    },
+    {
+      "aid": 411583763,
+      "bvid": "BV11V411D7Vm",
+      "ctime": 1705772928,
+      "duration": 723,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i0.hdslb.com/bfs/archive/8c5709b881a69612cdce35eb6aef9f980cf229ca.jpg",
+      "playback_position": 0,
+      "pubdate": 1706241600,
+      "stat": {
+        "view": 40564,
+        "vt": 0,
+        "danmaku": 252
+      },
+      "state": 0,
+      "title": "中国小伙旅行阿富汗 被一群小孩围住扔石头吐口水 每天都这样已经习惯了",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 1978937,
+        "title": "阿富汗",
+        "name": "合集·阿富汗"
+      },
+      "fetch_source": "season_list"
+    },
+    {
+      "aid": 496425274,
+      "bvid": "BV1WK411e7PR",
+      "ctime": 1705564865,
+      "duration": 1464,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i2.hdslb.com/bfs/archive/87745243db1540b6983b610600147cbb6eec0fba.jpg",
+      "playback_position": 0,
+      "pubdate": 1705978800,
+      "stat": {
+        "view": 61819,
+        "vt": 0,
+        "danmaku": 640
+      },
+      "state": 0,
+      "title": "100块人民币在阿富汗都可以买些什么？",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 1978937,
+        "title": "阿富汗",
+        "name": "合集·阿富汗"
+      },
+      "fetch_source": "season_list"
+    },
+    {
+      "aid": 877858735,
+      "bvid": "BV1oN4y1z71Y",
+      "ctime": 1703674629,
+      "duration": 518,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i0.hdslb.com/bfs/archive/01c86a14314e8534e24be0858dbfc45af706382c.jpg",
+      "playback_position": 0,
+      "pubdate": 1704945600,
+      "stat": {
+        "view": 72602,
+        "vt": 0,
+        "danmaku": 248
+      },
+      "state": 0,
+      "title": "中国小伙体验阿富汗最便宜挂壁饭 竟然只卖一块钱？！",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 1978937,
+        "title": "阿富汗",
+        "name": "合集·阿富汗"
+      },
+      "fetch_source": "season_list"
+    },
+    {
+      "aid": 966059168,
+      "bvid": "BV1NW4y1A7B8",
+      "ctime": 1704789788,
+      "duration": 708,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i1.hdslb.com/bfs/archive/c54179e6a1c848a0c7b08d86b3675d336ffc1628.jpg",
+      "playback_position": 0,
+      "pubdate": 1704859200,
+      "stat": {
+        "view": 60866,
+        "vt": 0,
+        "danmaku": 253
+      },
+      "state": 0,
+      "title": "在土耳其最大连锁超市 100块人民币都可以买些什么？",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 1868136,
+        "title": "土耳其",
+        "name": "合集·土耳其"
+      },
+      "fetch_source": "season_list"
+    },
+    {
+      "aid": 537758276,
+      "bvid": "BV17i4y1h71A",
+      "ctime": 1703580396,
+      "duration": 499,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i0.hdslb.com/bfs/archive/515c8016ccf92b02f8342ed688a478ca4e38c206.jpg",
+      "playback_position": 0,
+      "pubdate": 1704772800,
+      "stat": {
+        "view": 20503,
+        "vt": 0,
+        "danmaku": 99
+      },
+      "state": 0,
+      "title": "半夜打扮成阿富汗人上街闲逛 会发生什么？",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 1978937,
+        "title": "阿富汗",
+        "name": "合集·阿富汗"
+      },
+      "fetch_source": "season_list"
+    },
+    {
+      "aid": 880083966,
+      "bvid": "BV1GN4y147n2",
+      "ctime": 1703164027,
+      "duration": 1364,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i2.hdslb.com/bfs/archive/d6535d98168159472d3295a7b5bbd9fbb26c0c89.jpg",
+      "playback_position": 0,
+      "pubdate": 1704427200,
+      "stat": {
+        "view": 89225,
+        "vt": 0,
+        "danmaku": 536
+      },
+      "state": 0,
+      "title": "入境阿富汗第一天 被持枪塔利班多次盘查 满街乞讨刷新认知",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 1978937,
+        "title": "阿富汗",
+        "name": "合集·阿富汗"
+      },
+      "fetch_source": "season_list"
+    },
+    {
+      "aid": 366550682,
+      "bvid": "BV1V94y1E74x",
+      "ctime": 1701236967,
+      "duration": 945,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i2.hdslb.com/bfs/archive/fe928f4d7b8f0d9fa84caea88ad35d709207444b.jpg",
+      "playback_position": 0,
+      "pubdate": 1702526400,
+      "stat": {
+        "view": 150049,
+        "vt": 0,
+        "danmaku": 1075
+      },
+      "state": 0,
+      "title": "伊朗传统食物是什么样的?揭秘伊朗德黑兰美食街",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 1899099,
+        "title": "伊朗",
+        "name": "合集·伊朗"
+      },
+      "fetch_source": "season_list"
+    },
+    {
+      "aid": 493885768,
+      "bvid": "BV1yN411j7jW",
+      "ctime": 1701079948,
+      "duration": 1405,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i1.hdslb.com/bfs/archive/4073a6fc945b99c2b0eadf5f7244b21eb60f7524.jpg",
+      "playback_position": 0,
+      "pubdate": 1702353600,
+      "stat": {
+        "view": 691948,
+        "vt": 0,
+        "danmaku": 4413
+      },
+      "state": 0,
+      "title": "被美国制裁43年的伊朗 100人民币都可以买啥？",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 1899099,
+        "title": "伊朗",
+        "name": "合集·伊朗"
+      },
+      "fetch_source": "season_list"
+    },
+    {
+      "aid": 278812486,
+      "bvid": "BV1vw411P7P2",
+      "ctime": 1700888204,
+      "duration": 1342,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i2.hdslb.com/bfs/archive/533616b47a0ee7baa584d613b3ced0d5bfd79dd4.jpg",
+      "playback_position": 0,
+      "pubdate": 1702180800,
+      "stat": {
+        "view": 214484,
+        "vt": 0,
+        "danmaku": 1295
+      },
+      "state": 0,
+      "title": "帅小伙抵达伊朗第一天 尝试黑市换钱 瞬间成为亿万富翁！",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 1899099,
+        "title": "伊朗",
+        "name": "合集·伊朗"
+      },
+      "fetch_source": "season_list"
+    },
+    {
+      "aid": 278674105,
+      "bvid": "BV1ww411P7cY",
+      "ctime": 1700655344,
+      "duration": 1117,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i2.hdslb.com/bfs/archive/45a526d6f32864412fae64e3c37538a76111d8a4.jpg",
+      "playback_position": 0,
+      "pubdate": 1701403200,
+      "stat": {
+        "view": 105422,
+        "vt": 0,
+        "danmaku": 772
+      },
+      "state": 0,
+      "title": "来亚美尼亚的第一天 被三个大学妹子搭讪 交通物价颠覆认知",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 1868162,
+        "title": "高加索三国",
+        "name": "合集·高加索三国"
+      },
+      "fetch_source": "season_list"
+    },
+    {
+      "aid": 706151342,
+      "bvid": "BV11Q4y1b7cy",
+      "ctime": 1700624184,
+      "duration": 1702,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i2.hdslb.com/bfs/archive/cff2d2058dda4a458aecb67f9d255fb003f97ebf.jpg",
+      "playback_position": 0,
+      "pubdate": 1701144000,
+      "stat": {
+        "view": 47700,
+        "vt": 0,
+        "danmaku": 490
+      },
+      "state": 0,
+      "title": "俄乌战争后大幅涨价的格鲁吉亚 100块人民币都可以买什么？",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 1868162,
+        "title": "高加索三国",
+        "name": "合集·高加索三国"
+      },
+      "fetch_source": "season_list"
+    },
+    {
+      "aid": 278356159,
+      "bvid": "BV1qw411T7rG",
+      "ctime": 1699698897,
+      "duration": 761,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i0.hdslb.com/bfs/archive/150a6ee20a5e414218dbdc3460017544fec5b980.jpg",
+      "playback_position": 0,
+      "pubdate": 1700971200,
+      "stat": {
+        "view": 113831,
+        "vt": 0,
+        "danmaku": 474
+      },
+      "state": 0,
+      "title": "打卡全球最炫酷麦当劳 竟然建的像艘船？",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 1868162,
+        "title": "高加索三国",
+        "name": "合集·高加索三国"
+      },
+      "fetch_source": "season_list"
+    },
+    {
+      "aid": 663234689,
+      "bvid": "BV1Ga4y1S7h5",
+      "ctime": 1699545226,
+      "duration": 1045,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i0.hdslb.com/bfs/archive/c18f26598cc26da97e827ab02625f2d813c15e3a.jpg",
+      "playback_position": 0,
+      "pubdate": 1700798400,
+      "stat": {
+        "view": 47459,
+        "vt": 0,
+        "danmaku": 232
+      },
+      "state": 0,
+      "title": "入境格鲁吉亚第一天 当街被人抱大腿 差点吓出心脏病",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 1868162,
+        "title": "高加索三国",
+        "name": "合集·高加索三国"
+      },
+      "fetch_source": "season_list"
+    },
+    {
+      "aid": 449866688,
+      "bvid": "BV1Jj411v716",
+      "ctime": 1697573517,
+      "duration": 1043,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i1.hdslb.com/bfs/archive/1b4ca157dc4346523a1a7c23f27561fa6dbef1e1.jpg",
+      "playback_position": 0,
+      "pubdate": 1698638400,
+      "stat": {
+        "view": 190007,
+        "vt": 0,
+        "danmaku": 1048
+      },
+      "state": 0,
+      "title": "在货币疯狂贬值后的土耳其 100人民币都可以买啥？",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 1868136,
+        "title": "土耳其",
+        "name": "合集·土耳其"
+      },
+      "fetch_source": "season_list"
+    },
+    {
+      "aid": 449592507,
+      "bvid": "BV1cj411x7QF",
+      "ctime": 1697095528,
+      "duration": 926,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i2.hdslb.com/bfs/archive/5236ab1e50fb1173218bd14fa80316e01e32c796.jpg",
+      "playback_position": 0,
+      "pubdate": 1698379200,
+      "stat": {
+        "view": 112447,
+        "vt": 0,
+        "danmaku": 452
+      },
+      "state": 0,
+      "title": "到达土耳其第一天 满街黑丝美女 看的小伙眼花缭乱",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 1868136,
+        "title": "土耳其",
+        "name": "合集·土耳其"
+      },
+      "fetch_source": "season_list"
+    },
+    {
+      "aid": 874459888,
+      "bvid": "BV18N4y1Z7jT",
+      "ctime": 1696670833,
+      "duration": 1529,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i2.hdslb.com/bfs/archive/8a7b56fff2ac8da9410df387cb3dd29006cd9a23.jpg",
+      "playback_position": 0,
+      "pubdate": 1697860800,
+      "stat": {
+        "view": 16842,
+        "vt": 0,
+        "danmaku": 295
+      },
+      "state": 0,
+      "title": "尝试沙漠打猎 失败了 但最后还是吃上了烤鸡 真香！",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 1868189,
+        "title": "约旦",
+        "name": "合集·约旦"
+      },
+      "fetch_source": "season_list"
+    },
+    {
+      "aid": 406902531,
+      "bvid": "BV1MG411m7yg",
+      "ctime": 1696670750,
+      "duration": 1246,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i1.hdslb.com/bfs/archive/1e4f1db47aa8a9a043c3b77789d994652ad4536c.jpg",
+      "playback_position": 0,
+      "pubdate": 1697688000,
+      "stat": {
+        "view": 15316,
+        "vt": 0,
+        "danmaku": 346
+      },
+      "state": 0,
+      "title": "世界上最像火星的地方 却处处都是坑 揭秘约旦月亮谷",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 1868189,
+        "title": "约旦",
+        "name": "合集·约旦"
+      },
+      "fetch_source": "season_list"
+    },
+    {
+      "aid": 276729966,
+      "bvid": "BV1vF4112798",
+      "ctime": 1696256338,
+      "duration": 1408,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i0.hdslb.com/bfs/archive/8ff574b1249ab8c5b4d8771048618d76a6ab6b79.jpg",
+      "playback_position": 0,
+      "pubdate": 1697515200,
+      "stat": {
+        "view": 21311,
+        "vt": 0,
+        "danmaku": 450
+      },
+      "state": 0,
+      "title": "10小时24km 暴走全球最贵景点佩特拉 500一天值吗？（下）",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 1868189,
+        "title": "约旦",
+        "name": "合集·约旦"
+      },
+      "fetch_source": "season_list"
+    },
+    {
+      "aid": 961655404,
+      "bvid": "BV1WH4y1Z7uc",
+      "ctime": 1696256179,
+      "duration": 1775,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i1.hdslb.com/bfs/archive/f41273e5f0eba44630f98959f0934b01780f81bc.jpg",
+      "playback_position": 0,
+      "pubdate": 1697515200,
+      "stat": {
+        "view": 27988,
+        "vt": 0,
+        "danmaku": 477
+      },
+      "state": 0,
+      "title": "揭秘约旦千年古城佩特拉 世界最贵景点 500一天值吗？（上）",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 1868189,
+        "title": "约旦",
+        "name": "合集·约旦"
+      },
+      "fetch_source": "season_list"
+    },
+    {
+      "aid": 319234337,
+      "bvid": "BV1Jw41127iZ",
+      "ctime": 1696188779,
+      "duration": 904,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i1.hdslb.com/bfs/archive/bac1ad9d1ee973abd03fab8f56ef348d62246cf5.jpg",
+      "playback_position": 0,
+      "pubdate": 1697428800,
+      "stat": {
+        "view": 81096,
+        "vt": 0,
+        "danmaku": 585
+      },
+      "state": 0,
+      "title": "约旦旅游第二天气的我想回家 不止贵 还处处都是坑",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 1868189,
+        "title": "约旦",
+        "name": "合集·约旦"
+      },
+      "fetch_source": "season_list"
+    },
+    {
+      "aid": 661502333,
+      "bvid": "BV1uh4y1h7LG",
+      "ctime": 1695976861,
+      "duration": 1528,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i2.hdslb.com/bfs/archive/d0d747350d05ad1e14c13ddfed0f16a5512a4a3f.jpg",
+      "playback_position": 0,
+      "pubdate": 1697256000,
+      "stat": {
+        "view": 186134,
+        "vt": 0,
+        "danmaku": 834
+      },
+      "state": 0,
+      "title": "到达约旦第一天 被当地女孩疯狂偷拍 长得帅也是一种错吗？",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 1868189,
+        "title": "约旦",
+        "name": "合集·约旦"
+      },
+      "fetch_source": "season_list"
+    },
+    {
+      "aid": 916453471,
+      "bvid": "BV1au4y167iQ",
+      "ctime": 1695711664,
+      "duration": 921,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i1.hdslb.com/bfs/archive/a47dc78780a95fd3be568f0ebaee80f31fa0e813.jpg",
+      "playback_position": 0,
+      "pubdate": 1696996800,
+      "stat": {
+        "view": 20596,
+        "vt": 0,
+        "danmaku": 141
+      },
+      "state": 0,
+      "title": "中国小伙环球旅行到阿曼 被当地人免费带玩 究竟怎么回事？",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 1706896,
+        "title": "卡塔尔 阿曼",
+        "name": "合集·卡塔尔 阿曼"
+      },
+      "fetch_source": "season_list"
+    },
+    {
+      "aid": 233897722,
+      "bvid": "BV1z8411y7ti",
+      "ctime": 1695712041,
+      "duration": 1258,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i2.hdslb.com/bfs/archive/114c4a0221c093bd5f1d91e0a52c5911e962a20a.jpg",
+      "playback_position": 0,
+      "pubdate": 1696824000,
+      "stat": {
+        "view": 52385,
+        "vt": 0,
+        "danmaku": 396
+      },
+      "state": 0,
+      "title": "中国小伙环球旅行中东土豪国阿曼 竟然差点饿死 究竟怎么回事？",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 1706896,
+        "title": "卡塔尔 阿曼",
+        "name": "合集·卡塔尔 阿曼"
+      },
+      "fetch_source": "season_list"
+    },
+    {
+      "aid": 873799665,
+      "bvid": "BV14K4y1F7X9",
+      "ctime": 1695408531,
+      "duration": 714,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i2.hdslb.com/bfs/archive/4ef850c5661b64d6bdee0d0e85f57c8522e47064.jpg",
+      "playback_position": 0,
+      "pubdate": 1696651200,
+      "stat": {
+        "view": 56857,
+        "vt": 0,
+        "danmaku": 372
+      },
+      "state": 0,
+      "title": "在人均月收入7万的迪拜 100块可以买些什么？",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 1868183,
+        "title": "迪拜",
+        "name": "合集·迪拜"
+      },
+      "fetch_source": "season_list"
+    },
+    {
+      "aid": 276116776,
+      "bvid": "BV1UF411U71T",
+      "ctime": 1695034003,
+      "duration": 131,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i0.hdslb.com/bfs/archive/4bfa88d6374b70142f3e11902706ee39b1b19727.jpg",
+      "playback_position": 0,
+      "pubdate": 1696132800,
+      "stat": {
+        "view": 92608,
+        "vt": 0,
+        "danmaku": 186
+      },
+      "state": 0,
+      "title": "迪拜真的遍地豪车吗？揭秘迪拜豪车市场",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 1868183,
+        "title": "迪拜",
+        "name": "合集·迪拜"
+      },
+      "fetch_source": "season_list"
+    },
+    {
+      "aid": 961060412,
+      "bvid": "BV1dH4y1U72H",
+      "ctime": 1694777270,
+      "duration": 1134,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i2.hdslb.com/bfs/archive/76918fd2237de2da92103f60fd1a57a22bd73c09.jpg",
+      "playback_position": 0,
+      "pubdate": 1696046400,
+      "stat": {
+        "view": 752505,
+        "vt": 0,
+        "danmaku": 2801
+      },
+      "state": 0,
+      "title": "迪拜也有贫民窟？揭秘迪拜底层劳工市场",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 1868183,
+        "title": "迪拜",
+        "name": "合集·迪拜"
+      },
+      "fetch_source": "season_list"
+    },
+    {
+      "aid": 363476272,
+      "bvid": "BV1f94y1W7zJ",
+      "ctime": 1694708075,
+      "duration": 725,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i0.hdslb.com/bfs/archive/e12d457f235c77262b007cc4c3f3b51858f0b7d2.jpg",
+      "playback_position": 0,
+      "pubdate": 1695441600,
+      "stat": {
+        "view": 275885,
+        "vt": 0,
+        "danmaku": 585
+      },
+      "state": 0,
+      "title": "隐藏在办公楼里的诈骗集团 中国小伙冒死实拍迪拜DIP园区",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 1868183,
+        "title": "迪拜",
+        "name": "合集·迪拜"
+      },
+      "fetch_source": "season_list"
+    },
+    {
+      "aid": 960875146,
+      "bvid": "BV1hH4y1D7nf",
+      "ctime": 1694674196,
+      "duration": 1113,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i2.hdslb.com/bfs/archive/bee2ad20054ad6036aa2af5cee209d6441b05272.jpg",
+      "playback_position": 0,
+      "pubdate": 1695096000,
+      "stat": {
+        "view": 82763,
+        "vt": 0,
+        "danmaku": 485
+      },
+      "state": 0,
+      "title": "到达迪拜第一天 消费太高 吓得我想连夜跑路",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 1868183,
+        "title": "迪拜",
+        "name": "合集·迪拜"
+      },
+      "fetch_source": "season_list"
+    },
+    {
+      "aid": 232871161,
+      "bvid": "BV1s8411z7hd",
+      "ctime": 1693115069,
+      "duration": 403,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i1.hdslb.com/bfs/archive/a12467d7597e54c2854f8766930454f1a55719b5.jpg",
+      "playback_position": 0,
+      "pubdate": 1693278000,
+      "stat": {
+        "view": 84283,
+        "vt": 0,
+        "danmaku": 160
+      },
+      "state": 0,
+      "title": "近距离拍摄印度教烧尸庙 烧尸体味道闻得我差点吐了",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 1540046,
+        "title": "尼泊尔",
+        "name": "合集·尼泊尔"
+      },
+      "fetch_source": "season_list"
+    },
+    {
+      "aid": 360571112,
+      "bvid": "BV1LX4y1H7Ey",
+      "ctime": 1688497605,
+      "duration": 1139,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i0.hdslb.com/bfs/archive/a13cc89bc6413b4730b9c6c2d127625bd6f88ef5.jpg",
+      "playback_position": 0,
+      "pubdate": 1688698800,
+      "stat": {
+        "view": 29062,
+        "vt": 0,
+        "danmaku": 296
+      },
+      "state": 0,
+      "title": "孟加拉火车铁轨旁艰难求生的人们 衣不蔽体 食不果腹",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 1460535,
+        "title": "孟加拉国",
+        "name": "合集·孟加拉国"
+      },
+      "fetch_source": "season_list"
+    },
+    {
+      "aid": 357898109,
+      "bvid": "BV1vX4y1v744",
+      "ctime": 1688404615,
+      "duration": 1218,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i2.hdslb.com/bfs/archive/56e1513a783282908b6c9ab31d92ebb2cbafc0ee.jpg",
+      "playback_position": 0,
+      "pubdate": 1688526000,
+      "stat": {
+        "view": 48171,
+        "vt": 0,
+        "danmaku": 546
+      },
+      "state": 0,
+      "title": "实拍世界上最大的难民营 出入需持枪检查 与垃圾同住",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 1460535,
+        "title": "孟加拉国",
+        "name": "合集·孟加拉国"
+      },
+      "fetch_source": "season_list"
+    },
+    {
+      "aid": 870125863,
+      "bvid": "BV1VV4y1y7Nh",
+      "ctime": 1687714051,
+      "duration": 809,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i1.hdslb.com/bfs/archive/d9de3a271020a0f92ee25d63f2eacf458587ca26.jpg",
+      "playback_position": 0,
+      "pubdate": 1688007600,
+      "stat": {
+        "view": 29668,
+        "vt": 0,
+        "danmaku": 303
+      },
+      "state": 0,
+      "title": "挑战孟加拉街头小汉堡 地道孟加拉餐厅 你更喜欢哪一个？",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 1460535,
+        "title": "孟加拉国",
+        "name": "合集·孟加拉国"
+      },
+      "fetch_source": "season_list"
+    },
+    {
+      "aid": 230152781,
+      "bvid": "BV12h411K7kr",
+      "ctime": 1687629191,
+      "duration": 512,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i2.hdslb.com/bfs/archive/9b9d4a86ca7e125418590bcdcd6d35ccf916c9e1.jpg",
+      "playback_position": 0,
+      "pubdate": 1687748400,
+      "stat": {
+        "view": 230959,
+        "vt": 0,
+        "danmaku": 849
+      },
+      "state": 0,
+      "title": "中国小伙尝试孟加拉高仿KFC 吃完直接ICU",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 1460535,
+        "title": "孟加拉国",
+        "name": "合集·孟加拉国"
+      },
+      "fetch_source": "season_list"
+    },
+    {
+      "aid": 315053482,
+      "bvid": "BV1kP411q7j2",
+      "ctime": 1687264446,
+      "duration": 661,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i1.hdslb.com/bfs/archive/535a9ecf046fe6df7613af58c9b1ecf6ee582554.jpg",
+      "playback_position": 0,
+      "pubdate": 1687402800,
+      "stat": {
+        "view": 83673,
+        "vt": 0,
+        "danmaku": 704
+      },
+      "state": 0,
+      "title": "带你看看孟加拉当地农贸市场是什么样的",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 1460535,
+        "title": "孟加拉国",
+        "name": "合集·孟加拉国"
+      },
+      "fetch_source": "season_list"
+    },
+    {
+      "aid": 272377627,
+      "bvid": "BV1jc411M7uz",
+      "ctime": 1687150098,
+      "duration": 1310,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i2.hdslb.com/bfs/archive/45f5095a7c2303d679c1ad93ffe516f372778f2d.jpg",
+      "playback_position": 0,
+      "pubdate": 1687230000,
+      "stat": {
+        "view": 971546,
+        "vt": 0,
+        "danmaku": 8332
+      },
+      "state": 0,
+      "title": "在孟加拉国的第一天 被众多学生妹妹搭讪 交通建设颠覆认知",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 1460535,
+        "title": "孟加拉国",
+        "name": "合集·孟加拉国"
+      },
+      "fetch_source": "season_list"
+    },
+    {
+      "aid": 996980920,
+      "bvid": "BV1Qs4y1e7YJ",
+      "ctime": 1685955308,
+      "duration": 675,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i1.hdslb.com/bfs/archive/98cae32ec9ab132131079d1c4424b617301fa540.jpg",
+      "playback_position": 0,
+      "pubdate": 1686106800,
+      "stat": {
+        "view": 88272,
+        "vt": 0,
+        "danmaku": 491
+      },
+      "state": 0,
+      "title": "带你看看柬埔寨西港物价到底有多离谱 两个苹果63块 一串葡萄60！",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 1413338,
+        "title": "柬埔寨",
+        "name": "合集·柬埔寨"
+      },
+      "fetch_source": "season_list"
+    },
+    {
+      "aid": 229419841,
+      "bvid": "BV1U8411o7XM",
+      "ctime": 1685783320,
+      "duration": 1170,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i0.hdslb.com/bfs/archive/05ac7385050a9f30f9617912778dbce5c14f85be.jpg",
+      "playback_position": 0,
+      "pubdate": 1686020400,
+      "stat": {
+        "view": 1050713,
+        "vt": 0,
+        "danmaku": 5049
+      },
+      "state": 0,
+      "title": "独自前往柬埔寨西港 冒死实拍当地电诈园区",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 1413338,
+        "title": "柬埔寨",
+        "name": "合集·柬埔寨"
+      },
+      "fetch_source": "season_list"
+    },
+    {
+      "aid": 911754581,
+      "bvid": "BV1uM4y1e7q4",
+      "ctime": 1685721965,
+      "duration": 746,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i1.hdslb.com/bfs/archive/bccbc74afac65d537e3cfefc72b56a2a06fb951a.jpg",
+      "playback_position": 0,
+      "pubdate": 1685847600,
+      "stat": {
+        "view": 48171,
+        "vt": 0,
+        "danmaku": 493
+      },
+      "state": 0,
+      "title": "一路向南前往柬埔寨最危险城市 西哈努克西港 遍地赌场按摩颠覆认知",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 1413338,
+        "title": "柬埔寨",
+        "name": "合集·柬埔寨"
+      },
+      "fetch_source": "season_list"
+    },
+    {
+      "aid": 911826494,
+      "bvid": "BV18M4y1e7Ui",
+      "ctime": 1685696706,
+      "duration": 757,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i2.hdslb.com/bfs/archive/bbcd94d22f12da3f6bd913224b50745f88b918f7.jpg",
+      "playback_position": 0,
+      "pubdate": 1685761200,
+      "stat": {
+        "view": 64413,
+        "vt": 0,
+        "danmaku": 483
+      },
+      "state": 0,
+      "title": "柬埔寨半夜闲逛 一不小心走到红灯区 我该怎么办？",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 1413338,
+        "title": "柬埔寨",
+        "name": "合集·柬埔寨"
+      },
+      "fetch_source": "season_list"
+    },
+    {
+      "aid": 443490680,
+      "bvid": "BV17L411h7wy",
+      "ctime": 1683742993,
+      "duration": 792,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i0.hdslb.com/bfs/archive/a5a3faa050b4b865f4c2144d76bcb00a3af41cad.jpg",
+      "playback_position": 0,
+      "pubdate": 1683774000,
+      "stat": {
+        "view": 79071,
+        "vt": 0,
+        "danmaku": 516
+      },
+      "state": 0,
+      "title": "人民币200可以在老挝买些什么？根本花不完",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 1354334,
+        "title": "老挝",
+        "name": "合集·老挝"
+      },
+      "fetch_source": "season_list"
+    },
+    {
+      "aid": 825736943,
+      "bvid": "BV1Yg4y1j7pZ",
+      "ctime": 1683124117,
+      "duration": 1195,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i2.hdslb.com/bfs/archive/36b9f6590e837e1697ccf3bac7169430cbaadf50.jpg",
+      "playback_position": 0,
+      "pubdate": 1683340200,
+      "stat": {
+        "view": 62984,
+        "vt": 0,
+        "danmaku": 720
+      },
+      "state": 0,
+      "title": "在越南最大贫民窟的一天 彻底打破了我的固有认知",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 1315505,
+        "title": "越南",
+        "name": "合集·越南"
+      },
+      "fetch_source": "season_list"
+    },
+    {
+      "aid": 570625249,
+      "bvid": "BV1mz4y1Y7Sv",
+      "ctime": 1683093527,
+      "duration": 1292,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i0.hdslb.com/bfs/archive/60cf878fb092d24a98a313882c601361a11f881f.jpg",
+      "playback_position": 0,
+      "pubdate": 1683253800,
+      "stat": {
+        "view": 60154,
+        "vt": 0,
+        "danmaku": 505
+      },
+      "state": 0,
+      "title": "在越南小镇体验当地人庙会并被高中妹妹要电话",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 1315505,
+        "title": "越南",
+        "name": "合集·越南"
+      },
+      "fetch_source": "season_list"
+    },
+    {
+      "aid": 655336289,
+      "bvid": "BV1Pa4y1N7FE",
+      "ctime": 1682058770,
+      "duration": 600,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i0.hdslb.com/bfs/archive/377056747f828873f9cb61ac4047e8d2cc72eb98.jpg",
+      "playback_position": 0,
+      "pubdate": 1682132400,
+      "stat": {
+        "view": 151208,
+        "vt": 0,
+        "danmaku": 243
+      },
+      "state": 0,
+      "title": "在泰国坐200块的网红红丝绒火车是一种什么体验？",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 1243548,
+        "title": "泰国",
+        "name": "合集·泰国"
+      },
+      "fetch_source": "season_list"
+    },
+    {
+      "aid": 952064655,
+      "bvid": "BV14s4y1E7fE",
+      "ctime": 1680757479,
+      "duration": 545,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i0.hdslb.com/bfs/archive/4e8d6b9e104312fa73af2569689c8b7667ff67bc.jpg",
+      "playback_position": 0,
+      "pubdate": 1680922800,
+      "stat": {
+        "view": 29602,
+        "vt": 0,
+        "danmaku": 156
+      },
+      "state": 0,
+      "title": "北京帅小伙勇敢前往泰国第一天，腰子还在吗？",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 1243548,
+        "title": "泰国",
+        "name": "合集·泰国"
+      },
+      "fetch_source": "season_list"
+    },
+    {
+      "aid": 994395978,
+      "bvid": "BV1Js4y1U7eX",
+      "ctime": 1680423411,
+      "duration": 844,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i0.hdslb.com/bfs/archive/046feda02f07d90529760ac86730a7cfa2f654c6.jpg",
+      "playback_position": 0,
+      "pubdate": 1680423411,
+      "stat": {
+        "view": 1326468,
+        "vt": 0,
+        "danmaku": 3586
+      },
+      "state": 0,
+      "title": "一路惊险凌晨前往泰缅边境实拍妙瓦底kk园区",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 1243548,
+        "title": "泰国",
+        "name": "合集·泰国"
+      },
+      "fetch_source": "season_list"
+    },
+    {
+      "aid": 526845671,
+      "bvid": "BV1fM411M7mG",
+      "ctime": 1680195032,
+      "duration": 166,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i2.hdslb.com/bfs/archive/041571762c861a515b730f72c4abb5fc16a66c10.jpg",
+      "playback_position": 0,
+      "pubdate": 1680246000,
+      "stat": {
+        "view": 135784,
+        "vt": 0,
+        "danmaku": 121
+      },
+      "state": 0,
+      "title": "准备前往泰缅边境妙瓦底拍摄的前一天",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 1243548,
+        "title": "泰国",
+        "name": "合集·泰国"
+      },
+      "fetch_source": "season_list"
+    },
+    {
+      "aid": 226760481,
+      "bvid": "BV1Ph41137hK",
+      "ctime": 1680116732,
+      "duration": 850,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i1.hdslb.com/bfs/archive/9f2cb3365da805cab5eaf2a1d41f573d73bda5a4.jpg",
+      "playback_position": 0,
+      "pubdate": 1680141600,
+      "stat": {
+        "view": 127037,
+        "vt": 0,
+        "danmaku": 217
+      },
+      "state": 0,
+      "title": "去印度尼西亚旅游之前你需要知道的一些事情",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 1204706,
+        "title": "印度尼西亚",
+        "name": "合集·印度尼西亚"
+      },
+      "fetch_source": "season_list"
+    },
+    {
+      "aid": 441718299,
+      "bvid": "BV1PL411S7TC",
+      "ctime": 1680056821,
+      "duration": 389,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i2.hdslb.com/bfs/archive/e421f6335a778191729bacc6387aaa46743ad4b7.jpg",
+      "playback_position": 0,
+      "pubdate": 1680056821,
+      "stat": {
+        "view": 94144,
+        "vt": 0,
+        "danmaku": 607
+      },
+      "state": 0,
+      "title": "实拍最近特别火的噶腰子泰国男模餐厅",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 1243548,
+        "title": "泰国",
+        "name": "合集·泰国"
+      },
+      "fetch_source": "season_list"
+    },
+    {
+      "aid": 610658193,
+      "bvid": "BV1184y1P7gK",
+      "ctime": 1678208288,
+      "duration": 1034,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i1.hdslb.com/bfs/archive/e297de6739de2b0281ae023a95557e7552572806.jpg",
+      "playback_position": 0,
+      "pubdate": 1678244400,
+      "stat": {
+        "view": 57937,
+        "vt": 0,
+        "danmaku": 226
+      },
+      "state": 0,
+      "title": "在疫情后的马来西亚100人民币能买些什么？",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 1204703,
+        "title": "马来西亚",
+        "name": "合集·马来西亚"
+      },
+      "fetch_source": "season_list"
+    },
+    {
+      "aid": 395599636,
+      "bvid": "BV1qo4y1z7hX",
+      "ctime": 1677956400,
+      "duration": 411,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i0.hdslb.com/bfs/archive/1dd3784c30ec75e348585b0e104d0e489618ba6d.jpg",
+      "playback_position": 0,
+      "pubdate": 1677983880,
+      "stat": {
+        "view": 32221,
+        "vt": 0,
+        "danmaku": 187
+      },
+      "state": 0,
+      "title": "吉隆坡第一天 青旅上铺好像缅北李赛高 吓得我想直接回国",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 1204703,
+        "title": "马来西亚",
+        "name": "合集·马来西亚"
+      },
+      "fetch_source": "season_list"
+    },
+    {
+      "aid": 737658280,
+      "bvid": "BV1vD4y137eu",
+      "ctime": 1677585663,
+      "duration": 477,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i0.hdslb.com/bfs/archive/4265d27ec103e2faf847bd562cd6b72bb2c05e05.jpg",
+      "playback_position": 0,
+      "pubdate": 1677639600,
+      "stat": {
+        "view": 28097,
+        "vt": 0,
+        "danmaku": 131
+      },
+      "state": 0,
+      "title": "马来西亚夜市 3块钱吃到撑！粽子6毛一个",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 1204703,
+        "title": "马来西亚",
+        "name": "合集·马来西亚"
+      },
+      "fetch_source": "season_list"
+    },
+    {
+      "aid": 478951338,
+      "bvid": "BV1iT41197SH",
+      "ctime": 1675734897,
+      "duration": 555,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i1.hdslb.com/bfs/archive/4686d8cb3f151c9056267d73c273873169b90c09.jpg",
+      "playback_position": 0,
+      "pubdate": 1675734897,
+      "stat": {
+        "view": 43930,
+        "vt": 0,
+        "danmaku": 235
+      },
+      "state": 0,
+      "title": "200元在澳门都可以买些什么？",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 1204693,
+        "title": "澳门",
+        "name": "合集·澳门"
+      },
+      "fetch_source": "season_list"
+    },
+    {
+      "aid": 308756910,
+      "bvid": "BV1oA411r7ER",
+      "ctime": 1675559451,
+      "duration": 135,
+      "enable_vt": false,
+      "interactive_video": false,
+      "pic": "http://i0.hdslb.com/bfs/archive/070c432da6da045d3b81efeb15eca8812fea71ec.jpg",
+      "playback_position": 0,
+      "pubdate": 1675559450,
+      "stat": {
+        "view": 62008,
+        "vt": 0,
+        "danmaku": 120
+      },
+      "state": 0,
+      "title": "用攒了五年的存款去旅行是一种什么体验？",
+      "ugc_pay": 0,
+      "vt_display": "",
+      "is_lesson_video": 0,
+      "source_collection": {
+        "type": "season",
+        "season_id": 1204693,
+        "title": "澳门",
+        "name": "合集·澳门"
+      },
+      "fetch_source": "season_list"
+    }
+  ]
+}

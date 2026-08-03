@@ -1,0 +1,1760 @@
+{
+  "source": {
+    "name": "野原新之助天下第一",
+    "mid": "267083972",
+    "fetchedAt": "2026-08-03T15:41:28.806Z",
+    "seasonsFetched": 28,
+    "seasonVideos": 190,
+    "sourceMode": "seasons_only",
+    "partialSeasons": [
+      {
+        "season_id": 4107210,
+        "title": "中亚五国",
+        "total": 10,
+        "embedded": 6,
+        "error": "Bilibili API error -352: -352 for https://api.bilibili.com/x/polymer/web-space/seasons_archives_list?mid=267083972&season_id=4107210&sort_reverse=false&page_num=1&page_size=10"
+      },
+      {
+        "season_id": 3598046,
+        "title": "日本",
+        "total": 7,
+        "embedded": 6,
+        "error": "Bilibili API error -352: -352 for https://api.bilibili.com/x/polymer/web-space/seasons_archives_list?mid=267083972&season_id=3598046&sort_reverse=false&page_num=1&page_size=10"
+      },
+      {
+        "season_id": 1868189,
+        "title": "约旦",
+        "total": 8,
+        "embedded": 6,
+        "error": "Bilibili API error -352: -352 for https://api.bilibili.com/x/polymer/web-space/seasons_archives_list?mid=267083972&season_id=1868189&sort_reverse=false&page_num=1&page_size=10"
+      },
+      {
+        "season_id": 1460535,
+        "title": "孟加拉国",
+        "total": 7,
+        "embedded": 6,
+        "error": "Bilibili API error -352: -352 for https://api.bilibili.com/x/polymer/web-space/seasons_archives_list?mid=267083972&season_id=1460535&sort_reverse=false&page_num=1&page_size=10"
+      }
+    ],
+    "transformedAt": "2026-08-03T15:56:53.488Z",
+    "totalVideos": 190,
+    "mappedVideos": 188,
+    "unresolvedVideos": 2
+  },
+  "places": [
+    {
+      "id": "thailand",
+      "name": "泰国",
+      "lat": 15.87,
+      "lng": 100.9925,
+      "videos": [
+        {
+          "title": "人肉炸弹恐怖袭击？深入泰国最危险的城市 这里的一切都刷新我的认知",
+          "url": "https://www.bilibili.com/video/BV1Z3DbBNEpF",
+          "bvid": "BV1Z3DbBNEpF",
+          "publishedAt": "2026-04-10"
+        },
+        {
+          "title": "网恋奔现清纯妹妹 见面后她竟一直主动贴近... 是爱情要来了吗？",
+          "url": "https://www.bilibili.com/video/BV14HPEzRE4d",
+          "bvid": "BV14HPEzRE4d",
+          "publishedAt": "2026-03-03"
+        },
+        {
+          "title": "在泰国一天消费4000元 牛排龙虾吃到爽 深度按摩直接起飞 人 妖小姐姐对我投怀送抱！",
+          "url": "https://www.bilibili.com/video/BV1se6MBYEZD",
+          "bvid": "BV1se6MBYEZD",
+          "publishedAt": "2026-01-28"
+        },
+        {
+          "title": "10块钱挂壁青旅 5块钱挂壁炸鸡饭 真正的挂壁天堂",
+          "url": "https://www.bilibili.com/video/BV1fw4m1k7cz",
+          "bvid": "BV1fw4m1k7cz",
+          "publishedAt": "2024-08-07"
+        },
+        {
+          "title": "泰国最便宜自助餐 冰淇淋饮料无限续 人均只要20块？",
+          "url": "https://www.bilibili.com/video/BV1h142187CG",
+          "bvid": "BV1h142187CG",
+          "publishedAt": "2024-08-05"
+        },
+        {
+          "title": "便宜到超乎想象！日本二手商店捡漏 看看都能捡到啥？",
+          "url": "https://www.bilibili.com/video/BV1XE421w7aa",
+          "bvid": "BV1XE421w7aa",
+          "publishedAt": "2024-08-03"
+        },
+        {
+          "title": "三和挂壁小伙勇闯泰国 体验20块高级酒店自助餐 吃哭了！",
+          "url": "https://www.bilibili.com/video/BV1W4421S7Kc",
+          "bvid": "BV1W4421S7Kc",
+          "publishedAt": "2024-08-01"
+        },
+        {
+          "title": "一路惊险独自前往内战中的泰缅边境 冒死实拍kk园区",
+          "url": "https://www.bilibili.com/video/BV1sJ4m157FA",
+          "bvid": "BV1sJ4m157FA",
+          "publishedAt": "2024-04-07"
+        },
+        {
+          "title": "在泰国坐200块的网红红丝绒火车是一种什么体验？",
+          "url": "https://www.bilibili.com/video/BV1Pa4y1N7FE",
+          "bvid": "BV1Pa4y1N7FE",
+          "publishedAt": "2023-04-22"
+        },
+        {
+          "title": "北京帅小伙勇敢前往泰国第一天，腰子还在吗？",
+          "url": "https://www.bilibili.com/video/BV14s4y1E7fE",
+          "bvid": "BV14s4y1E7fE",
+          "publishedAt": "2023-04-08"
+        },
+        {
+          "title": "实拍最近特别火的噶腰子泰国男模餐厅",
+          "url": "https://www.bilibili.com/video/BV1PL411S7TC",
+          "bvid": "BV1PL411S7TC",
+          "publishedAt": "2023-03-29"
+        }
+      ]
+    },
+    {
+      "id": "india",
+      "name": "印度",
+      "lat": 20.5937,
+      "lng": 78.9629,
+      "videos": [
+        {
+          "title": "我在印度旅行了一个月 这里前所未有的魔幻 富人和穷人天堂和地狱",
+          "url": "https://www.bilibili.com/video/BV1ZrZsBCEGY",
+          "bvid": "BV1ZrZsBCEGY",
+          "publishedAt": "2026-02-21"
+        },
+        {
+          "title": "日入20元 死亡线挣扎求生 探索印度最大贫民窟 我崩溃了！",
+          "url": "https://www.bilibili.com/video/BV1FJFSz9ELU",
+          "bvid": "BV1FJFSz9ELU",
+          "publishedAt": "2026-02-14"
+        },
+        {
+          "title": "在印度一天消费3000元是种什么体验？天差地别 原来印度高种姓真的活在另一个世界",
+          "url": "https://www.bilibili.com/video/BV1B96gBtEFw",
+          "bvid": "BV1B96gBtEFw",
+          "publishedAt": "2026-02-02"
+        },
+        {
+          "title": "印度“太毒了” 旅行一个月高烧不退窜稀 只好来医院看病拿药",
+          "url": "https://www.bilibili.com/video/BV1C6zsBzE6v",
+          "bvid": "BV1C6zsBzE6v",
+          "publishedAt": "2026-01-26"
+        },
+        {
+          "title": "挑战男扮女装印度旅行 竟被印度男人疯狂性骚扰 我要崩溃了。。。",
+          "url": "https://www.bilibili.com/video/BV12MroBBEtU",
+          "bvid": "BV12MroBBEtU",
+          "publishedAt": "2026-01-16"
+        },
+        {
+          "title": "印度旅行一个月 我包里都带了啥？蒙脱石散抗生素？根本扛不住！",
+          "url": "https://www.bilibili.com/video/BV1qPqQBwEbX",
+          "bvid": "BV1qPqQBwEbX",
+          "publishedAt": "2025-12-19"
+        },
+        {
+          "title": "垃圾粪便遍地 骗子成群结队 第一次来印度旅行 我彻底破防了",
+          "url": "https://www.bilibili.com/video/BV11vSpBhEhg",
+          "bvid": "BV11vSpBhEhg",
+          "publishedAt": "2025-12-05"
+        },
+        {
+          "title": "挑战100元印度街头小吃 干净又卫生？上吐下泻差点进医院",
+          "url": "https://www.bilibili.com/video/BV138SLBQEjs",
+          "bvid": "BV138SLBQEjs",
+          "publishedAt": "2025-11-28"
+        },
+        {
+          "title": "我来到了印度最富有的城市 就这？真能和北京比？",
+          "url": "https://www.bilibili.com/video/BV1cHyFB5EjT",
+          "bvid": "BV1cHyFB5EjT",
+          "publishedAt": "2025-11-22"
+        },
+        {
+          "title": "女性地狱？挑战男扮女装在印度旅行 我都遭遇了什么？印度真有那么恐怖吗？",
+          "url": "https://www.bilibili.com/video/BV1mWCVBxE8W",
+          "bvid": "BV1mWCVBxE8W",
+          "publishedAt": "2025-11-16"
+        },
+        {
+          "title": "到达印度第一天就疯狂窜稀 这里真的适合人类居住吗？我好想回家。。。。",
+          "url": "https://www.bilibili.com/video/BV1bzCcBoE26",
+          "bvid": "BV1bzCcBoE26",
+          "publishedAt": "2025-11-11"
+        }
+      ]
+    },
+    {
+      "id": "myanmar",
+      "name": "缅甸",
+      "lat": 21.9162,
+      "lng": 95.956,
+      "videos": [
+        {
+          "title": "物价赶超北京？冒死探索缅北战争城市 工资仅50美元 物价却高的离谱",
+          "url": "https://www.bilibili.com/video/BV13sEw6zEeF",
+          "bvid": "BV13sEw6zEeF",
+          "publishedAt": "2026-06-04"
+        },
+        {
+          "title": "探索缅北一座正在打仗的城市 我拍下了当地人的真实生活！",
+          "url": "https://www.bilibili.com/video/BV17DVc6NEjp",
+          "bvid": "BV17DVc6NEjp",
+          "publishedAt": "2026-05-26"
+        },
+        {
+          "title": "我 从 缅 北，活 着 回 来 了",
+          "url": "https://www.bilibili.com/video/BV1wsLz6WEfo",
+          "bvid": "BV1wsLz6WEfo",
+          "publishedAt": "2026-05-20"
+        },
+        {
+          "title": "在缅甸一天消费当地人半年工资！真实缅甸再次打破我的认知",
+          "url": "https://www.bilibili.com/video/BV1PC97BxE3Y",
+          "bvid": "BV1PC97BxE3Y",
+          "publishedAt": "2026-04-01"
+        },
+        {
+          "title": "探索缅甸最大贫民窟 20W人生活在此 喝水洗澡全靠雨水 日薪仅有9块钱",
+          "url": "https://www.bilibili.com/video/BV1JdQDBBEHR",
+          "bvid": "BV1JdQDBBEHR",
+          "publishedAt": "2026-03-23"
+        },
+        {
+          "title": "挑战缅甸街头黑暗小吃 油炸白蛆麻辣西红柿 这也太硬核了.....",
+          "url": "https://www.bilibili.com/video/BV1ykPSzrE8S",
+          "bvid": "BV1ykPSzrE8S",
+          "publishedAt": "2026-03-13"
+        },
+        {
+          "title": "挑战在缅甸街头随机给路人100块 看看他们都会买些啥？物价真的太离谱",
+          "url": "https://www.bilibili.com/video/BV1WRPYzbEbV",
+          "bvid": "BV1WRPYzbEbV",
+          "publishedAt": "2026-03-07"
+        },
+        {
+          "title": "绑架园区电诈？勇闯东南亚最危险国家 缅甸现状究竟如何？",
+          "url": "https://www.bilibili.com/video/BV1ekf4B1E4s",
+          "bvid": "BV1ekf4B1E4s",
+          "publishedAt": "2026-02-27"
+        },
+        {
+          "title": "缅甸的网吧是什么样的？我仿佛穿越到了30年前",
+          "url": "https://www.bilibili.com/video/BV1UM4m1C7oN",
+          "bvid": "BV1UM4m1C7oN",
+          "publishedAt": "2024-05-17"
+        },
+        {
+          "title": "入境“内战”中的缅甸 遍地持枪警察 物价建设刷新认知",
+          "url": "https://www.bilibili.com/video/BV1Ut42177Pt",
+          "bvid": "BV1Ut42177Pt",
+          "publishedAt": "2024-04-14"
+        }
+      ]
+    },
+    {
+      "id": "philippines",
+      "name": "菲律宾",
+      "lat": 12.8797,
+      "lng": 121.774,
+      "videos": [
+        {
+          "title": "菲律宾真的危险吗？在这里旅行的一个月 我的想法被改变了",
+          "url": "https://www.bilibili.com/video/BV1mC1iBZE5j",
+          "bvid": "BV1mC1iBZE5j",
+          "publishedAt": "2025-11-08"
+        },
+        {
+          "title": "在菲律宾第二大城市消费100元 物价实在太低 差点没花完？",
+          "url": "https://www.bilibili.com/video/BV1TZ1YBQEMd",
+          "bvid": "BV1TZ1YBQEMd",
+          "publishedAt": "2025-11-05"
+        },
+        {
+          "title": "抢劫偷盗泛滥成灾 这就是菲律宾中国城？怪不得华人全搬走了",
+          "url": "https://www.bilibili.com/video/BV1hLyhBUEXx",
+          "bvid": "BV1hLyhBUEXx",
+          "publishedAt": "2025-10-30"
+        },
+        {
+          "title": "探索菲律宾最大街头市场 2块钱菠萝汁 3块钱炸鸡 你敢信？这也太便宜了",
+          "url": "https://www.bilibili.com/video/BV1jAy6BUE42",
+          "bvid": "BV1jAy6BUE42",
+          "publishedAt": "2025-10-28"
+        },
+        {
+          "title": "超越北上广 碾压新加坡？菲律宾富人区真能比？看到结尾我沉默了",
+          "url": "https://www.bilibili.com/video/BV1SksbzCERW",
+          "bvid": "BV1SksbzCERW",
+          "publishedAt": "2025-10-22"
+        },
+        {
+          "title": "你试过靠吃垃圾为生吗？50岁被儿女弃养 街头拉客的辍学女孩 深入菲律宾最大贫民窟 我看到了真正的底层 活下来都是奢望",
+          "url": "https://www.bilibili.com/video/BV1g44yzoEVe",
+          "bvid": "BV1g44yzoEVe",
+          "publishedAt": "2025-10-15"
+        },
+        {
+          "title": "吃垃圾 住在垃圾堆里 每天都在死亡边缘徘徊 当生存都是奢望 他们还能做些什么？在菲律宾最大贫民窟的一天 我的认知崩坏了",
+          "url": "https://www.bilibili.com/video/BV13hxkzpEeE",
+          "bvid": "BV13hxkzpEeE",
+          "publishedAt": "2025-10-09"
+        },
+        {
+          "title": "枪击绑架黄赌毒 菲律宾到底有多危险？一念天堂 一念地狱",
+          "url": "https://www.bilibili.com/video/BV17unUzPELG",
+          "bvid": "BV17unUzPELG",
+          "publishedAt": "2025-10-04"
+        }
+      ]
+    },
+    {
+      "id": "iran",
+      "name": "伊朗",
+      "lat": 32.4279,
+      "lng": 53.688,
+      "videos": [
+        {
+          "title": "帅小伙深入战争中的伊朗 探索中东最大巴扎 商品竟全是中国制造？",
+          "url": "https://www.bilibili.com/video/BV1pWPBe1ETz",
+          "bvid": "BV1pWPBe1ETz",
+          "publishedAt": "2025-02-10"
+        },
+        {
+          "title": "帅小伙体验伊朗山寨肯德基 吊打国内正版 好吃不贵 伊朗物价太爽了",
+          "url": "https://www.bilibili.com/video/BV1xUwJefETw",
+          "bvid": "BV1xUwJefETw",
+          "publishedAt": "2025-01-29"
+        },
+        {
+          "title": "首次约会伊朗高颜值美女 热情粘人 还说下次要带我回家",
+          "url": "https://www.bilibili.com/video/BV1MvwmeGEFB",
+          "bvid": "BV1MvwmeGEFB",
+          "publishedAt": "2025-01-21"
+        },
+        {
+          "title": "被美国制裁44年 日收入仅30元的伊朗 一天工资都能买啥？",
+          "url": "https://www.bilibili.com/video/BV1AecvehEJK",
+          "bvid": "BV1AecvehEJK",
+          "publishedAt": "2025-01-15"
+        },
+        {
+          "title": "1块钱一瓶可乐 10块钱吃到撑 被制裁的伊朗 真正的挂壁天堂",
+          "url": "https://www.bilibili.com/video/BV1VMrnYWEwN",
+          "bvid": "BV1VMrnYWEwN",
+          "publishedAt": "2025-01-05"
+        },
+        {
+          "title": "伊朗人去平时都玩什么游戏？揭秘伊朗网吧",
+          "url": "https://www.bilibili.com/video/BV1x7421T7UY",
+          "bvid": "BV1x7421T7UY",
+          "publishedAt": "2024-02-07"
+        },
+        {
+          "title": "被美国制裁43年的伊朗 100人民币都可以买啥？",
+          "url": "https://www.bilibili.com/video/BV1yN411j7jW",
+          "bvid": "BV1yN411j7jW",
+          "publishedAt": "2023-12-12"
+        },
+        {
+          "title": "帅小伙抵达伊朗第一天 尝试黑市换钱 瞬间成为亿万富翁！",
+          "url": "https://www.bilibili.com/video/BV1vw411P7P2",
+          "bvid": "BV1vw411P7P2",
+          "publishedAt": "2023-12-10"
+        }
+      ]
+    },
+    {
+      "id": "bali",
+      "name": "巴厘岛",
+      "lat": -8.3405,
+      "lng": 115.092,
+      "videos": [
+        {
+          "title": "本地人vs外国人 巴厘岛到底有多割裂？仿佛回到了90年代",
+          "url": "https://www.bilibili.com/video/BV1FwugzNEJP",
+          "bvid": "BV1FwugzNEJP",
+          "publishedAt": "2025-07-29"
+        },
+        {
+          "title": "深入探索巴厘岛最热门区域 非法按摩竟当街拉客 黑白共存 游客的乐园",
+          "url": "https://www.bilibili.com/video/BV1KH3TzrEQ8",
+          "bvid": "BV1KH3TzrEQ8",
+          "publishedAt": "2025-07-19"
+        },
+        {
+          "title": "在巴厘岛一天消费当地人一周工资是什么感受？泳池酒店 豪华大餐 人间天堂！",
+          "url": "https://www.bilibili.com/video/BV1NRQAYsEo2",
+          "bvid": "BV1NRQAYsEo2",
+          "publishedAt": "2025-03-15"
+        },
+        {
+          "title": "欧洲物价的巴厘岛 月收入100美元的当地人该如何生存？物价差距极大 彻底刷新认知",
+          "url": "https://www.bilibili.com/video/BV1dqArezEwQ",
+          "bvid": "BV1dqArezEwQ",
+          "publishedAt": "2025-03-10"
+        },
+        {
+          "title": "30块男女混住青旅 物价超低像白给 带你深入最真实的巴厘岛 白人妹子挂壁天堂",
+          "url": "https://www.bilibili.com/video/BV1LzAae7Ehu",
+          "bvid": "BV1LzAae7Ehu",
+          "publishedAt": "2025-03-05"
+        },
+        {
+          "title": "5块钱蛋炒饭 20一小时按摩 30块含早青旅 物价极低 巴厘岛真正的挂壁天堂",
+          "url": "https://www.bilibili.com/video/BV1A5ANeSE7k",
+          "bvid": "BV1A5ANeSE7k",
+          "publishedAt": "2025-03-01"
+        },
+        {
+          "title": "挂壁小伙抵达巴厘岛第一天 物价超低 遍地白人美女 挂壁天堂 刷新认知！",
+          "url": "https://www.bilibili.com/video/BV1UTKNeNEZK",
+          "bvid": "BV1UTKNeNEZK",
+          "publishedAt": "2025-02-24"
+        }
+      ]
+    },
+    {
+      "id": "bangladesh",
+      "name": "孟加拉国",
+      "lat": 23.685,
+      "lng": 90.3563,
+      "videos": [
+        {
+          "title": "孟加拉火车铁轨旁艰难求生的人们 衣不蔽体 食不果腹",
+          "url": "https://www.bilibili.com/video/BV1LX4y1H7Ey",
+          "bvid": "BV1LX4y1H7Ey",
+          "publishedAt": "2023-07-07"
+        },
+        {
+          "title": "实拍世界上最大的难民营 出入需持枪检查 与垃圾同住",
+          "url": "https://www.bilibili.com/video/BV1vX4y1v744",
+          "bvid": "BV1vX4y1v744",
+          "publishedAt": "2023-07-05"
+        },
+        {
+          "title": "挑战孟加拉街头小汉堡 地道孟加拉餐厅 你更喜欢哪一个？",
+          "url": "https://www.bilibili.com/video/BV1VV4y1y7Nh",
+          "bvid": "BV1VV4y1y7Nh",
+          "publishedAt": "2023-06-29"
+        },
+        {
+          "title": "中国小伙尝试孟加拉高仿KFC 吃完直接ICU",
+          "url": "https://www.bilibili.com/video/BV12h411K7kr",
+          "bvid": "BV12h411K7kr",
+          "publishedAt": "2023-06-26"
+        },
+        {
+          "title": "带你看看孟加拉当地农贸市场是什么样的",
+          "url": "https://www.bilibili.com/video/BV1kP411q7j2",
+          "bvid": "BV1kP411q7j2",
+          "publishedAt": "2023-06-22"
+        },
+        {
+          "title": "在孟加拉国的第一天 被众多学生妹妹搭讪 交通建设颠覆认知",
+          "url": "https://www.bilibili.com/video/BV1jc411M7uz",
+          "bvid": "BV1jc411M7uz",
+          "publishedAt": "2023-06-20"
+        }
+      ]
+    },
+    {
+      "id": "afghanistan",
+      "name": "阿富汗",
+      "lat": 33.9391,
+      "lng": 67.71,
+      "videos": [
+        {
+          "title": "中国小伙旅行阿富汗 被一群小孩围住扔石头吐口水 每天都这样已经习惯了",
+          "url": "https://www.bilibili.com/video/BV11V411D7Vm",
+          "bvid": "BV11V411D7Vm",
+          "publishedAt": "2024-01-26"
+        },
+        {
+          "title": "100块人民币在阿富汗都可以买些什么？",
+          "url": "https://www.bilibili.com/video/BV1WK411e7PR",
+          "bvid": "BV1WK411e7PR",
+          "publishedAt": "2024-01-23"
+        },
+        {
+          "title": "中国小伙体验阿富汗最便宜挂壁饭 竟然只卖一块钱？！",
+          "url": "https://www.bilibili.com/video/BV1oN4y1z71Y",
+          "bvid": "BV1oN4y1z71Y",
+          "publishedAt": "2024-01-11"
+        },
+        {
+          "title": "半夜打扮成阿富汗人上街闲逛 会发生什么？",
+          "url": "https://www.bilibili.com/video/BV17i4y1h71A",
+          "bvid": "BV17i4y1h71A",
+          "publishedAt": "2024-01-09"
+        },
+        {
+          "title": "入境阿富汗第一天 被持枪塔利班多次盘查 满街乞讨刷新认知",
+          "url": "https://www.bilibili.com/video/BV1GN4y147n2",
+          "bvid": "BV1GN4y147n2",
+          "publishedAt": "2024-01-05"
+        }
+      ]
+    },
+    {
+      "id": "guangzhou",
+      "name": "广州",
+      "lat": 23.1291,
+      "lng": 113.2644,
+      "videos": [
+        {
+          "title": "探索广州棠下村 地处市中心 24小时不见阳光 打工人的噩梦",
+          "url": "https://www.bilibili.com/video/BV1LXNbzMEbs",
+          "bvid": "BV1LXNbzMEbs",
+          "publishedAt": "2025-06-19"
+        },
+        {
+          "title": "探索广州车陂村 物价极低 紧挨CBD 打工人圣地 不见阳光 压抑至极",
+          "url": "https://www.bilibili.com/video/BV1xuMqznE2L",
+          "bvid": "BV1xuMqznE2L",
+          "publishedAt": "2025-06-16"
+        },
+        {
+          "title": "探索广州最大城中村 月租仅450 地处市中心CBD 潮湿阴暗 没有阳光",
+          "url": "https://www.bilibili.com/video/BV1XJ4m1u7BE",
+          "bvid": "BV1XJ4m1u7BE",
+          "publishedAt": "2024-07-02"
+        },
+        {
+          "title": "广州有个地方黑人竟然比国人还多？揭秘广州黑人区小北",
+          "url": "https://www.bilibili.com/video/BV1oS411w7q2",
+          "bvid": "BV1oS411w7q2",
+          "publishedAt": "2024-07-01"
+        },
+        {
+          "title": "北京小伙不远万里来到广州挑战挂壁日结 结局泪目了",
+          "url": "https://www.bilibili.com/video/BV1FS411A7HA",
+          "bvid": "BV1FS411A7HA",
+          "publishedAt": "2024-06-28"
+        }
+      ]
+    },
+    {
+      "id": "malaysia",
+      "name": "马来西亚",
+      "lat": 4.2105,
+      "lng": 101.9758,
+      "videos": [
+        {
+          "title": "世外桃源？仿佛生活在90年代 马来西亚岛民生活刷新了我的认知 被他们的淳朴深深打动了！",
+          "url": "https://www.bilibili.com/video/BV1KteJzvEcy",
+          "bvid": "BV1KteJzvEcy",
+          "publishedAt": "2025-08-29"
+        },
+        {
+          "title": "挑战马来西亚水上市场 10块钱吃到撑 物价竟然这么低？",
+          "url": "https://www.bilibili.com/video/BV1vXYszfEwK",
+          "bvid": "BV1vXYszfEwK",
+          "publishedAt": "2025-08-24"
+        },
+        {
+          "title": "探索神秘的海上吉普赛人 没有国籍不能上岸？却能在水下“呼吸”",
+          "url": "https://www.bilibili.com/video/BV1ECbnz1EBY",
+          "bvid": "BV1ECbnz1EBY",
+          "publishedAt": "2025-08-15"
+        },
+        {
+          "title": "在疫情后的马来西亚100人民币能买些什么？",
+          "url": "https://www.bilibili.com/video/BV1184y1P7gK",
+          "bvid": "BV1184y1P7gK",
+          "publishedAt": "2023-03-08"
+        },
+        {
+          "title": "马来西亚夜市 3块钱吃到撑！粽子6毛一个",
+          "url": "https://www.bilibili.com/video/BV1vD4y137eu",
+          "bvid": "BV1vD4y137eu",
+          "publishedAt": "2023-03-01"
+        }
+      ]
+    },
+    {
+      "id": "dubai",
+      "name": "迪拜",
+      "lat": 25.2048,
+      "lng": 55.2708,
+      "videos": [
+        {
+          "title": "在人均月收入7万的迪拜 100块可以买些什么？",
+          "url": "https://www.bilibili.com/video/BV14K4y1F7X9",
+          "bvid": "BV14K4y1F7X9",
+          "publishedAt": "2023-10-07"
+        },
+        {
+          "title": "迪拜真的遍地豪车吗？揭秘迪拜豪车市场",
+          "url": "https://www.bilibili.com/video/BV1UF411U71T",
+          "bvid": "BV1UF411U71T",
+          "publishedAt": "2023-10-01"
+        },
+        {
+          "title": "迪拜也有贫民窟？揭秘迪拜底层劳工市场",
+          "url": "https://www.bilibili.com/video/BV1dH4y1U72H",
+          "bvid": "BV1dH4y1U72H",
+          "publishedAt": "2023-09-30"
+        },
+        {
+          "title": "到达迪拜第一天 消费太高 吓得我想连夜跑路",
+          "url": "https://www.bilibili.com/video/BV1hH4y1D7nf",
+          "bvid": "BV1hH4y1D7nf",
+          "publishedAt": "2023-09-19"
+        }
+      ]
+    },
+    {
+      "id": "laos",
+      "name": "老挝",
+      "lat": 19.8563,
+      "lng": 102.4955,
+      "videos": [
+        {
+          "title": "在全世界“最不发达”的老挝消费100块 工资低物价高 当地人该如何生存？",
+          "url": "https://www.bilibili.com/video/BV1CAJGzBEeq",
+          "bvid": "BV1CAJGzBEeq",
+          "publishedAt": "2025-05-27"
+        },
+        {
+          "title": "独自探索老挝中国城 遍地会所按摩 毫不遮掩 惊呆帅小伙",
+          "url": "https://www.bilibili.com/video/BV1AGJtzmEBe",
+          "bvid": "BV1AGJtzmEBe",
+          "publishedAt": "2025-05-21"
+        },
+        {
+          "title": "帅小伙独闯老挝 物价暴涨 男人天堂 夜生活竟如此精彩？",
+          "url": "https://www.bilibili.com/video/BV1NdVPzBEQa",
+          "bvid": "BV1NdVPzBEQa",
+          "publishedAt": "2025-05-12"
+        },
+        {
+          "title": "人民币200可以在老挝买些什么？根本花不完",
+          "url": "https://www.bilibili.com/video/BV17L411h7wy",
+          "bvid": "BV17L411h7wy",
+          "publishedAt": "2023-05-11"
+        }
+      ]
+    },
+    {
+      "id": "japan",
+      "name": "日本",
+      "lat": 36.2048,
+      "lng": 138.2529,
+      "videos": [
+        {
+          "title": "日本人真的吃不起西瓜？消费100在东京 物价刷新认知的一天",
+          "url": "https://www.bilibili.com/video/BV1eXpEefEkn",
+          "bvid": "BV1eXpEefEkn",
+          "publishedAt": "2024-09-13"
+        },
+        {
+          "title": "日本穷人每天都吃啥？比国内还便宜 味道价格超乎想象",
+          "url": "https://www.bilibili.com/video/BV1Xy411i7BV",
+          "bvid": "BV1Xy411i7BV",
+          "publishedAt": "2024-08-23"
+        },
+        {
+          "title": "日本网吧单间过夜是种什么体验？免费吃喝玩 堪比五星级酒店",
+          "url": "https://www.bilibili.com/video/BV1jW42197xr",
+          "bvid": "BV1jW42197xr",
+          "publishedAt": "2024-08-19"
+        },
+        {
+          "title": "探访货币暴跌的日本 老龄化及其严重 彻底刷新你对日本的认知",
+          "url": "https://www.bilibili.com/video/BV19w4m1r7rh",
+          "bvid": "BV19w4m1r7rh",
+          "publishedAt": "2024-08-11"
+        }
+      ]
+    },
+    {
+      "id": "turkey",
+      "name": "土耳其",
+      "lat": 38.9637,
+      "lng": 35.2433,
+      "videos": [
+        {
+          "title": "深入货币疯狂贬值的土耳其 巴掌大披萨50块 小伙竟连饭都吃不起！",
+          "url": "https://www.bilibili.com/video/BV1UbNuekEyA",
+          "bvid": "BV1UbNuekEyA",
+          "publishedAt": "2025-02-14"
+        },
+        {
+          "title": "在土耳其最大连锁超市 100块人民币都可以买些什么？",
+          "url": "https://www.bilibili.com/video/BV1NW4y1A7B8",
+          "bvid": "BV1NW4y1A7B8",
+          "publishedAt": "2024-01-10"
+        },
+        {
+          "title": "在货币疯狂贬值后的土耳其 100人民币都可以买啥？",
+          "url": "https://www.bilibili.com/video/BV1Jj411v716",
+          "bvid": "BV1Jj411v716",
+          "publishedAt": "2023-10-30"
+        },
+        {
+          "title": "到达土耳其第一天 满街黑丝美女 看的小伙眼花缭乱",
+          "url": "https://www.bilibili.com/video/BV1cj411x7QF",
+          "bvid": "BV1cj411x7QF",
+          "publishedAt": "2023-10-27"
+        }
+      ]
+    },
+    {
+      "id": "china",
+      "name": "中国",
+      "lat": 35.8617,
+      "lng": 104.1954,
+      "videos": [
+        {
+          "title": "我来到了东北 中国物价最低的地方？真的假的？",
+          "url": "https://www.bilibili.com/video/BV1Rbk7ByEVt",
+          "bvid": "BV1Rbk7ByEVt",
+          "publishedAt": "2026-01-23"
+        },
+        {
+          "title": "小伙挑战38元韩式炸鸡自助 能吃回本吗？学生党韩餐脑狂喜！",
+          "url": "https://www.bilibili.com/video/BV1qHpGzKELW",
+          "bvid": "BV1qHpGzKELW",
+          "publishedAt": "2025-09-13"
+        },
+        {
+          "title": "北京小伙初次尝试大神挂壁快餐 性价比太高了 吃哭了",
+          "url": "https://www.bilibili.com/video/BV1qZ421g7pa",
+          "bvid": "BV1qZ421g7pa",
+          "publishedAt": "2024-06-30"
+        },
+        {
+          "title": "隐藏在办公楼里的诈骗集团 中国小伙冒死实拍迪拜DIP园区",
+          "url": "https://www.bilibili.com/video/BV1f94y1W7zJ",
+          "bvid": "BV1f94y1W7zJ",
+          "publishedAt": "2023-09-23"
+        }
+      ]
+    },
+    {
+      "id": "azerbaijan",
+      "name": "阿塞拜疆",
+      "lat": 40.1431,
+      "lng": 47.5769,
+      "videos": [
+        {
+          "title": "到达阿塞拜疆第一天 被可爱妹妹搭讪 景色建设刷新认知 高加索小巴黎",
+          "url": "https://www.bilibili.com/video/BV1TvC8YCENj",
+          "bvid": "BV1TvC8YCENj",
+          "publishedAt": "2025-01-01"
+        },
+        {
+          "title": "深夜约会阿塞拜疆女大学生 她说最想要个中国男友 她在暗示什么？",
+          "url": "https://www.bilibili.com/video/BV11yC3Y9EJ2",
+          "bvid": "BV11yC3Y9EJ2",
+          "publishedAt": "2024-12-27"
+        },
+        {
+          "title": "高加索小迪拜？遍地美女风景超美 消费100人民币在阿塞拜疆",
+          "url": "https://www.bilibili.com/video/BV19pkvYAEKe",
+          "bvid": "BV19pkvYAEKe",
+          "publishedAt": "2024-12-24"
+        }
+      ]
+    },
+    {
+      "id": "timor-leste",
+      "name": "东帝汶",
+      "lat": -8.8742,
+      "lng": 125.7275,
+      "videos": [
+        {
+          "title": "在世界最不发达的东帝汶一天消费当地人一周工资？物价差距极大 底层人无法生存 刷新认知",
+          "url": "https://www.bilibili.com/video/BV1WWQzYHE2d",
+          "bvid": "BV1WWQzYHE2d",
+          "publishedAt": "2025-03-30"
+        },
+        {
+          "title": "探索亚洲最年轻国家东帝汶 日收入仅30块 物价却超越北京 基建落后 刷新认知",
+          "url": "https://www.bilibili.com/video/BV1FxQAY5EGG",
+          "bvid": "BV1FxQAY5EGG",
+          "publishedAt": "2025-03-25"
+        },
+        {
+          "title": "亚洲国家 非洲基建 整个首都没有一栋高楼 世界最不发达国家之一东帝汶 彻底刷新我的认知",
+          "url": "https://www.bilibili.com/video/BV1kwQPYUENW",
+          "bvid": "BV1kwQPYUENW",
+          "publishedAt": "2025-03-20"
+        }
+      ]
+    },
+    {
+      "id": "korea",
+      "name": "韩国",
+      "lat": 35.9078,
+      "lng": 127.7669,
+      "videos": [
+        {
+          "title": "富人的别墅法拉利 穷人的垃圾棚户村 体验韩国巨大贫富差距 极其震撼",
+          "url": "https://www.bilibili.com/video/BV1srmVYuExo",
+          "bvid": "BV1srmVYuExo",
+          "publishedAt": "2024-10-15"
+        },
+        {
+          "title": "冠军是怎样诞生的？配置环境又如何？揭秘韩国SKT网吧",
+          "url": "https://www.bilibili.com/video/BV1wYxYeDEpn",
+          "bvid": "BV1wYxYeDEpn",
+          "publishedAt": "2024-10-01"
+        },
+        {
+          "title": "街头垃圾遍地 景点老破旧小 这竟然是韩国？颠覆认知的一天",
+          "url": "https://www.bilibili.com/video/BV1K14heZEEe",
+          "bvid": "BV1K14heZEEe",
+          "publishedAt": "2024-09-21"
+        }
+      ]
+    },
+    {
+      "id": "ganges",
+      "name": "恒河",
+      "lat": 25.3176,
+      "lng": 82.9739,
+      "videos": [
+        {
+          "title": "帅小伙在印度刚出院 恒河边再次被骗子套路 真是防不胜防 妈妈我要回家。。",
+          "url": "https://www.bilibili.com/video/BV1PFvpBxEqe",
+          "bvid": "BV1PFvpBxEqe",
+          "publishedAt": "2025-12-29"
+        },
+        {
+          "title": "恒河水“威力”太大了 喝完高烧进印度医院 现在我只想回家",
+          "url": "https://www.bilibili.com/video/BV1hVBWBLEDh",
+          "bvid": "BV1hVBWBLEDh",
+          "publishedAt": "2025-12-22"
+        },
+        {
+          "title": "恒河水是什么味道？帅小伙在印度尝试恒河水 当晚就不行了 直奔ICU",
+          "url": "https://www.bilibili.com/video/BV1vJ2SB1EqT",
+          "bvid": "BV1vJ2SB1EqT",
+          "publishedAt": "2025-12-12"
+        }
+      ]
+    },
+    {
+      "id": "kyrgyzstan",
+      "name": "吉尔吉斯斯坦",
+      "lat": 41.2044,
+      "lng": 74.7661,
+      "videos": [
+        {
+          "title": "人均月收入1000块的吉尔吉斯斯坦 100人民币都可以买什么？",
+          "url": "https://www.bilibili.com/video/BV1ofUkYVEoR",
+          "bvid": "BV1ofUkYVEoR",
+          "publishedAt": "2024-11-18"
+        },
+        {
+          "title": "在这个人迹罕至的小镇 我体验到了前所未有的舒适感【吉尔吉斯斯坦】",
+          "url": "https://www.bilibili.com/video/BV1VZULYFE1k",
+          "bvid": "BV1VZULYFE1k",
+          "publishedAt": "2024-11-14"
+        },
+        {
+          "title": "环球旅行两年的我 是如何省钱的？人在吉尔吉斯斯坦 吃住个位数",
+          "url": "https://www.bilibili.com/video/BV12oDkYaEy2",
+          "bvid": "BV12oDkYaEy2",
+          "publishedAt": "2024-11-10"
+        }
+      ]
+    },
+    {
+      "id": "shenzhen",
+      "name": "深圳",
+      "lat": 22.5431,
+      "lng": 114.0579,
+      "videos": [
+        {
+          "title": "超市试吃 垃圾桶捡漏 10块钱带你深圳生存18小时",
+          "url": "https://www.bilibili.com/video/BV1kS411c7qV",
+          "bvid": "BV1kS411c7qV",
+          "publishedAt": "2024-07-11"
+        },
+        {
+          "title": "北京小伙不远万里来到深圳龙华 挑战三和大神挂壁日结 他能成功吗？",
+          "url": "https://www.bilibili.com/video/BV1oT421r7pJ",
+          "bvid": "BV1oT421r7pJ",
+          "publishedAt": "2024-07-08"
+        },
+        {
+          "title": "臭虫满床爬 退房直奔ICU 我入住了深圳评分最差的宾馆",
+          "url": "https://www.bilibili.com/video/BV1uS411w7RP",
+          "bvid": "BV1uS411w7RP",
+          "publishedAt": "2024-07-06"
+        }
+      ]
+    },
+    {
+      "id": "sihanoukville",
+      "name": "西哈努克市",
+      "lat": 10.6093,
+      "lng": 103.5296,
+      "videos": [
+        {
+          "title": "带你看看柬埔寨西港物价到底有多离谱 两个苹果63块 一串葡萄60！",
+          "url": "https://www.bilibili.com/video/BV1Qs4y1e7YJ",
+          "bvid": "BV1Qs4y1e7YJ",
+          "publishedAt": "2023-06-07"
+        },
+        {
+          "title": "独自前往柬埔寨西港 冒死实拍当地电诈园区",
+          "url": "https://www.bilibili.com/video/BV1U8411o7XM",
+          "bvid": "BV1U8411o7XM",
+          "publishedAt": "2023-06-06"
+        },
+        {
+          "title": "一路向南前往柬埔寨最危险城市 西哈努克西港 遍地赌场按摩颠覆认知",
+          "url": "https://www.bilibili.com/video/BV1uM4y1e7q4",
+          "bvid": "BV1uM4y1e7q4",
+          "publishedAt": "2023-06-04"
+        }
+      ]
+    },
+    {
+      "id": "semporna",
+      "name": "仙本那",
+      "lat": 4.4794,
+      "lng": 118.6167,
+      "videos": [
+        {
+          "title": "神似中国小县城？小伙探索仙本那 100元挑战竟差点没花完",
+          "url": "https://www.bilibili.com/video/BV1f6hyzQEQ2",
+          "bvid": "BV1f6hyzQEQ2",
+          "publishedAt": "2025-09-03"
+        },
+        {
+          "title": "我潜到了只存在动画中的海底世界 美的不真实 潜水天堂仙本那",
+          "url": "https://www.bilibili.com/video/BV1hobrz4Er7",
+          "bvid": "BV1hobrz4Er7",
+          "publishedAt": "2025-08-20"
+        },
+        {
+          "title": "度假胜地？我却只看到了垃圾海 探索滤镜之外的仙本那",
+          "url": "https://www.bilibili.com/video/BV1LWgpzaEv3",
+          "bvid": "BV1LWgpzaEv3",
+          "publishedAt": "2025-08-10"
+        }
+      ]
+    },
+    {
+      "id": "indonesia",
+      "name": "印度尼西亚",
+      "lat": -0.7893,
+      "lng": 113.9213,
+      "videos": [
+        {
+          "title": "印尼底层人的生活如何？华人还被区别对待吗？深度采访印尼华人妹子",
+          "url": "https://www.bilibili.com/video/BV1VyK6zTERL",
+          "bvid": "BV1VyK6zTERL",
+          "publishedAt": "2025-07-12"
+        },
+        {
+          "title": "探索印尼东部最大城 华人面孔众多 为何听不到中文？刷新认知",
+          "url": "https://www.bilibili.com/video/BV12YRRY3EM4",
+          "bvid": "BV12YRRY3EM4",
+          "publishedAt": "2025-04-15"
+        },
+        {
+          "title": "去印度尼西亚旅游之前你需要知道的一些事情",
+          "url": "https://www.bilibili.com/video/BV1Ph41137hK",
+          "bvid": "BV1Ph41137hK",
+          "publishedAt": "2023-03-30"
+        }
+      ]
+    },
+    {
+      "id": "jordan",
+      "name": "约旦",
+      "lat": 31.24,
+      "lng": 36.5317,
+      "videos": [
+        {
+          "title": "尝试沙漠打猎 失败了 但最后还是吃上了烤鸡 真香！",
+          "url": "https://www.bilibili.com/video/BV18N4y1Z7jT",
+          "bvid": "BV18N4y1Z7jT",
+          "publishedAt": "2023-10-21"
+        },
+        {
+          "title": "约旦旅游第二天气的我想回家 不止贵 还处处都是坑",
+          "url": "https://www.bilibili.com/video/BV1Jw41127iZ",
+          "bvid": "BV1Jw41127iZ",
+          "publishedAt": "2023-10-16"
+        },
+        {
+          "title": "到达约旦第一天 被当地女孩疯狂偷拍 长得帅也是一种错吗？",
+          "url": "https://www.bilibili.com/video/BV1uh4y1h7LG",
+          "bvid": "BV1uh4y1h7LG",
+          "publishedAt": "2023-10-14"
+        }
+      ]
+    },
+    {
+      "id": "oman",
+      "name": "阿曼",
+      "lat": 21.4735,
+      "lng": 55.9754,
+      "videos": [
+        {
+          "title": "中国小伙环球旅行到阿曼 被当地人免费带玩 究竟怎么回事？",
+          "url": "https://www.bilibili.com/video/BV1au4y167iQ",
+          "bvid": "BV1au4y167iQ",
+          "publishedAt": "2023-10-11"
+        },
+        {
+          "title": "中国小伙环球旅行中东土豪国阿曼 竟然差点饿死 究竟怎么回事？",
+          "url": "https://www.bilibili.com/video/BV1z8411y7ti",
+          "bvid": "BV1z8411y7ti",
+          "publishedAt": "2023-10-09"
+        }
+      ]
+    },
+    {
+      "id": "macau",
+      "name": "澳门",
+      "lat": 22.1987,
+      "lng": 113.5439,
+      "videos": [
+        {
+          "title": "200元在澳门都可以买些什么？",
+          "url": "https://www.bilibili.com/video/BV1iT41197SH",
+          "bvid": "BV1iT41197SH",
+          "publishedAt": "2023-02-07"
+        },
+        {
+          "title": "用攒了五年的存款去旅行是一种什么体验？",
+          "url": "https://www.bilibili.com/video/BV1oA411r7ER",
+          "bvid": "BV1oA411r7ER",
+          "publishedAt": "2023-02-05"
+        }
+      ]
+    },
+    {
+      "id": "paris",
+      "name": "巴黎",
+      "lat": 48.8566,
+      "lng": 2.3522,
+      "videos": [
+        {
+          "title": "豪宅吸毒流浪汉 巴黎贫富差距到底有多大？一念天堂 一念地狱",
+          "url": "https://www.bilibili.com/video/BV1Ue7u6QE4A",
+          "bvid": "BV1Ue7u6QE4A",
+          "publishedAt": "2026-06-30"
+        },
+        {
+          "title": "浪漫之都还是流浪汉天堂？真实的巴黎让我大吃一惊",
+          "url": "https://www.bilibili.com/video/BV1WsjV6HEuU",
+          "bvid": "BV1WsjV6HEuU",
+          "publishedAt": "2026-06-17"
+        }
+      ]
+    },
+    {
+      "id": "shan-state",
+      "name": "掸邦",
+      "lat": 21.5,
+      "lng": 97.7,
+      "videos": [
+        {
+          "title": "没有陆地？没有马路？出门全靠船？探索缅甸掸邦“水上村庄”",
+          "url": "https://www.bilibili.com/video/BV1KM5b6hEmD",
+          "bvid": "BV1KM5b6hEmD",
+          "publishedAt": "2026-05-14"
+        },
+        {
+          "title": "深入\"缅甸第一大邦\"掸邦，一个99%中国人没去过的地方",
+          "url": "https://www.bilibili.com/video/BV1jfRvBwEGh",
+          "bvid": "BV1jfRvBwEGh",
+          "publishedAt": "2026-05-07"
+        }
+      ]
+    },
+    {
+      "id": "tehran",
+      "name": "德黑兰",
+      "lat": 35.6892,
+      "lng": 51.389,
+      "videos": [
+        {
+          "title": "被美国制裁44年的伊朗 普通人的生活究竟如何？揭秘德黑兰真实街头",
+          "url": "https://www.bilibili.com/video/BV1TYrSYfEwK",
+          "bvid": "BV1TYrSYfEwK",
+          "publishedAt": "2025-01-09"
+        },
+        {
+          "title": "伊朗传统食物是什么样的?揭秘伊朗德黑兰美食街",
+          "url": "https://www.bilibili.com/video/BV1V94y1E74x",
+          "bvid": "BV1V94y1E74x",
+          "publishedAt": "2023-12-14"
+        }
+      ]
+    },
+    {
+      "id": "georgia",
+      "name": "格鲁吉亚",
+      "lat": 42.3154,
+      "lng": 43.3569,
+      "videos": [
+        {
+          "title": "俄乌战争后大幅涨价的格鲁吉亚 100块人民币都可以买什么？",
+          "url": "https://www.bilibili.com/video/BV11Q4y1b7cy",
+          "bvid": "BV11Q4y1b7cy",
+          "publishedAt": "2023-11-28"
+        },
+        {
+          "title": "入境格鲁吉亚第一天 当街被人抱大腿 差点吓出心脏病",
+          "url": "https://www.bilibili.com/video/BV1Ga4y1S7h5",
+          "bvid": "BV1Ga4y1S7h5",
+          "publishedAt": "2023-11-24"
+        }
+      ]
+    },
+    {
+      "id": "cairo",
+      "name": "开罗",
+      "lat": 30.0444,
+      "lng": 31.2357,
+      "videos": [
+        {
+          "title": "埃及旅行晚上出门安全吗？带你体验开罗夜生活",
+          "url": "https://www.bilibili.com/video/BV19w4m1Z7zU",
+          "bvid": "BV19w4m1Z7zU",
+          "publishedAt": "2024-03-03"
+        },
+        {
+          "title": "颠覆我对首都的认知！？揭秘埃及首都开罗",
+          "url": "https://www.bilibili.com/video/BV14u4m1N7Hj",
+          "bvid": "BV14u4m1N7Hj",
+          "publishedAt": "2024-02-18"
+        }
+      ]
+    },
+    {
+      "id": "myawaddy",
+      "name": "妙瓦底",
+      "lat": 16.6891,
+      "lng": 97.9455,
+      "videos": [
+        {
+          "title": "一路惊险凌晨前往泰缅边境实拍妙瓦底kk园区",
+          "url": "https://www.bilibili.com/video/BV1Js4y1U7eX",
+          "bvid": "BV1Js4y1U7eX",
+          "publishedAt": "2023-04-02"
+        },
+        {
+          "title": "准备前往泰缅边境妙瓦底拍摄的前一天",
+          "url": "https://www.bilibili.com/video/BV1fM411M7mG",
+          "bvid": "BV1fM411M7mG",
+          "publishedAt": "2023-03-31"
+        }
+      ]
+    },
+    {
+      "id": "europe",
+      "name": "欧洲",
+      "lat": 54.526,
+      "lng": 15.2551,
+      "videos": [
+        {
+          "title": "花50万就能当一天国王？我去了那个可以出租的国家【探照灯计划】",
+          "url": "https://www.bilibili.com/video/BV1chgk6EERm",
+          "bvid": "BV1chgk6EERm",
+          "publishedAt": "2026-07-30"
+        },
+        {
+          "title": "世界上消费最贵的国家什么样？帅小伙带你深入探索 结果太真实了。。",
+          "url": "https://www.bilibili.com/video/BV1QTNn6dEXE",
+          "bvid": "BV1QTNn6dEXE",
+          "publishedAt": "2026-07-10"
+        }
+      ]
+    },
+    {
+      "id": "petra",
+      "name": "佩特拉",
+      "lat": 30.3285,
+      "lng": 35.4444,
+      "videos": [
+        {
+          "title": "10小时24km 暴走全球最贵景点佩特拉 500一天值吗？（下）",
+          "url": "https://www.bilibili.com/video/BV1vF4112798",
+          "bvid": "BV1vF4112798",
+          "publishedAt": "2023-10-17"
+        },
+        {
+          "title": "揭秘约旦千年古城佩特拉 世界最贵景点 500一天值吗？（上）",
+          "url": "https://www.bilibili.com/video/BV1WH4y1Z7uc",
+          "bvid": "BV1WH4y1Z7uc",
+          "publishedAt": "2023-10-17"
+        }
+      ]
+    },
+    {
+      "id": "switzerland",
+      "name": "瑞士",
+      "lat": 46.8182,
+      "lng": 8.2275,
+      "videos": [
+        {
+          "title": "瑞士真的是人间天堂吗？车内交易 针管 赌博 真实的瑞士刷新认知【探照灯计划】",
+          "url": "https://www.bilibili.com/video/BV1cagk6mEsQ",
+          "bvid": "BV1cagk6mEsQ",
+          "publishedAt": "2026-07-23"
+        },
+        {
+          "title": "在世界上最贵的国家瑞士 2000人民币能花几天？再次刷新认知",
+          "url": "https://www.bilibili.com/video/BV1YtKj6SEsy",
+          "bvid": "BV1YtKj6SEsy",
+          "publishedAt": "2026-07-17"
+        }
+      ]
+    },
+    {
+      "id": "brunei",
+      "name": "文莱",
+      "lat": 4.5353,
+      "lng": 114.7277,
+      "videos": [
+        {
+          "title": "医疗教育全免费！在东南亚土豪国文莱 100人民币都能买啥？",
+          "url": "https://www.bilibili.com/video/BV1zkpBzmE9f",
+          "bvid": "BV1zkpBzmE9f",
+          "publishedAt": "2025-09-15"
+        },
+        {
+          "title": "东南亚土豪国？真实情况却让我大跌眼镜 揭秘滤镜之外的文莱",
+          "url": "https://www.bilibili.com/video/BV1YtaPzaERm",
+          "bvid": "BV1YtaPzaERm",
+          "publishedAt": "2025-09-08"
+        }
+      ]
+    },
+    {
+      "id": "jakarta",
+      "name": "雅加达",
+      "lat": -6.2088,
+      "lng": 106.8456,
+      "videos": [
+        {
+          "title": "豪宅vs贫民窟？探索东南亚第一大城市雅加达 贫富差距巨大 真相令人心痛",
+          "url": "https://www.bilibili.com/video/BV13sL6zpEAQ",
+          "bvid": "BV13sL6zpEAQ",
+          "publishedAt": "2025-05-04"
+        },
+        {
+          "title": "探索印尼最发达城市雅加达 搭讪三个17岁妹子 交通建设刷新认知",
+          "url": "https://www.bilibili.com/video/BV1pDoTY3EKE",
+          "bvid": "BV1pDoTY3EKE",
+          "publishedAt": "2025-04-22"
+        }
+      ]
+    },
+    {
+      "id": "kota-kinabalu",
+      "name": "亚庇",
+      "lat": 5.9804,
+      "lng": 116.0735,
+      "videos": [
+        {
+          "title": "探秘亚庇周末夜市 绿色豆腐脑 红色鸡屁股 各种美食大开眼界",
+          "url": "https://www.bilibili.com/video/BV1XfpKz2EdC",
+          "bvid": "BV1XfpKz2EdC",
+          "publishedAt": "2025-09-30"
+        },
+        {
+          "title": "度假胜地？落日浆板？我好像被骗了 探索被中国人包围的亚庇",
+          "url": "https://www.bilibili.com/video/BV18KJRziEqD",
+          "bvid": "BV18KJRziEqD",
+          "publishedAt": "2025-09-25"
+        }
+      ]
+    },
+    {
+      "id": "vietnam",
+      "name": "越南",
+      "lat": 14.0583,
+      "lng": 108.2772,
+      "videos": [
+        {
+          "title": "在越南最大贫民窟的一天 彻底打破了我的固有认知",
+          "url": "https://www.bilibili.com/video/BV1Yg4y1j7pZ",
+          "bvid": "BV1Yg4y1j7pZ",
+          "publishedAt": "2023-05-06"
+        },
+        {
+          "title": "在越南小镇体验当地人庙会并被高中妹妹要电话",
+          "url": "https://www.bilibili.com/video/BV1mz4y1Y7Sv",
+          "bvid": "BV1mz4y1Y7Sv",
+          "publishedAt": "2023-05-05"
+        }
+      ]
+    },
+    {
+      "id": "egypt",
+      "name": "埃及",
+      "lat": 26.8206,
+      "lng": 30.8025,
+      "videos": [
+        {
+          "title": "到达埃及第一天 竟刷新了我对非洲国家的认知",
+          "url": "https://www.bilibili.com/video/BV13t421p7QH",
+          "bvid": "BV13t421p7QH",
+          "publishedAt": "2024-02-16"
+        }
+      ]
+    },
+    {
+      "id": "antalya",
+      "name": "安塔利亚",
+      "lat": 36.8969,
+      "lng": 30.7133,
+      "videos": [
+        {
+          "title": "帅小伙穷游土耳其海城安塔利亚 美女遍地 风景超美 度假天堂",
+          "url": "https://www.bilibili.com/video/BV1hdK3edEoE",
+          "bvid": "BV1hdK3edEoE",
+          "publishedAt": "2025-02-19"
+        }
+      ]
+    },
+    {
+      "id": "beijing",
+      "name": "北京",
+      "lat": 39.9042,
+      "lng": 116.4074,
+      "videos": [
+        {
+          "title": "探索北京最大城中村 268一天日结 15元住宿 12元自选餐 物价极低 满街躺平老哥 三和大神的理想老家",
+          "url": "https://www.bilibili.com/video/BV1EtpTzoEvj",
+          "bvid": "BV1EtpTzoEvj",
+          "publishedAt": "2025-09-17"
+        }
+      ]
+    },
+    {
+      "id": "chengdu",
+      "name": "成都",
+      "lat": 30.5728,
+      "lng": 104.0668,
+      "videos": [
+        {
+          "title": "挑战只用抖音团购在成都生活一天 请叫我薅羊毛之王！",
+          "url": "https://www.bilibili.com/video/BV1vE421N79b",
+          "bvid": "BV1vE421N79b",
+          "publishedAt": "2024-06-22"
+        }
+      ]
+    },
+    {
+      "id": "dali",
+      "name": "大理",
+      "lat": 25.6065,
+      "lng": 100.2676,
+      "videos": [
+        {
+          "title": "时隔7年再次来到大理 我环球旅行的第一站",
+          "url": "https://www.bilibili.com/video/BV1vb421H762",
+          "bvid": "BV1vb421H762",
+          "publishedAt": "2024-06-26"
+        }
+      ]
+    },
+    {
+      "id": "dili",
+      "name": "帝力",
+      "lat": -8.5569,
+      "lng": 125.5603,
+      "videos": [
+        {
+          "title": "探索世界上最\"落后\"的首都帝力 被便利店姐妹花搭讪 城市建设不如非洲 刷新认知",
+          "url": "https://www.bilibili.com/video/BV1r9ZwYoEPs",
+          "bvid": "BV1r9ZwYoEPs",
+          "publishedAt": "2025-04-04"
+        }
+      ]
+    },
+    {
+      "id": "dongguan",
+      "name": "东莞",
+      "lat": 23.0207,
+      "lng": 113.7518,
+      "videos": [
+        {
+          "title": "北京小伙勇闯东莞 30一晚挂壁房 6块钱挂壁面 小日子美滋滋",
+          "url": "https://www.bilibili.com/video/BV1fz421q7jz",
+          "bvid": "BV1fz421q7jz",
+          "publishedAt": "2024-07-04"
+        }
+      ]
+    },
+    {
+      "id": "emeishan",
+      "name": "峨眉山",
+      "lat": 29.5661,
+      "lng": 103.4545,
+      "videos": [
+        {
+          "title": "小伙挑战12kg重装夜爬峨眉山 太猛了 路人都惊呆了",
+          "url": "https://www.bilibili.com/video/BV1DS421d7Ft",
+          "bvid": "BV1DS421d7Ft",
+          "publishedAt": "2024-06-20"
+        }
+      ]
+    },
+    {
+      "id": "france",
+      "name": "法国",
+      "lat": 46.2276,
+      "lng": 2.2137,
+      "videos": [
+        {
+          "title": "法国人天天吃这个？我吃完狂窜3天 直接崩溃了！",
+          "url": "https://www.bilibili.com/video/BV1scMK6LEte",
+          "bvid": "BV1scMK6LEte",
+          "publishedAt": "2026-07-05"
+        }
+      ]
+    },
+    {
+      "id": "mt-fuji",
+      "name": "富士山",
+      "lat": 35.3606,
+      "lng": 138.7274,
+      "videos": [
+        {
+          "title": "中国小伙挑战乞丐装登顶富士山 闪电暴雨 危险重重 他能成功吗?",
+          "url": "https://www.bilibili.com/video/BV1o9sWenEQu",
+          "bvid": "BV1o9sWenEQu",
+          "publishedAt": "2024-08-27"
+        }
+      ]
+    },
+    {
+      "id": "kazakhstan",
+      "name": "哈萨克斯坦",
+      "lat": 48.0196,
+      "lng": 66.9237,
+      "videos": [
+        {
+          "title": "入境哈萨克斯坦的第一天 满街俄罗斯黑丝美女 狠狠心动了",
+          "url": "https://www.bilibili.com/video/BV1CQSXYQEsp",
+          "bvid": "BV1CQSXYQEsp",
+          "publishedAt": "2024-11-01"
+        }
+      ]
+    },
+    {
+      "id": "huashan",
+      "name": "华山",
+      "lat": 34.4739,
+      "lng": 110.085,
+      "videos": [
+        {
+          "title": "北京帅小伙挑战边卖士力架边爬华山 能回本吗 结局泪目",
+          "url": "https://www.bilibili.com/video/BV1f81uYVEbh",
+          "bvid": "BV1f81uYVEbh",
+          "publishedAt": "2024-10-28"
+        }
+      ]
+    },
+    {
+      "id": "kuala-lumpur",
+      "name": "吉隆坡",
+      "lat": 3.139,
+      "lng": 101.6869,
+      "videos": [
+        {
+          "title": "吉隆坡第一天 青旅上铺好像缅北李赛高 吓得我想直接回国",
+          "url": "https://www.bilibili.com/video/BV1qo4y1z7hX",
+          "bvid": "BV1qo4y1z7hX",
+          "publishedAt": "2023-03-05"
+        }
+      ]
+    },
+    {
+      "id": "giza-pyramids",
+      "name": "吉萨金字塔",
+      "lat": 29.9792,
+      "lng": 31.1342,
+      "videos": [
+        {
+          "title": "和外国女友探索埃及金字塔 被骗子坑的裤衩都没了",
+          "url": "https://www.bilibili.com/video/BV1wx4y1y7bR",
+          "bvid": "BV1wx4y1y7bR",
+          "publishedAt": "2024-02-20"
+        }
+      ]
+    },
+    {
+      "id": "cambodia",
+      "name": "柬埔寨",
+      "lat": 12.5657,
+      "lng": 104.991,
+      "videos": [
+        {
+          "title": "柬埔寨半夜闲逛 一不小心走到红灯区 我该怎么办？",
+          "url": "https://www.bilibili.com/video/BV18M4y1e7Ui",
+          "bvid": "BV18M4y1e7Ui",
+          "publishedAt": "2023-06-03"
+        }
+      ]
+    },
+    {
+      "id": "golden-triangle",
+      "name": "金三角",
+      "lat": 20.35,
+      "lng": 100.08,
+      "videos": [
+        {
+          "title": "帅小伙深入犯罪天堂金三角 黄赌毒盘踞的地带 现状究竟如何？",
+          "url": "https://www.bilibili.com/video/BV1ByQgB9EM5",
+          "bvid": "BV1ByQgB9EM5",
+          "publishedAt": "2026-04-17"
+        }
+      ]
+    },
+    {
+      "id": "kandovan",
+      "name": "坎多万",
+      "lat": 37.7833,
+      "lng": 46.2667,
+      "videos": [
+        {
+          "title": "帅小伙探索伊朗坎多万 千年来住在岩石屋里的人们 彻底刷新认知",
+          "url": "https://www.bilibili.com/video/BV1WcFveFEZQ",
+          "bvid": "BV1WcFveFEZQ",
+          "publishedAt": "2025-02-05"
+        }
+      ]
+    },
+    {
+      "id": "golden-triangle-sez",
+      "name": "老挝金三角特区",
+      "lat": 20.3593,
+      "lng": 100.0839,
+      "videos": [
+        {
+          "title": "黄赌毒园区电诈一条龙 深入老挝金三角特区 比电影恐怖100倍",
+          "url": "https://www.bilibili.com/video/BV1aCoWB8ESm",
+          "bvid": "BV1aCoWB8ESm",
+          "publishedAt": "2026-05-01"
+        }
+      ]
+    },
+    {
+      "id": "bangkok",
+      "name": "曼谷",
+      "lat": 13.7563,
+      "lng": 100.5018,
+      "videos": [
+        {
+          "title": "探索地震后的曼谷 高楼倒塌 建筑裂缝 数十人死亡 还适合去旅游吗？",
+          "url": "https://www.bilibili.com/video/BV1xjLEzEEbd",
+          "bvid": "BV1xjLEzEEbd",
+          "publishedAt": "2025-04-25"
+        }
+      ]
+    },
+    {
+      "id": "mumbai",
+      "name": "孟买",
+      "lat": 19.076,
+      "lng": 72.8777,
+      "videos": [
+        {
+          "title": "探索印度第一大城市孟买 竟然比恒河还脏 这里真配和上海比?",
+          "url": "https://www.bilibili.com/video/BV1t8iSBkEYY",
+          "bvid": "BV1t8iSBkEYY",
+          "publishedAt": "2026-01-12"
+        }
+      ]
+    },
+    {
+      "id": "naypyidaw",
+      "name": "内比都",
+      "lat": 19.7633,
+      "lng": 96.0785,
+      "videos": [
+        {
+          "title": "耗资40亿美元建造 20车道公路空到能起降飞机 内比都为何却成为“全球最大鬼城”？",
+          "url": "https://www.bilibili.com/video/BV13BdfBoE6t",
+          "bvid": "BV13BdfBoE6t",
+          "publishedAt": "2026-04-24"
+        }
+      ]
+    },
+    {
+      "id": "nepal",
+      "name": "尼泊尔",
+      "lat": 28.3949,
+      "lng": 84.124,
+      "videos": [
+        {
+          "title": "近距离拍摄印度教烧尸庙 烧尸体味道闻得我差点吐了",
+          "url": "https://www.bilibili.com/video/BV1s8411z7hd",
+          "bvid": "BV1s8411z7hd",
+          "publishedAt": "2023-08-29"
+        }
+      ]
+    },
+    {
+      "id": "nusa-penida",
+      "name": "佩妮达岛",
+      "lat": -8.7343,
+      "lng": 115.5411,
+      "videos": [
+        {
+          "title": "我来到了佩妮达岛 苹果壁纸 网红精灵坠崖 遍地帅哥美女 比想象中的还美",
+          "url": "https://www.bilibili.com/video/BV1Yuu7zkEkw",
+          "bvid": "BV1Yuu7zkEkw",
+          "publishedAt": "2025-07-23"
+        }
+      ]
+    },
+    {
+      "id": "akihabara",
+      "name": "秋叶原",
+      "lat": 35.6984,
+      "lng": 139.7731,
+      "videos": [
+        {
+          "title": "探访二次元圣地秋叶原 不止女仆和咖啡 神秘房间让我脸红心跳",
+          "url": "https://www.bilibili.com/video/BV1oisseQEvw",
+          "bvid": "BV1oisseQEvw",
+          "publishedAt": "2024-08-31"
+        }
+      ]
+    },
+    {
+      "id": "seoul",
+      "name": "首尔",
+      "lat": 37.5665,
+      "lng": 126.978,
+      "videos": [
+        {
+          "title": "首尔市中心3000韩元的自助火锅泡饭是什么样的？ 合人民币才15块 也太便宜了吧!",
+          "url": "https://www.bilibili.com/video/BV11eD8YfEhL",
+          "bvid": "BV11eD8YfEhL",
+          "publishedAt": "2024-11-05"
+        }
+      ]
+    },
+    {
+      "id": "surabaya",
+      "name": "泗水",
+      "lat": -7.2575,
+      "lng": 112.7521,
+      "videos": [
+        {
+          "title": "探索印尼第二大城市泗水 搭讪高中妹妹 城市建设不输上海 物价极低 刷新认知",
+          "url": "https://www.bilibili.com/video/BV1oHZwYUEMp",
+          "bvid": "BV1oHZwYUEMp",
+          "publishedAt": "2025-04-09"
+        }
+      ]
+    },
+    {
+      "id": "cebu",
+      "name": "宿务",
+      "lat": 10.3157,
+      "lng": 123.8854,
+      "videos": [
+        {
+          "title": "帅小伙抵达菲律宾第二大城市宿务 入住最便宜酒店 4平米挂壁房",
+          "url": "https://www.bilibili.com/video/BV1kSsozkEJq",
+          "bvid": "BV1kSsozkEJq",
+          "publishedAt": "2025-10-25"
+        }
+      ]
+    },
+    {
+      "id": "tashkent",
+      "name": "塔什干",
+      "lat": 41.2995,
+      "lng": 69.2401,
+      "videos": [
+        {
+          "title": "帅小伙深入中亚最大城市塔什干 美女遍地 物价极低 刷新认知的一天",
+          "url": "https://www.bilibili.com/video/BV1ikBeYoE31",
+          "bvid": "BV1ikBeYoE31",
+          "publishedAt": "2024-11-23"
+        }
+      ]
+    },
+    {
+      "id": "vang-vieng",
+      "name": "万荣",
+      "lat": 18.9235,
+      "lng": 102.4477,
+      "videos": [
+        {
+          "title": "探索老挝户外圣地万荣 体验全身按摩竟叫我脱光？脸都红了",
+          "url": "https://www.bilibili.com/video/BV1yqEizBE5D",
+          "bvid": "BV1yqEizBE5D",
+          "publishedAt": "2025-05-24"
+        }
+      ]
+    },
+    {
+      "id": "geylang",
+      "name": "芽笼",
+      "lat": 1.3143,
+      "lng": 103.8845,
+      "videos": [
+        {
+          "title": "亚洲唯一合法红灯区是什么样的？新加坡芽笼揭秘·牛车水·米其林海南鸡饭",
+          "url": "https://www.bilibili.com/video/BV1QPGRzHEM2",
+          "bvid": "BV1QPGRzHEM2",
+          "publishedAt": "2025-05-09"
+        }
+      ]
+    },
+    {
+      "id": "armenia",
+      "name": "亚美尼亚",
+      "lat": 40.0691,
+      "lng": 45.0382,
+      "videos": [
+        {
+          "title": "来亚美尼亚的第一天 被三个大学妹子搭讪 交通物价颠覆认知",
+          "url": "https://www.bilibili.com/video/BV1ww411P7cY",
+          "bvid": "BV1ww411P7cY",
+          "publishedAt": "2023-12-01"
+        }
+      ]
+    },
+    {
+      "id": "wadi-rum",
+      "name": "月亮谷",
+      "lat": 29.6312,
+      "lng": 35.4297,
+      "videos": [
+        {
+          "title": "世界上最像火星的地方 却处处都是坑 揭秘约旦月亮谷",
+          "url": "https://www.bilibili.com/video/BV1MG411m7yg",
+          "bvid": "BV1MG411m7yg",
+          "publishedAt": "2023-10-19"
+        }
+      ]
+    }
+  ],
+  "unresolved": [
+    {
+      "title": "世界上最短的地铁是什么样的？",
+      "bvid": "BV1pPSUYuEXv"
+    },
+    {
+      "title": "打卡全球最炫酷麦当劳 竟然建的像艘船？",
+      "bvid": "BV1qw411T7rG"
+    }
+  ]
+}

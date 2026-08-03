@@ -5,6 +5,7 @@ import creatorsJson from "../data/creators.json";
 import okPlacesJson from "../data/OK哥环球探海记/videos_places.json";
 import leerJoshPlacesJson from "../data/蕾儿乔什看世界/videos_places.json";
 import unlockJourneyPlacesJson from "../data/解锁之旅/videos_places.json";
+import noharaPlacesJson from "../data/野原新之助天下第一/videos_places.json";
 import type { Place, PlacesData } from "./types";
 
 const creatorData = [
@@ -19,6 +20,10 @@ const creatorData = [
   {
     ...creatorsJson[2],
     data: unlockJourneyPlacesJson as PlacesData,
+  },
+  {
+    ...creatorsJson[3],
+    data: noharaPlacesJson as PlacesData,
   },
 ];
 
