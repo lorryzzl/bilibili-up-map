@@ -2,7 +2,7 @@
 
 把 B 站 UP 主的视频标题拆成一张地图：他们去过哪里、拍过哪里、哪些城市和国家出现得最多，都可以在一个静态前端里直接看。
 
-这个项目现在支持多个 UP 主。页面顶部可以切换账号，地图会只展示当前 UP 主的数据。每个地点只放一个 marker；如果同一个地点有多条视频，鼠标悬停会在地点旁边展开列表，点击 marker 可以固定浮层，方便点开 B 站视频标题。
+这个项目现在支持多个 UP 主。页面顶部可以通过搜索下拉框切换 UP 主，地图会只展示当前 UP 主的数据。每个地点只放一个 marker；如果同一个地点有多条视频，鼠标悬停会在地点旁边展开列表，点击 marker 可以固定浮层，方便点开 B 站视频标题。
 
 ## 现在有什么
 
@@ -22,39 +22,60 @@
 
 数据不是实时请求 B 站。每个 UP 主都会先抓一次公开合集视频，保存成本地快照，然后前端只读取仓库里的 JSON。这样页面更稳定，也避免在浏览器里触发跨域或风控问题。
 
-## 怎么玩
+## 本地部署
 
-安装依赖：
+### 环境要求
+
+- [Node.js](https://nodejs.org/) 18 及以上（Vite 5 要求）
+- [pnpm](https://pnpm.io/)（项目使用 pnpm 管理依赖）
+- [git](https://git-scm.com/)
+
+### 获取代码
+
+```bash
+git clone https://github.com/lorryzzl/bilibili-up-map.git
+cd bilibili-up-map
+```
+
+### 安装依赖
 
 ```bash
 pnpm install
 ```
 
-启动本地开发：
+### 本地开发
 
 ```bash
 pnpm run dev
 ```
 
-构建生产版本：
+启动 Vite 开发服务器，默认地址为 `http://localhost:5173`，代码修改会热更新。
+
+### 生产构建与本地预览
 
 ```bash
 pnpm run build
+pnpm run preview
 ```
 
-校验所有数据：
+`build` 会把生产产物输出到 `dist/`；`preview` 会在 `http://127.0.0.1:4173` 本地预览生产版本。
+
+### 刷新数据（可选）
+
+仓库已内置每个 UP 主的数据快照，安装依赖后直接构建即可运行；需要重新抓取或重建数据时：
 
 ```bash
+# 重新抓取全部 UP 主的公开合集视频快照
+pnpm run fetch:data
+
+# 重新生成地点聚合数据（videos_places.json）
+pnpm run build:data
+
+# 校验所有数据
 pnpm run validate:data
 ```
 
-刷新全部 UP 主数据：
-
-```bash
-pnpm run fetch:data
-```
-
-单独刷新某个 UP 主：
+也可以单独刷新某个 UP 主，例如：
 
 ```bash
 pnpm run fetch:ok
@@ -62,6 +83,20 @@ pnpm run fetch:leer-josh
 pnpm run fetch:up-3537104881584977
 pnpm run fetch:up-267083972
 ```
+
+注意：页面运行需要联网加载高德地图瓦片和 B 站视频封面；抓取数据需要能访问 B 站接口的网络环境。
+
+### 发布到 GitHub
+
+```bash
+git init
+git add .
+git commit -m "init"
+git remote add origin https://github.com/<你的用户名>/bilibili-up-map.git
+git push -u origin main
+```
+
+`node_modules/`、`dist/` 等目录已在 `.gitignore` 中，不会被提交。
 
 ## 地点怎么抽出来
 
