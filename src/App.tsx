@@ -3,6 +3,8 @@ import type { Map as LeafletMap } from "leaflet";
 import { divIcon, LatLngBoundsExpression } from "leaflet";
 import { MapContainer, Marker, Popup, TileLayer, useMap } from "react-leaflet";
 import MarkerClusterGroup from "./MarkerCluster";
+import CreatorSelect from "./CreatorSelect";
+import { wgs84ToGcj02 } from "./geo";
 import creatorsJson from "../data/creators.json";
 import okPlacesJson from "../data/OK哥环球探海记/videos_places.json";
 import leerJoshPlacesJson from "../data/蕾儿乔什看世界/videos_places.json";
@@ -36,7 +38,10 @@ function getBounds(places: Place[]): LatLngBoundsExpression {
       [85, 180],
     ];
   }
-  return places.map((place) => [place.lat, place.lng]);
+  return places.map((place) => {
+    const point = wgs84ToGcj02(place.lat, place.lng);
+    return [point.lat, point.lng];
+  });
 }
 
 function markerIcon(place: Place, isActive: boolean, isPinned: boolean) {
@@ -47,6 +52,11 @@ function markerIcon(place: Place, isActive: boolean, isPinned: boolean) {
     iconSize: [size, size],
     iconAnchor: [size / 2, size / 2],
   });
+}
+
+function toMapCoords(place: Place): [number, number] {
+  const point = wgs84ToGcj02(place.lat, place.lng);
+  return [point.lat, point.lng];
 }
 
 function formatDuration(seconds?: number): string {
@@ -85,6 +95,18 @@ function App() {
 
   const selectedCreator = creatorData.find((creator) => creator.id === selectedCreatorId) ?? creatorData[0];
   const data = selectedCreator.data;
+
+  const creatorOptions = useMemo(
+    () =>
+      creatorData.map((creator) => ({
+        id: creator.id,
+        name: creator.name,
+        mid: creator.mid,
+        videoCount: creator.data.source.totalVideos,
+        placeCount: creator.data.places.length,
+      })),
+    [],
+  );
 
   const years = useMemo(() => {
     const set = new Set<string>();
@@ -135,7 +157,8 @@ function App() {
   function focusPlace(place: Place) {
     const map = mapRef.current;
     if (map) {
-      map.flyTo([place.lat, place.lng], Math.max(map.getZoom(), 8), { duration: 0.7 });
+      const [focusLat, focusLng] = toMapCoords(place);
+      map.flyTo([focusLat, focusLng], Math.max(map.getZoom(), 8), { duration: 0.7 });
     }
     setHoveredPlaceId(null);
     setPinnedPlaceId(place.id);
@@ -152,18 +175,7 @@ function App() {
               <p className="eyebrow">Bilibili / {selectedCreator.name}</p>
               <h1>B站UP主们的世界地图</h1>
             </div>
-            <div className="creator-switch" aria-label="选择 UP 主">
-              {creatorData.map((creator) => (
-                <button
-                  key={creator.id}
-                  type="button"
-                  className={creator.id === selectedCreator.id ? "is-selected" : ""}
-                  onClick={() => selectCreator(creator.id)}
-                >
-                  {creator.name}
-                </button>
-              ))}
-            </div>
+            <CreatorSelect creators={creatorOptions} selectedId={selectedCreatorId} onSelect={selectCreator} />
             <div className="stats" aria-label="数据统计">
               <span>{totalVideos} 条视频</span>
               <span>{places.length} 个地点</span>
@@ -235,12 +247,15 @@ function App() {
               [85, 180],
             ]}
             minZoom={2}
+            maxZoom={18}
             zoomControl={false}
             scrollWheelZoom
           >
             <TileLayer
-              attribution='&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'
-              url="https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png"
+              attribution='&copy; <a href="https://www.amap.com/">高德地图</a>'
+              url="https://webrd0{s}.is.autonavi.com/appmaptile?lang=zh_cn&size=1&scale=1&style=8&x={x}&y={y}&z={z}"
+              subdomains="1234"
+              maxNativeZoom={18}
             />
             <MapReady onReady={handleMapReady} />
             <MarkerClusterGroup
@@ -255,7 +270,7 @@ function App() {
                 return (
                   <Marker
                     key={place.id}
-                    position={[place.lat, place.lng]}
+                    position={toMapCoords(place)}
                     icon={markerIcon(place, placeIsActive, placeIsPinned)}
                     ref={(marker) => {
                       if (marker) {
@@ -310,7 +325,7 @@ function App() {
                             <li key={video.bvid}>
                               <a className="video-row" href={video.url} target="_blank" rel="noreferrer">
                                 {video.cover ? (
-                                  <img className="video-cover" src={video.cover} alt="" loading="lazy" />
+                                  <img className="video-cover" src={video.cover} alt="" referrerPolicy="no-referrer" />
                                 ) : (
                                   <span className="video-cover video-cover-placeholder">▶</span>
                                 )}
