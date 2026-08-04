@@ -201,6 +201,10 @@ async function main() {
       url: `https://www.bilibili.com/video/${video.bvid}`,
       bvid: video.bvid,
       publishedAt: toDateString(video.created ?? video.pubdate ?? video.ctime),
+      ...(video.pic ? { cover: video.pic.replace(/^http:\/\//, "https://") } : {}),
+      ...(video.duration ? { duration: video.duration } : {}),
+      ...(video.stat?.view != null ? { views: video.stat.view } : {}),
+      ...(video.source_collection?.title ? { collection: video.source_collection.title } : {}),
     });
   }
 

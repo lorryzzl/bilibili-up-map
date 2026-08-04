@@ -1,6 +1,8 @@
-import { useState } from "react";
+import { useCallback, useEffect, useMemo, useRef, useState } from "react";
+import type { Map as LeafletMap } from "leaflet";
 import { divIcon, LatLngBoundsExpression } from "leaflet";
-import { MapContainer, Marker, Popup, TileLayer } from "react-leaflet";
+import { MapContainer, Marker, Popup, TileLayer, useMap } from "react-leaflet";
+import MarkerClusterGroup from "./MarkerCluster";
 import creatorsJson from "../data/creators.json";
 import okPlacesJson from "../data/OK哥环球探海记/videos_places.json";
 import leerJoshPlacesJson from "../data/蕾儿乔什看世界/videos_places.json";
@@ -28,6 +30,12 @@ const creatorData = [
 ];
 
 function getBounds(places: Place[]): LatLngBoundsExpression {
+  if (places.length === 0) {
+    return [
+      [-85, -180],
+      [85, 180],
+    ];
+  }
   return places.map((place) => [place.lat, place.lng]);
 }
 
@@ -41,49 +49,183 @@ function markerIcon(place: Place, isActive: boolean, isPinned: boolean) {
   });
 }
 
+function formatDuration(seconds?: number): string {
+  if (!seconds || seconds <= 0) return "";
+  const hours = Math.floor(seconds / 3600);
+  const minutes = Math.floor((seconds % 3600) / 60);
+  const secs = seconds % 60;
+  const mm = String(minutes).padStart(2, "0");
+  const ss = String(secs).padStart(2, "0");
+  return hours > 0 ? `${hours}:${mm}:${ss}` : `${minutes}:${ss}`;
+}
+
+function formatViews(views?: number): string {
+  if (views == null) return "";
+  return views >= 10000 ? `${(views / 10000).toFixed(1)}万` : String(views);
+}
+
+function MapReady({ onReady }: { onReady: (map: LeafletMap) => void }) {
+  const map = useMap();
+  useEffect(() => {
+    onReady(map);
+  }, [map, onReady]);
+  return null;
+}
+
 function App() {
   const [selectedCreatorId, setSelectedCreatorId] = useState(creatorData[0].id);
   const [hoveredPlaceId, setHoveredPlaceId] = useState<string | null>(null);
   const [pinnedPlaceId, setPinnedPlaceId] = useState<string | null>(null);
+  const [activePlaceId, setActivePlaceId] = useState<string | null>(null);
+  const [selectedYear, setSelectedYear] = useState<string>("all");
+  const [sidebarOpen, setSidebarOpen] = useState(true);
+
+  const mapRef = useRef<LeafletMap | null>(null);
+  const markerRefs = useRef<Record<string, { openPopup: () => void }>>({});
+
   const selectedCreator = creatorData.find((creator) => creator.id === selectedCreatorId) ?? creatorData[0];
   const data = selectedCreator.data;
-  const places = data.places;
+
+  const years = useMemo(() => {
+    const set = new Set<string>();
+    for (const place of data.places) {
+      for (const video of place.videos) {
+        set.add(video.publishedAt.slice(0, 4));
+      }
+    }
+    return [...set].sort().reverse();
+  }, [data]);
+
+  const places = useMemo(() => {
+    if (selectedYear === "all") return data.places;
+    return data.places
+      .map((place) => ({
+        ...place,
+        videos: place.videos.filter((video) => video.publishedAt.startsWith(selectedYear)),
+      }))
+      .filter((place) => place.videos.length > 0);
+  }, [data, selectedYear]);
+
   const totalVideos = places.reduce((sum, place) => sum + place.videos.length, 0);
   const bounds = getBounds(places);
 
-  function selectCreator(id: string) {
-    setSelectedCreatorId(id);
+  const handleMapReady = useCallback((map: LeafletMap) => {
+    mapRef.current = map;
+  }, []);
+
+  function resetViewState() {
     setHoveredPlaceId(null);
     setPinnedPlaceId(null);
+    setActivePlaceId(null);
+  }
+
+  function selectCreator(id: string) {
+    if (id === selectedCreatorId) return;
+    setSelectedCreatorId(id);
+    setSelectedYear("all");
+    markerRefs.current = {};
+    resetViewState();
+  }
+
+  function selectYear(year: string) {
+    setSelectedYear(year);
+    resetViewState();
+  }
+
+  function focusPlace(place: Place) {
+    const map = mapRef.current;
+    if (map) {
+      map.flyTo([place.lat, place.lng], Math.max(map.getZoom(), 8), { duration: 0.7 });
+    }
+    setHoveredPlaceId(null);
+    setPinnedPlaceId(place.id);
+    setActivePlaceId(place.id);
+    window.setTimeout(() => markerRefs.current[place.id]?.openPopup(), 500);
   }
 
   return (
     <main className="app-shell">
-      <section className="map-stage" aria-label={`${selectedCreator.name}视频地图`}>
-        <div className="map-heading">
-          <div>
-            <p className="eyebrow">Bilibili / {selectedCreator.name}</p>
-            <h1>视频地点地图</h1>
+      <section className="map-stage" aria-label={`${selectedCreator.name} 视频地图`}>
+        <header className="map-heading">
+          <div className="map-heading-row">
+            <div className="map-title">
+              <p className="eyebrow">Bilibili / {selectedCreator.name}</p>
+              <h1>B站UP主们的世界地图</h1>
+            </div>
+            <div className="creator-switch" aria-label="选择 UP 主">
+              {creatorData.map((creator) => (
+                <button
+                  key={creator.id}
+                  type="button"
+                  className={creator.id === selectedCreator.id ? "is-selected" : ""}
+                  onClick={() => selectCreator(creator.id)}
+                >
+                  {creator.name}
+                </button>
+              ))}
+            </div>
+            <div className="stats" aria-label="数据统计">
+              <span>{totalVideos} 条视频</span>
+              <span>{places.length} 个地点</span>
+              <span>快照 {data.source.fetchedAt.slice(0, 10)}</span>
+            </div>
           </div>
-          <div className="creator-switch" aria-label="选择 UP 主">
-            {creatorData.map((creator) => (
+          <div className="year-filter" aria-label="按年份筛选">
+            <span className="year-label">年份</span>
+            <button
+              type="button"
+              className={selectedYear === "all" ? "is-selected" : ""}
+              onClick={() => selectYear("all")}
+            >
+              全部
+            </button>
+            {years.map((year) => (
               <button
-                key={creator.id}
+                key={year}
                 type="button"
-                className={creator.id === selectedCreator.id ? "is-selected" : ""}
-                onClick={() => selectCreator(creator.id)}
+                className={selectedYear === year ? "is-selected" : ""}
+                onClick={() => selectYear(year)}
               >
-                {creator.name}
+                {year}
               </button>
             ))}
           </div>
-          <div className="stats" aria-label="数据统计">
-            <span>{totalVideos} 条视频</span>
-            <span>{places.length} 个地点</span>
-            <span>{data.source.fetchedAt.slice(0, 10)}</span>
-          </div>
-        </div>
+        </header>
         <div className="map-wrap">
+          {!sidebarOpen && (
+            <button
+              type="button"
+              className="sidebar-toggle"
+              onClick={() => setSidebarOpen(true)}
+            >
+              地点列表
+            </button>
+          )}
+          <aside className={`place-sidebar${sidebarOpen ? "" : " is-collapsed"}`} aria-label="地点列表">
+            <div className="sidebar-head">
+              <div>
+                <h2>地点列表</h2>
+                <p>{places.length} 个地点 · {totalVideos} 条视频</p>
+              </div>
+              <button type="button" className="sidebar-close" onClick={() => setSidebarOpen(false)} aria-label="收起地点列表">
+                ×
+              </button>
+            </div>
+            <ol className="sidebar-list">
+              {places.map((place) => (
+                <li key={place.id}>
+                  <button
+                    type="button"
+                    className={activePlaceId === place.id ? "is-active" : ""}
+                    onClick={() => focusPlace(place)}
+                  >
+                    <span className="place-count">{place.videos.length}</span>
+                    <span className="place-name">{place.name}</span>
+                  </button>
+                </li>
+              ))}
+            </ol>
+          </aside>
           <MapContainer
             key={selectedCreator.id}
             className="map"
@@ -100,66 +242,97 @@ function App() {
               attribution='&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'
               url="https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png"
             />
-            {places.map((place) => {
-              const placeIsPinned = pinnedPlaceId === place.id;
-              const placeIsActive = placeIsPinned || hoveredPlaceId === place.id;
-              return (
-                <Marker
-                  key={place.id}
-                  position={[place.lat, place.lng]}
-                  icon={markerIcon(place, placeIsActive, placeIsPinned)}
-                  eventHandlers={{
-                    mouseover: (event) => {
-                      if (!pinnedPlaceId) {
-                        setHoveredPlaceId(place.id);
-                        event.target.openPopup();
+            <MapReady onReady={handleMapReady} />
+            <MarkerClusterGroup
+              showCoverageOnHover={false}
+              spiderfyOnMaxZoom
+              maxClusterRadius={44}
+              disableClusteringAtZoom={7}
+            >
+              {places.map((place) => {
+                const placeIsPinned = pinnedPlaceId === place.id;
+                const placeIsActive = placeIsPinned || hoveredPlaceId === place.id;
+                return (
+                  <Marker
+                    key={place.id}
+                    position={[place.lat, place.lng]}
+                    icon={markerIcon(place, placeIsActive, placeIsPinned)}
+                    ref={(marker) => {
+                      if (marker) {
+                        markerRefs.current[place.id] = marker;
+                      } else {
+                        delete markerRefs.current[place.id];
                       }
-                    },
-                    mouseout: (event) => {
-                      if (pinnedPlaceId !== place.id) {
-                        setHoveredPlaceId(null);
-                        event.target.closePopup();
-                      }
-                    },
-                    click: (event) => {
-                      event.originalEvent.stopPropagation();
-                      if (pinnedPlaceId === place.id) {
-                        setPinnedPlaceId(null);
-                        setHoveredPlaceId(null);
-                        event.target.closePopup();
-                        return;
-                      }
+                    }}
+                    eventHandlers={{
+                      mouseover: (event) => {
+                        if (!pinnedPlaceId) {
+                          setHoveredPlaceId(place.id);
+                          setActivePlaceId(place.id);
+                          event.target.openPopup();
+                        }
+                      },
+                      mouseout: (event) => {
+                        if (pinnedPlaceId !== place.id) {
+                          setHoveredPlaceId(null);
+                          setActivePlaceId(null);
+                          event.target.closePopup();
+                        }
+                      },
+                      click: (event) => {
+                        event.originalEvent.stopPropagation();
+                        if (pinnedPlaceId === place.id) {
+                          setPinnedPlaceId(null);
+                          setHoveredPlaceId(null);
+                          setActivePlaceId(null);
+                          event.target.closePopup();
+                          return;
+                        }
 
-                      setHoveredPlaceId(null);
-                      setPinnedPlaceId(place.id);
-                      event.target.openPopup();
-                    },
-                  }}
-                >
-                  <Popup className="video-popup" closeButton={false} autoPan={false}>
-                    <article>
-                      <header>
-                        <div>
-                          <p>{placeIsPinned ? "已固定" : "预览"}</p>
-                          <h2>{place.name}</h2>
-                        </div>
-                        <strong>{place.videos.length}</strong>
-                      </header>
-                      <ol>
-                        {place.videos.map((video) => (
-                          <li key={video.bvid}>
-                            <a href={video.url} target="_blank" rel="noreferrer">
-                              {video.title}
-                            </a>
-                            <time dateTime={video.publishedAt}>{video.publishedAt}</time>
-                          </li>
-                        ))}
-                      </ol>
-                    </article>
-                  </Popup>
-                </Marker>
-              );
-            })}
+                        setHoveredPlaceId(null);
+                        setPinnedPlaceId(place.id);
+                        setActivePlaceId(place.id);
+                        event.target.openPopup();
+                      },
+                    }}
+                  >
+                    <Popup className="video-popup" closeButton={false} autoPan={false}>
+                      <article>
+                        <header>
+                          <div>
+                            <p>{placeIsPinned ? "已固定" : "预览"}</p>
+                            <h2>{place.name}</h2>
+                          </div>
+                          <strong>{place.videos.length}</strong>
+                        </header>
+                        <ol>
+                          {place.videos.map((video) => (
+                            <li key={video.bvid}>
+                              <a className="video-row" href={video.url} target="_blank" rel="noreferrer">
+                                {video.cover ? (
+                                  <img className="video-cover" src={video.cover} alt="" loading="lazy" />
+                                ) : (
+                                  <span className="video-cover video-cover-placeholder">▶</span>
+                                )}
+                                <span className="video-main">
+                                  <span className="video-title">{video.title}</span>
+                                  <span className="video-meta">
+                                    {video.collection ? <em className="video-tag">{video.collection}</em> : null}
+                                    {video.duration ? <span>{formatDuration(video.duration)}</span> : null}
+                                    {video.views != null ? <span>{formatViews(video.views)} 播放</span> : null}
+                                    <time dateTime={video.publishedAt}>{video.publishedAt}</time>
+                                  </span>
+                                </span>
+                              </a>
+                            </li>
+                          ))}
+                        </ol>
+                      </article>
+                    </Popup>
+                  </Marker>
+                );
+              })}
+            </MarkerClusterGroup>
           </MapContainer>
         </div>
       </section>

@@ -7,7 +7,7 @@
     "seasonVideos": 89,
     "sourceMode": "seasons_only",
     "partialSeasons": [],
-    "transformedAt": "2026-07-04T18:01:00.124Z",
+    "transformedAt": "2026-08-04T00:41:08.905Z",
     "totalVideos": 89,
     "mappedVideos": 41,
     "unresolvedVideos": 48
@@ -23,13 +23,21 @@
           "title": "一年之后还有谁？重返欧塞尔青训",
           "url": "https://www.bilibili.com/video/BV1wAV56yEru",
           "bvid": "BV1wAV56yEru",
-          "publishedAt": "2026-06-01"
+          "publishedAt": "2026-06-01",
+          "cover": "https://i0.hdslb.com/bfs/archive/56dd46878ca85dfe06fe984c6a0f8e761d85f53e.jpg",
+          "duration": 1448,
+          "views": 26989,
+          "collection": "《解锁之旅》— 第4季"
         },
         {
           "title": "解锁欧塞尔！小城中的竞争与淘汰",
           "url": "https://www.bilibili.com/video/BV1ZeQzYCEbr",
           "bvid": "BV1ZeQzYCEbr",
-          "publishedAt": "2025-04-01"
+          "publishedAt": "2025-04-01",
+          "cover": "https://i1.hdslb.com/bfs/archive/0969c74b1f9b583cd157a4e0d023877dd6164696.jpg",
+          "duration": 3486,
+          "views": 90648,
+          "collection": "《解锁之旅》 — 第3季"
         }
       ]
     },
@@ -43,13 +51,21 @@
           "title": "解锁中超申花深圳！当争冠遇到保级",
           "url": "https://www.bilibili.com/video/BV1iRSGYtEYA",
           "bvid": "BV1iRSGYtEYA",
-          "publishedAt": "2024-10-31"
+          "publishedAt": "2024-10-31",
+          "cover": "https://i1.hdslb.com/bfs/archive/d45e3c2d03e124049f6db4fe0557ef9282bcfd77.jpg",
+          "duration": 2062,
+          "views": 65226,
+          "collection": "《解锁之旅》 — 第2季"
         },
         {
           "title": "解锁深圳中超降级！挣扎太久后的解脱",
           "url": "https://www.bilibili.com/video/BV1aC4y1U7DT",
           "bvid": "BV1aC4y1U7DT",
-          "publishedAt": "2023-11-08"
+          "publishedAt": "2023-11-08",
+          "cover": "https://i2.hdslb.com/bfs/archive/8d8124ec68357e45ad2f4ca4f5089ddc56868635.jpg",
+          "duration": 2506,
+          "views": 61582,
+          "collection": "《解锁之旅》 — 第1季"
         }
       ]
     },
@@ -63,13 +79,21 @@
           "title": "解锁西甲瓦伦西亚！百年球场里的历史碎片",
           "url": "https://www.bilibili.com/video/BV1Q2oPYjEyf",
           "bvid": "BV1Q2oPYjEyf",
-          "publishedAt": "2025-04-17"
+          "publishedAt": "2025-04-17",
+          "cover": "https://i0.hdslb.com/bfs/archive/01a027ca71686d29f26157e16501bbae7ed47020.jpg",
+          "duration": 2336,
+          "views": 28023,
+          "collection": "《解锁之旅》 — 第3季"
         },
         {
           "title": "解锁安德雷斯！和瓦伦西亚的青训底蕴",
           "url": "https://www.bilibili.com/video/BV1FjdWY1ECo",
           "bvid": "BV1FjdWY1ECo",
-          "publishedAt": "2025-04-09"
+          "publishedAt": "2025-04-09",
+          "cover": "https://i2.hdslb.com/bfs/archive/45efbc4fa154523644d30158e5a3c94bda582f3b.jpg",
+          "duration": 3030,
+          "views": 54329,
+          "collection": "《解锁之旅》 — 第3季"
         }
       ]
     },
@@ -83,13 +107,21 @@
           "title": "解锁长春中冠！烟花浪漫和职业悲欢",
           "url": "https://www.bilibili.com/video/BV1Gw41127nn",
           "bvid": "BV1Gw41127nn",
-          "publishedAt": "2023-10-03"
+          "publishedAt": "2023-10-03",
+          "cover": "https://i0.hdslb.com/bfs/archive/086f33f4806883e18cdb6636363acbe5e7fe2795.jpg",
+          "duration": 1738,
+          "views": 46992,
+          "collection": "《解锁之旅》 — 第1季"
         },
         {
           "title": "解锁亚泰基地！杨昊试训亚泰U-13梯队",
           "url": "https://www.bilibili.com/video/BV1S8411v7D4",
           "bvid": "BV1S8411v7D4",
-          "publishedAt": "2023-09-20"
+          "publishedAt": "2023-09-20",
+          "cover": "https://i1.hdslb.com/bfs/archive/defccc0968e41eb0b4d9e1d0fa7ed57c32dd18a4.jpg",
+          "duration": 2160,
+          "views": 115904,
+          "collection": "《解锁之旅》 — 第1季"
         }
       ]
     },
@@ -103,7 +135,11 @@
           "title": "解锁阿那亚大师赛！解锁FC夺冠之旅",
           "url": "https://www.bilibili.com/video/BV18U411U7D2",
           "bvid": "BV18U411U7D2",
-          "publishedAt": "2024-07-24"
+          "publishedAt": "2024-07-24",
+          "cover": "https://i0.hdslb.com/bfs/archive/ce3262c4954cb7e7b1669449dda3c03d52899c8e.jpg",
+          "duration": 3580,
+          "views": 151352,
+          "collection": "《解锁之旅》 — 第2季"
         }
       ]
     },
@@ -117,7 +153,11 @@
           "title": "解锁法甲巴黎！从顶级俱乐部开始探索欧洲足球",
           "url": "https://www.bilibili.com/video/BV1iARjY7E6b",
           "bvid": "BV1iARjY7E6b",
-          "publishedAt": "2025-03-11"
+          "publishedAt": "2025-03-11",
+          "cover": "https://i2.hdslb.com/bfs/archive/d7e79776076c55f62061b77a48f25b99af7a0443.jpg",
+          "duration": 3018,
+          "views": 314256,
+          "collection": "《解锁之旅》 — 第3季"
         }
       ]
     },
@@ -131,7 +171,11 @@
           "title": "解锁巴塞罗那德比！保级与争冠的交锋",
           "url": "https://www.bilibili.com/video/BV1VftzzWE73",
           "bvid": "BV1VftzzWE73",
-          "publishedAt": "2025-08-08"
+          "publishedAt": "2025-08-08",
+          "cover": "https://i1.hdslb.com/bfs/archive/780293e33de205d0a17535acab6fe179f9715a77.jpg",
+          "duration": 2857,
+          "views": 81447,
+          "collection": "《解锁之旅》 — 第3季"
         }
       ]
     },
@@ -145,7 +189,11 @@
           "title": "北京孩子做梦都想踢的足球赛事，这一踢就跨越了40年…",
           "url": "https://www.bilibili.com/video/BV1M841197XE",
           "bvid": "BV1M841197XE",
-          "publishedAt": "2023-08-15"
+          "publishedAt": "2023-08-15",
+          "cover": "https://i1.hdslb.com/bfs/archive/a4f1de94f5e71610ebb600f99dcece5f6065824c.jpg",
+          "duration": 1239,
+          "views": 68133,
+          "collection": "《解锁之旅》 — 第1季"
         }
       ]
     },
@@ -159,7 +207,11 @@
           "title": "解锁新工体首场京沪大战！当杨昊现场听到国安队歌…",
           "url": "https://www.bilibili.com/video/BV1B8411Q7zZ",
           "bvid": "BV1B8411Q7zZ",
-          "publishedAt": "2023-08-22"
+          "publishedAt": "2023-08-22",
+          "cover": "https://i2.hdslb.com/bfs/archive/fe49ef859d0c94a070d9d86610589a1eba536bf6.jpg",
+          "duration": 3236,
+          "views": 786882,
+          "collection": "《解锁之旅》 — 第1季"
         }
       ]
     },
@@ -173,7 +225,11 @@
           "title": "解锁沧州中超！辽帅对决和故人相见",
           "url": "https://www.bilibili.com/video/BV1uH4y1K7YB",
           "bvid": "BV1uH4y1K7YB",
-          "publishedAt": "2024-04-16"
+          "publishedAt": "2024-04-16",
+          "cover": "https://i2.hdslb.com/bfs/archive/2e767e43a270da113653d53de550068f18b35946.jpg",
+          "duration": 2442,
+          "views": 55297,
+          "collection": "《解锁之旅》 — 第2季"
         }
       ]
     },
@@ -187,7 +243,11 @@
           "title": "解锁成都中超！凤凰山的乐与路",
           "url": "https://www.bilibili.com/video/BV1sgD4YUEQG",
           "bvid": "BV1sgD4YUEQG",
-          "publishedAt": "2024-11-05"
+          "publishedAt": "2024-11-05",
+          "cover": "https://i1.hdslb.com/bfs/archive/cbd155526b12caf34a9b2ea5c1da84d27735060f.jpg",
+          "duration": 2235,
+          "views": 71787,
+          "collection": "《解锁之旅》 — 第2季"
         }
       ]
     },
@@ -201,7 +261,11 @@
           "title": "解锁开放场大连站！一个主教练的首秀和下课",
           "url": "https://www.bilibili.com/video/BV1Yk2LYpENa",
           "bvid": "BV1Yk2LYpENa",
-          "publishedAt": "2024-10-08"
+          "publishedAt": "2024-10-08",
+          "cover": "https://i0.hdslb.com/bfs/archive/11eb05884ec16167be91b8312c1ecff3cf5fcc01.jpg",
+          "duration": 1739,
+          "views": 44688,
+          "collection": "《解锁之旅》 — 第2季"
         }
       ]
     },
@@ -215,7 +279,11 @@
           "title": "解锁吴澄舒和王妍雯！与第戎女足一同艰难生存",
           "url": "https://www.bilibili.com/video/BV1zcHrzJENJ",
           "bvid": "BV1zcHrzJENJ",
-          "publishedAt": "2025-09-15"
+          "publishedAt": "2025-09-15",
+          "cover": "https://i1.hdslb.com/bfs/archive/f923a12e9a907c37ae21463a81a735f8c5b5f293.jpg",
+          "duration": 2303,
+          "views": 47943,
+          "collection": "《解锁之旅》 — 第3季"
         }
       ]
     },
@@ -229,7 +297,11 @@
           "title": "解锁甘南足球！触碰职业赛场的草根球队",
           "url": "https://www.bilibili.com/video/BV1zt421G7HB",
           "bvid": "BV1zt421G7HB",
-          "publishedAt": "2024-03-25"
+          "publishedAt": "2024-03-25",
+          "cover": "https://i0.hdslb.com/bfs/archive/a3be995142fa3eb4e39114a7976e0aeabb57d62b.jpg",
+          "duration": 3058,
+          "views": 58703,
+          "collection": "《解锁之旅》 — 第2季"
         }
       ]
     },
@@ -243,7 +315,11 @@
           "title": "解锁广西足协杯！感受烟火气与生活味",
           "url": "https://www.bilibili.com/video/BV16M4m1o7gg",
           "bvid": "BV16M4m1o7gg",
-          "publishedAt": "2024-04-30"
+          "publishedAt": "2024-04-30",
+          "cover": "https://i1.hdslb.com/bfs/archive/018d1adf70d3ee52aa2834cd5f15c2a9417d4083.jpg",
+          "duration": 3231,
+          "views": 52015,
+          "collection": "《解锁之旅》 — 第2季"
         }
       ]
     },
@@ -257,7 +333,11 @@
           "title": "解锁河南中超！一家足球俱乐部的30岁生日",
           "url": "https://www.bilibili.com/video/BV1DYxnewEDP",
           "bvid": "BV1DYxnewEDP",
-          "publishedAt": "2024-09-27"
+          "publishedAt": "2024-09-27",
+          "cover": "https://i0.hdslb.com/bfs/archive/018dbe1b401666e378d88da882c3cca68e2b8a13.jpg",
+          "duration": 3566,
+          "views": 79064,
+          "collection": "《解锁之旅》 — 第2季"
         }
       ]
     },
@@ -271,7 +351,11 @@
           "title": "解锁黑龙江中甲！一切都随缘，一切靠自愈。",
           "url": "https://www.bilibili.com/video/BV1rp4y1F7mY",
           "bvid": "BV1rp4y1F7mY",
-          "publishedAt": "2023-09-26"
+          "publishedAt": "2023-09-26",
+          "cover": "https://i1.hdslb.com/bfs/archive/9247379c2b1b37cf097b3a75b9877eefc2258ae0.jpg",
+          "duration": 2391,
+          "views": 69304,
+          "collection": "《解锁之旅》 — 第1季"
         }
       ]
     },
@@ -285,7 +369,11 @@
           "title": "解锁湖南湘成女足！山中待放的小花",
           "url": "https://www.bilibili.com/video/BV1qswkeCES4",
           "bvid": "BV1qswkeCES4",
-          "publishedAt": "2025-01-20"
+          "publishedAt": "2025-01-20",
+          "cover": "https://i0.hdslb.com/bfs/archive/39fd9b19c6724a9c3b58f62bfdb4bcb3c46f8e3c.jpg",
+          "duration": 3274,
+          "views": 121769,
+          "collection": "《解锁之旅》 — 第3季"
         }
       ]
     },
@@ -299,7 +387,11 @@
           "title": "解锁刘邵子洋！从拜仁到霍恩的留洋之路",
           "url": "https://www.bilibili.com/video/BV1och9zgESM",
           "bvid": "BV1och9zgESM",
-          "publishedAt": "2025-09-08"
+          "publishedAt": "2025-09-08",
+          "cover": "https://i0.hdslb.com/bfs/archive/a4aadb802d3c75b257b60685a1d8a03ffcbe6110.jpg",
+          "duration": 2075,
+          "views": 94224,
+          "collection": "《解锁之旅》 — 第3季"
         }
       ]
     },
@@ -313,7 +405,11 @@
           "title": "解锁亚洲杯！从卡塔尔开始第二季",
           "url": "https://www.bilibili.com/video/BV14a4y1k7v5",
           "bvid": "BV14a4y1k7v5",
-          "publishedAt": "2024-01-23"
+          "publishedAt": "2024-01-23",
+          "cover": "https://i0.hdslb.com/bfs/archive/7f4e1bca5edf0f422573fd52158f6ec1a5ca5ec7.jpg",
+          "duration": 3031,
+          "views": 257297,
+          "collection": "《解锁之旅》 — 第2季"
         }
       ]
     },
@@ -327,7 +423,11 @@
           "title": "解锁廊坊中冠！青年军vs学生军：6比0之后的更衣室",
           "url": "https://www.bilibili.com/video/BV1UH4y1D7Vo",
           "bvid": "BV1UH4y1D7Vo",
-          "publishedAt": "2023-09-12"
+          "publishedAt": "2023-09-12",
+          "cover": "https://i0.hdslb.com/bfs/archive/623bbf193bcaaf96310d282e7238fc2e7dea8681.jpg",
+          "duration": 1837,
+          "views": 55921,
+          "collection": "《解锁之旅》 — 第1季"
         }
       ]
     },
@@ -341,7 +441,11 @@
           "title": "解锁老挝联赛！绿皮车和大通铺的足球人生",
           "url": "https://www.bilibili.com/video/BV14jPBenEGQ",
           "bvid": "BV14jPBenEGQ",
-          "publishedAt": "2025-02-05"
+          "publishedAt": "2025-02-05",
+          "cover": "https://i2.hdslb.com/bfs/archive/03a566c9be7be5f59e24f466a98368de31a28b9d.jpg",
+          "duration": 2767,
+          "views": 165473,
+          "collection": "《解锁之旅》 — 第3季"
         }
       ]
     },
@@ -355,7 +459,11 @@
           "title": "解锁丽江足球！职业边缘和快乐足球",
           "url": "https://www.bilibili.com/video/BV1wD1FBEEuV",
           "bvid": "BV1wD1FBEEuV",
-          "publishedAt": "2025-11-03"
+          "publishedAt": "2025-11-03",
+          "cover": "https://i1.hdslb.com/bfs/archive/fdd8e1312cba0b1ffcf4086f62fc1d26d5da31bd.jpg",
+          "duration": 2239,
+          "views": 43092,
+          "collection": "《解锁之旅》 — 第3季"
         }
       ]
     },
@@ -369,7 +477,11 @@
           "title": "解锁中国球星摇篮！潜入鲁能泰山足校，韩鹏能发现么？",
           "url": "https://www.bilibili.com/video/BV1km4y1u7bV",
           "bvid": "BV1km4y1u7bV",
-          "publishedAt": "2023-08-29"
+          "publishedAt": "2023-08-29",
+          "cover": "https://i2.hdslb.com/bfs/archive/c7dd8823d99f245cfa9e4b1a7c2f458e07b645ce.jpg",
+          "duration": 1291,
+          "views": 111604,
+          "collection": "《解锁之旅》 — 第1季"
         }
       ]
     },
@@ -383,7 +495,11 @@
           "title": "解锁西班牙第5级联赛！和在马德里踢球的中国人",
           "url": "https://www.bilibili.com/video/BV1WxLazSEnr",
           "bvid": "BV1WxLazSEnr",
-          "publishedAt": "2025-04-24"
+          "publishedAt": "2025-04-24",
+          "cover": "https://i2.hdslb.com/bfs/archive/be075c59f9d608a1837bebdddfaf14c06c115732.jpg",
+          "duration": 2869,
+          "views": 191909,
+          "collection": "《解锁之旅》 — 第3季"
         }
       ]
     },
@@ -397,7 +513,11 @@
           "title": "目睹一个时代的终结！解锁曼城",
           "url": "https://www.bilibili.com/video/BV1ZuG66rEzS",
           "bvid": "BV1ZuG66rEzS",
-          "publishedAt": "2026-05-25"
+          "publishedAt": "2026-05-25",
+          "cover": "https://i0.hdslb.com/bfs/archive/137d54fb6204fb516e0f498c00c9618160d07c34.jpg",
+          "duration": 2144,
+          "views": 28596,
+          "collection": "《解锁之旅》— 第4季"
         }
       ]
     },
@@ -411,7 +531,11 @@
           "title": "解锁那不勒斯！那些可触碰的历史",
           "url": "https://www.bilibili.com/video/BV1QPR1BUEta",
           "bvid": "BV1QPR1BUEta",
-          "publishedAt": "2026-05-06"
+          "publishedAt": "2026-05-06",
+          "cover": "https://i1.hdslb.com/bfs/archive/60915109954ec632e9236bbd78c0cf098b852b97.jpg",
+          "duration": 1733,
+          "views": 23461,
+          "collection": "《解锁之旅》— 第4季"
         }
       ]
     },
@@ -425,7 +549,11 @@
           "title": "解锁山东泰山亚冠！止步八强的“前因”",
           "url": "https://www.bilibili.com/video/BV1uH4y1L7uh",
           "bvid": "BV1uH4y1L7uh",
-          "publishedAt": "2024-03-14"
+          "publishedAt": "2024-03-14",
+          "cover": "https://i2.hdslb.com/bfs/archive/f70af6322a91611c0822d381d005c7f2a192ffc5.jpg",
+          "duration": 2701,
+          "views": 151879,
+          "collection": "《解锁之旅》 — 第2季"
         }
       ]
     },
@@ -439,7 +567,11 @@
           "title": "解锁超级杯上海德比！新赛季开始",
           "url": "https://www.bilibili.com/video/BV1Nw4m1Z7v6",
           "bvid": "BV1Nw4m1Z7v6",
-          "publishedAt": "2024-03-05"
+          "publishedAt": "2024-03-05",
+          "cover": "https://i1.hdslb.com/bfs/archive/ded45419a8e37dc18e056dc8c386dc073605360b.jpg",
+          "duration": 3054,
+          "views": 195557,
+          "collection": "《解锁之旅》 — 第2季"
         }
       ]
     },
@@ -453,7 +585,11 @@
           "title": "解锁四川九牛冲超！一场通往不同未来的比赛",
           "url": "https://www.bilibili.com/video/BV1Lu4y1n71A",
           "bvid": "BV1Lu4y1n71A",
-          "publishedAt": "2023-10-24"
+          "publishedAt": "2023-10-24",
+          "cover": "https://i1.hdslb.com/bfs/archive/4555a3989dd8759f61f5b2461a9b5f0b1f75fd8b.jpg",
+          "duration": 2466,
+          "views": 61965,
+          "collection": "《解锁之旅》 — 第1季"
         }
       ]
     },
@@ -467,7 +603,11 @@
           "title": "什么？我在泰达足球场看球被“爆头”了！是谁干的，快出来！",
           "url": "https://www.bilibili.com/video/BV1tN411e7jg",
           "bvid": "BV1tN411e7jg",
-          "publishedAt": "2023-07-24"
+          "publishedAt": "2023-07-24",
+          "cover": "https://i1.hdslb.com/bfs/archive/0d5d6ede7782ca4e35f23d11e28824c1c8f54155.jpg",
+          "duration": 1834,
+          "views": 163014,
+          "collection": "《解锁之旅》 — 第1季"
         }
       ]
     },
@@ -481,7 +621,11 @@
           "title": "解锁中新世预赛！天津水滴的美好夜",
           "url": "https://www.bilibili.com/video/BV17t421H7q4",
           "bvid": "BV17t421H7q4",
-          "publishedAt": "2024-04-02"
+          "publishedAt": "2024-04-02",
+          "cover": "https://i0.hdslb.com/bfs/archive/909d0e3b7c8069c552f4379ec31a4b24d25ac60a.jpg",
+          "duration": 3232,
+          "views": 99334,
+          "collection": "《解锁之旅》 — 第2季"
         }
       ]
     },
@@ -495,7 +639,11 @@
           "title": "解锁重庆铜梁龙！40岁黄希扬和他的坚守",
           "url": "https://www.bilibili.com/video/BV1qCCFBKEPt",
           "bvid": "BV1qCCFBKEPt",
-          "publishedAt": "2025-11-11"
+          "publishedAt": "2025-11-11",
+          "cover": "https://i2.hdslb.com/bfs/archive/8025ccf21a8d7b51cc08f2f343c8bc97ad5f14d9.jpg",
+          "duration": 2579,
+          "views": 53817,
+          "collection": "《解锁之旅》 — 第3季"
         }
       ]
     },
@@ -509,7 +657,11 @@
           "title": "解锁武汉中超！数字和人的温度差",
           "url": "https://www.bilibili.com/video/BV1tr421j7Qj",
           "bvid": "BV1tr421j7Qj",
-          "publishedAt": "2024-05-16"
+          "publishedAt": "2024-05-16",
+          "cover": "https://i2.hdslb.com/bfs/archive/042530f3caafb5a8cfd2bcf4db90023880c87791.jpg",
+          "duration": 2980,
+          "views": 59953,
+          "collection": "《解锁之旅》 — 第2季"
         }
       ]
     },
@@ -523,7 +675,11 @@
           "title": "解锁延边中甲！我小时候是这样追星的吗？",
           "url": "https://www.bilibili.com/video/BV1hC4y1V7nw",
           "bvid": "BV1hC4y1V7nw",
-          "publishedAt": "2023-10-10"
+          "publishedAt": "2023-10-10",
+          "cover": "https://i1.hdslb.com/bfs/archive/b854740b4be5415fd950f43abebf19fad5b68c13.jpg",
+          "duration": 1924,
+          "views": 52180,
+          "collection": "《解锁之旅》 — 第1季"
         }
       ]
     },
@@ -537,7 +693,11 @@
           "title": "解锁奥斯卡的半年前后！和回到中超的云南足球",
           "url": "https://www.bilibili.com/video/BV1m8VqzeE6L",
           "bvid": "BV1m8VqzeE6L",
-          "publishedAt": "2025-05-06"
+          "publishedAt": "2025-05-06",
+          "cover": "https://i1.hdslb.com/bfs/archive/acbf29ee794cc5518fbe59d1525366abb1bd7dd7.jpg",
+          "duration": 3356,
+          "views": 81186,
+          "collection": "《解锁之旅》 — 第3季"
         }
       ]
     },
@@ -551,7 +711,11 @@
           "title": "解锁浙江亚冠！被打架抢了风头的高质量比赛",
           "url": "https://www.bilibili.com/video/BV1y94y1j7Zq",
           "bvid": "BV1y94y1j7Zq",
-          "publishedAt": "2023-12-05"
+          "publishedAt": "2023-12-05",
+          "cover": "https://i1.hdslb.com/bfs/archive/953f63cf670c02e40c74fc5b1753e2b83fbd9c7a.jpg",
+          "duration": 3238,
+          "views": 142194,
+          "collection": "《解锁之旅》 — 第1季"
         }
       ]
     }

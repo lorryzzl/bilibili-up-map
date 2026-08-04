@@ -3,6 +3,10 @@ export type Video = {
   url: string;
   bvid: string;
   publishedAt: string;
+  cover?: string;
+  duration?: number;
+  views?: number;
+  collection?: string;
 };
 
 export type Place = {
